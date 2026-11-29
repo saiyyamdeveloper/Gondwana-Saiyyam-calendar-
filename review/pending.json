@@ -1,9 +1,69 @@
 {
  "meta": {
   "title": "गोंडवाना समीक्षा-कतार",
-  "updated": "2026-11-28T03:27:26.335935+00:00"
+  "updated": "2026-11-29T02:29:33.375121+00:00"
  },
  "queue": [
+  {
+   "id": "region:district-ap-prakasam-9bb0a457",
+   "kind": "region",
+   "subtype": "place",
+   "title": "Manikeswaram",
+   "subtitle": "आंध्र प्रदेश · Prakasam",
+   "reason": "क्षेत्र-क्रॉलर (district-अनुभाग-खनन): place उम्मीदवार — प्रकाशन पूर्व मानव-सत्यापन आवश्यक",
+   "source_file": "gondwana_regions.json",
+   "record_id": "district:ap/prakasam",
+   "payload": {
+    "unit_id": "district:ap/prakasam",
+    "entity": {
+     "kind": "place",
+     "name_hi": "Manikeswaram",
+     "desc_hi": "The Hindu}}</ref> Mahasivaratri is celebrated in a grand manner at Ganga Bhramarambha Sameta Malleswara Swamy temple, Manikeswaram {{Cite web |url=https://www.thehindu.com/news/national/andhra-pradesh/siva-temples-gear-up-for-the-festival/article6903335.ece |archive-url=https://w",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Prakasam_district"
+     ],
+     "added": "crawl",
+     "verify": true
+    }
+   },
+   "status": "pending",
+   "added": "2026-11-29",
+   "added_by": "region-crawl",
+   "decision": null,
+   "decided_by": null,
+   "decided_at": null,
+   "note": ""
+  },
+  {
+   "id": "region:district-ap-prakasam-dd657e74",
+   "kind": "region",
+   "subtype": "place",
+   "title": "Singarakonda",
+   "subtitle": "आंध्र प्रदेश · Prakasam",
+   "reason": "क्षेत्र-क्रॉलर (district-अनुभाग-खनन): place उम्मीदवार — प्रकाशन पूर्व मानव-सत्यापन आवश्यक",
+   "source_file": "gondwana_regions.json",
+   "record_id": "district:ap/prakasam",
+   "payload": {
+    "unit_id": "district:ap/prakasam",
+    "entity": {
+     "kind": "place",
+     "name_hi": "Singarakonda",
+     "desc_hi": "pe5=point|id5=Q22330090|title5=Chandavaram Buddhist site,Chandvaram|marker5=historic }} Prasannanjaneya swamy temple at Singarakonda near Addanki is a popular pilgrimage center. This temple was said to be constructed in the 15th century by Vijayanagara king Devarayalu. {{Cite web",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Prakasam_district"
+     ],
+     "added": "crawl",
+     "verify": true
+    }
+   },
+   "status": "pending",
+   "added": "2026-11-29",
+   "added_by": "region-crawl",
+   "decision": null,
+   "decided_by": null,
+   "decided_at": null,
+   "note": ""
+  },
   {
    "id": "region:district-ap-nandyal-3fbff0e6",
    "kind": "region",

@@ -18,11 +18,11 @@
    "place": "धार्मिक/दर्शन स्थल",
    "story": "लोक-कथा (बुजुर्ग-वाणी)"
   },
-  "updated": "2026-11-28T03:26:46+00:00",
+  "updated": "2026-11-29T02:29:11+00:00",
   "coverage": {
    "states": 29,
    "districts": 776,
-   "tehsils": 203,
+   "tehsils": 264,
    "posts": 0,
    "panchayats": 0,
    "villages": 0,
@@ -9107,6 +9107,494 @@
    "parent": "district:ap/east-godavari",
    "entities": [],
    "source_admin": "https://en.wikipedia.org/wiki/East_Godavari"
+  },
+  {
+   "id": "tehsil:ap/parvathipuram-manyam/balijipeta",
+   "level": "tehsil",
+   "name_hi": "Balijipeta",
+   "parent": "district:ap/parvathipuram-manyam",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Parvathipuram_Manyam_district"
+  },
+  {
+   "id": "tehsil:ap/parvathipuram-manyam/bhamini",
+   "level": "tehsil",
+   "name_hi": "Bhamini",
+   "parent": "district:ap/parvathipuram-manyam",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Parvathipuram_Manyam_district"
+  },
+  {
+   "id": "tehsil:ap/parvathipuram-manyam/garugubilli",
+   "level": "tehsil",
+   "name_hi": "Garugubilli",
+   "parent": "district:ap/parvathipuram-manyam",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Parvathipuram_Manyam_district"
+  },
+  {
+   "id": "tehsil:ap/parvathipuram-manyam/gummalaxmipuram",
+   "level": "tehsil",
+   "name_hi": "Gummalaxmipuram",
+   "parent": "district:ap/parvathipuram-manyam",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Parvathipuram_Manyam_district"
+  },
+  {
+   "id": "tehsil:ap/parvathipuram-manyam/jiyyammavalasa",
+   "level": "tehsil",
+   "name_hi": "Jiyyammavalasa",
+   "parent": "district:ap/parvathipuram-manyam",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Parvathipuram_Manyam_district"
+  },
+  {
+   "id": "tehsil:ap/parvathipuram-manyam/komarada",
+   "level": "tehsil",
+   "name_hi": "Komarada",
+   "parent": "district:ap/parvathipuram-manyam",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Parvathipuram_Manyam_district"
+  },
+  {
+   "id": "tehsil:ap/parvathipuram-manyam/kurupam",
+   "level": "tehsil",
+   "name_hi": "Kurupam",
+   "parent": "district:ap/parvathipuram-manyam",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Parvathipuram_Manyam_district"
+  },
+  {
+   "id": "tehsil:ap/parvathipuram-manyam/makkuva",
+   "level": "tehsil",
+   "name_hi": "Makkuva",
+   "parent": "district:ap/parvathipuram-manyam",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Parvathipuram_Manyam_district"
+  },
+  {
+   "id": "tehsil:ap/parvathipuram-manyam/mandal",
+   "level": "tehsil",
+   "name_hi": "mandal",
+   "parent": "district:ap/parvathipuram-manyam",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Parvathipuram_Manyam_district"
+  },
+  {
+   "id": "tehsil:ap/parvathipuram-manyam/palakonda",
+   "level": "tehsil",
+   "name_hi": "Palakonda",
+   "parent": "district:ap/parvathipuram-manyam",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Parvathipuram_Manyam_district"
+  },
+  {
+   "id": "tehsil:ap/parvathipuram-manyam/palakonda-revenue-division",
+   "level": "tehsil",
+   "name_hi": "Palakonda revenue division",
+   "parent": "district:ap/parvathipuram-manyam",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Parvathipuram_Manyam_district"
+  },
+  {
+   "id": "tehsil:ap/parvathipuram-manyam/panchipenta",
+   "level": "tehsil",
+   "name_hi": "Panchipenta",
+   "parent": "district:ap/parvathipuram-manyam",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Parvathipuram_Manyam_district"
+  },
+  {
+   "id": "tehsil:ap/parvathipuram-manyam/parvathipuram",
+   "level": "tehsil",
+   "name_hi": "Parvathipuram",
+   "parent": "district:ap/parvathipuram-manyam",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Parvathipuram_Manyam_district"
+  },
+  {
+   "id": "tehsil:ap/parvathipuram-manyam/parvathipuram-revenue-division",
+   "level": "tehsil",
+   "name_hi": "Parvathipuram revenue division",
+   "parent": "district:ap/parvathipuram-manyam",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Parvathipuram_Manyam_district"
+  },
+  {
+   "id": "tehsil:ap/parvathipuram-manyam/salur",
+   "level": "tehsil",
+   "name_hi": "Salur",
+   "parent": "district:ap/parvathipuram-manyam",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Parvathipuram_Manyam_district"
+  },
+  {
+   "id": "tehsil:ap/parvathipuram-manyam/seethampeta",
+   "level": "tehsil",
+   "name_hi": "Seethampeta",
+   "parent": "district:ap/parvathipuram-manyam",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Parvathipuram_Manyam_district"
+  },
+  {
+   "id": "tehsil:ap/parvathipuram-manyam/seethanagaram",
+   "level": "tehsil",
+   "name_hi": "Seethanagaram",
+   "parent": "district:ap/parvathipuram-manyam",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Parvathipuram_Manyam_district"
+  },
+  {
+   "id": "tehsil:ap/parvathipuram-manyam/veeraghattam",
+   "level": "tehsil",
+   "name_hi": "Veeraghattam",
+   "parent": "district:ap/parvathipuram-manyam",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Parvathipuram_Manyam_district"
+  },
+  {
+   "id": "tehsil:ap/polavaram/addateegala",
+   "level": "tehsil",
+   "name_hi": "Addateegala",
+   "parent": "district:ap/polavaram",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Polavaram_district"
+  },
+  {
+   "id": "tehsil:ap/polavaram/chinturu",
+   "level": "tehsil",
+   "name_hi": "Chinturu",
+   "parent": "district:ap/polavaram",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Polavaram_district"
+  },
+  {
+   "id": "tehsil:ap/polavaram/chinturu-revenue-division",
+   "level": "tehsil",
+   "name_hi": "Chinturu revenue division",
+   "parent": "district:ap/polavaram",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Polavaram_district"
+  },
+  {
+   "id": "tehsil:ap/polavaram/deccan-chronicle",
+   "level": "tehsil",
+   "name_hi": "Deccan Chronicle",
+   "parent": "district:ap/polavaram",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Polavaram_district"
+  },
+  {
+   "id": "tehsil:ap/polavaram/devipatnam",
+   "level": "tehsil",
+   "name_hi": "Devipatnam",
+   "parent": "district:ap/polavaram",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Polavaram_district"
+  },
+  {
+   "id": "tehsil:ap/polavaram/gangavaram",
+   "level": "tehsil",
+   "name_hi": "Gangavaram",
+   "parent": "district:ap/polavaram",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Polavaram_district"
+  },
+  {
+   "id": "tehsil:ap/polavaram/government-of-india",
+   "level": "tehsil",
+   "name_hi": "Government of India",
+   "parent": "district:ap/polavaram",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Polavaram_district"
+  },
+  {
+   "id": "tehsil:ap/polavaram/maredumilli",
+   "level": "tehsil",
+   "name_hi": "Maredumilli",
+   "parent": "district:ap/polavaram",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Polavaram_district"
+  },
+  {
+   "id": "tehsil:ap/polavaram/rajavommangi",
+   "level": "tehsil",
+   "name_hi": "Rajavommangi",
+   "parent": "district:ap/polavaram",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Polavaram_district"
+  },
+  {
+   "id": "tehsil:ap/polavaram/rampachodavaram-revenue-division",
+   "level": "tehsil",
+   "name_hi": "Rampachodavaram revenue division",
+   "parent": "district:ap/polavaram",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Polavaram_district"
+  },
+  {
+   "id": "tehsil:ap/polavaram/y-ramavaram",
+   "level": "tehsil",
+   "name_hi": "Y. Ramavaram",
+   "parent": "district:ap/polavaram",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Polavaram_district"
+  },
+  {
+   "id": "tehsil:ap/prakasam/addanki",
+   "level": "tehsil",
+   "name_hi": "Addanki",
+   "parent": "district:ap/prakasam",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Prakasam_district"
+  },
+  {
+   "id": "tehsil:ap/prakasam/ballikurava",
+   "level": "tehsil",
+   "name_hi": "Ballikurava",
+   "parent": "district:ap/prakasam",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Prakasam_district"
+  },
+  {
+   "id": "tehsil:ap/prakasam/chimakurthi",
+   "level": "tehsil",
+   "name_hi": "Chimakurthi",
+   "parent": "district:ap/prakasam",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Prakasam_district"
+  },
+  {
+   "id": "tehsil:ap/prakasam/darsi",
+   "level": "tehsil",
+   "name_hi": "Darsi",
+   "parent": "district:ap/prakasam",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Prakasam_district"
+  },
+  {
+   "id": "tehsil:ap/prakasam/deccan-chronicle",
+   "level": "tehsil",
+   "name_hi": "Deccan Chronicle",
+   "parent": "district:ap/prakasam",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Prakasam_district"
+  },
+  {
+   "id": "tehsil:ap/prakasam/donakonda",
+   "level": "tehsil",
+   "name_hi": "Donakonda",
+   "parent": "district:ap/prakasam",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Prakasam_district"
+  },
+  {
+   "id": "tehsil:ap/prakasam/government-of-india",
+   "level": "tehsil",
+   "name_hi": "Government of India",
+   "parent": "district:ap/prakasam",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Prakasam_district"
+  },
+  {
+   "id": "tehsil:ap/prakasam/gudluru",
+   "level": "tehsil",
+   "name_hi": "Gudluru",
+   "parent": "district:ap/prakasam",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Prakasam_district"
+  },
+  {
+   "id": "tehsil:ap/prakasam/j-panguluru",
+   "level": "tehsil",
+   "name_hi": "J. Panguluru",
+   "parent": "district:ap/prakasam",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Prakasam_district"
+  },
+  {
+   "id": "tehsil:ap/prakasam/kandukur",
+   "level": "tehsil",
+   "name_hi": "Kandukur",
+   "parent": "district:ap/prakasam",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Prakasam_district"
+  },
+  {
+   "id": "tehsil:ap/prakasam/kandukuru",
+   "level": "tehsil",
+   "name_hi": "Kandukuru",
+   "parent": "district:ap/prakasam",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Prakasam_district"
+  },
+  {
+   "id": "tehsil:ap/prakasam/kondapi",
+   "level": "tehsil",
+   "name_hi": "Kondapi",
+   "parent": "district:ap/prakasam",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Prakasam_district"
+  },
+  {
+   "id": "tehsil:ap/prakasam/korisapadu",
+   "level": "tehsil",
+   "name_hi": "Korisapadu",
+   "parent": "district:ap/prakasam",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Prakasam_district"
+  },
+  {
+   "id": "tehsil:ap/prakasam/kothapatnam",
+   "level": "tehsil",
+   "name_hi": "Kothapatnam",
+   "parent": "district:ap/prakasam",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Prakasam_district"
+  },
+  {
+   "id": "tehsil:ap/prakasam/kurichedu",
+   "level": "tehsil",
+   "name_hi": "Kurichedu",
+   "parent": "district:ap/prakasam",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Prakasam_district"
+  },
+  {
+   "id": "tehsil:ap/prakasam/lingasamudram",
+   "level": "tehsil",
+   "name_hi": "Lingasamudram",
+   "parent": "district:ap/prakasam",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Prakasam_district"
+  },
+  {
+   "id": "tehsil:ap/prakasam/maddipadu",
+   "level": "tehsil",
+   "name_hi": "Maddipadu",
+   "parent": "district:ap/prakasam",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Prakasam_district"
+  },
+  {
+   "id": "tehsil:ap/prakasam/marripudi",
+   "level": "tehsil",
+   "name_hi": "Marripudi",
+   "parent": "district:ap/prakasam",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Prakasam_district"
+  },
+  {
+   "id": "tehsil:ap/prakasam/mundlamuru",
+   "level": "tehsil",
+   "name_hi": "Mundlamuru",
+   "parent": "district:ap/prakasam",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Prakasam_district"
+  },
+  {
+   "id": "tehsil:ap/prakasam/naguluppalapadu",
+   "level": "tehsil",
+   "name_hi": "Naguluppalapadu",
+   "parent": "district:ap/prakasam",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Prakasam_district"
+  },
+  {
+   "id": "tehsil:ap/prakasam/ongole",
+   "level": "tehsil",
+   "name_hi": "Ongole",
+   "parent": "district:ap/prakasam",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Prakasam_district"
+  },
+  {
+   "id": "tehsil:ap/prakasam/ongole-rural",
+   "level": "tehsil",
+   "name_hi": "Ongole Rural",
+   "parent": "district:ap/prakasam",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Prakasam_district"
+  },
+  {
+   "id": "tehsil:ap/prakasam/ongole-urban",
+   "level": "tehsil",
+   "name_hi": "Ongole Urban",
+   "parent": "district:ap/prakasam",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Prakasam_district"
+  },
+  {
+   "id": "tehsil:ap/prakasam/ponnaluru",
+   "level": "tehsil",
+   "name_hi": "Ponnaluru",
+   "parent": "district:ap/prakasam",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Prakasam_district"
+  },
+  {
+   "id": "tehsil:ap/prakasam/santhamaguluru",
+   "level": "tehsil",
+   "name_hi": "Santhamaguluru",
+   "parent": "district:ap/prakasam",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Prakasam_district"
+  },
+  {
+   "id": "tehsil:ap/prakasam/santhanuthalapadu",
+   "level": "tehsil",
+   "name_hi": "Santhanuthalapadu",
+   "parent": "district:ap/prakasam",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Prakasam_district"
+  },
+  {
+   "id": "tehsil:ap/prakasam/singarayakonda",
+   "level": "tehsil",
+   "name_hi": "Singarayakonda",
+   "parent": "district:ap/prakasam",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Prakasam_district"
+  },
+  {
+   "id": "tehsil:ap/prakasam/tanguturu",
+   "level": "tehsil",
+   "name_hi": "Tanguturu",
+   "parent": "district:ap/prakasam",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Prakasam_district"
+  },
+  {
+   "id": "tehsil:ap/prakasam/thallur",
+   "level": "tehsil",
+   "name_hi": "Thallur",
+   "parent": "district:ap/prakasam",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Prakasam_district"
+  },
+  {
+   "id": "tehsil:ap/prakasam/ulavapadu",
+   "level": "tehsil",
+   "name_hi": "Ulavapadu",
+   "parent": "district:ap/prakasam",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Prakasam_district"
+  },
+  {
+   "id": "tehsil:ap/prakasam/voletivaripalem",
+   "level": "tehsil",
+   "name_hi": "Voletivaripalem",
+   "parent": "district:ap/prakasam",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Prakasam_district"
+  },
+  {
+   "id": "tehsil:ap/prakasam/zarugumalli",
+   "level": "tehsil",
+   "name_hi": "Zarugumalli",
+   "parent": "district:ap/prakasam",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Prakasam_district"
   },
   {
    "id": "tehsil:cg/kabirdham/bodla",
