@@ -3,8 +3,8 @@
   "title": "क्षेत्र-क्रॉल चैकलिस्ट (BFS) — jobs कभी नहीं मिटते; कोई इकाई नहीं छूटेगी",
   "created": "2026-09-13T06:21:37+00:00",
   "order": "ST-जनसंख्या प्राथमिकता → क्रमवार BFS",
-  "updated": "2026-11-29T02:29:11+00:00",
-  "progress": "180/1069 done, 330 blocked"
+  "updated": "2026-11-30T02:51:53+00:00",
+  "progress": "183/1146 done, 333 blocked"
  },
  "jobs": [
   {
@@ -3849,32 +3849,48 @@
   {
    "unit": "district:ap/sri-potti-sri-ramulu-nellore",
    "task": "mine",
-   "status": "pending"
+   "status": "done",
+   "done_at": "2026-11-30T02:51:48+00:00",
+   "children": 40,
+   "entities_queued": 6
   },
   {
    "unit": "district:ap/sri-sathya-sai",
    "task": "mine",
-   "status": "pending"
+   "status": "done",
+   "done_at": "2026-11-30T02:51:49+00:00",
+   "children": 37,
+   "entities_queued": 0
   },
   {
    "unit": "district:ap/srikakulam",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-11-30T02:51:49+00:00"
   },
   {
    "unit": "district:ap/tirupati",
    "task": "mine",
-   "status": "pending"
+   "status": "done",
+   "done_at": "2026-11-30T02:51:51+00:00",
+   "children": 0,
+   "entities_queued": 8,
+   "children_note": "तहसील-सूची अनुभाग नहीं मिला — आधिकारिक-डेटा चरण में"
   },
   {
    "unit": "district:ap/visakhapatnam",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-11-30T02:51:52+00:00"
   },
   {
    "unit": "district:ap/vizianagaram",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-11-30T02:51:53+00:00"
   },
   {
    "unit": "district:ap/west-godavari",
@@ -4188,6 +4204,311 @@
   },
   {
    "unit": "tehsil:ap/east-godavari/undrajavaram",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/parvathipuram-manyam/balijipeta",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/parvathipuram-manyam/bhamini",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/parvathipuram-manyam/garugubilli",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/parvathipuram-manyam/gummalaxmipuram",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/parvathipuram-manyam/jiyyammavalasa",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/parvathipuram-manyam/komarada",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/parvathipuram-manyam/kurupam",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/parvathipuram-manyam/makkuva",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/parvathipuram-manyam/mandal",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/parvathipuram-manyam/palakonda",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/parvathipuram-manyam/palakonda-revenue-division",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/parvathipuram-manyam/panchipenta",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/parvathipuram-manyam/parvathipuram",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/parvathipuram-manyam/parvathipuram-revenue-division",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/parvathipuram-manyam/salur",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/parvathipuram-manyam/seethampeta",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/parvathipuram-manyam/seethanagaram",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/parvathipuram-manyam/veeraghattam",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/polavaram/addateegala",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/polavaram/chinturu",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/polavaram/chinturu-revenue-division",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/polavaram/deccan-chronicle",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/polavaram/devipatnam",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/polavaram/gangavaram",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/polavaram/government-of-india",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/polavaram/maredumilli",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/polavaram/rajavommangi",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/polavaram/rampachodavaram-revenue-division",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/polavaram/y-ramavaram",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/prakasam/addanki",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/prakasam/ballikurava",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/prakasam/chimakurthi",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/prakasam/darsi",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/prakasam/deccan-chronicle",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/prakasam/donakonda",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/prakasam/government-of-india",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/prakasam/gudluru",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/prakasam/j-panguluru",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/prakasam/kandukur",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/prakasam/kandukuru",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/prakasam/kondapi",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/prakasam/korisapadu",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/prakasam/kothapatnam",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/prakasam/kurichedu",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/prakasam/lingasamudram",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/prakasam/maddipadu",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/prakasam/marripudi",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/prakasam/mundlamuru",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/prakasam/naguluppalapadu",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/prakasam/ongole",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/prakasam/ongole-rural",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/prakasam/ongole-urban",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/prakasam/ponnaluru",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/prakasam/santhamaguluru",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/prakasam/santhanuthalapadu",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/prakasam/singarayakonda",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/prakasam/tanguturu",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/prakasam/thallur",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/prakasam/ulavapadu",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/prakasam/voletivaripalem",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/prakasam/zarugumalli",
    "task": "mine",
    "status": "pending"
   },
@@ -6337,307 +6658,387 @@
    "status": "pending"
   },
   {
-   "unit": "tehsil:ap/parvathipuram-manyam/palakonda",
+   "unit": "tehsil:ap/sri-potti-sri-ramulu-nellore/atmakur-revenue-division",
    "task": "mine",
    "status": "pending"
   },
   {
-   "unit": "tehsil:ap/parvathipuram-manyam/parvathipuram",
+   "unit": "tehsil:ap/sri-potti-sri-ramulu-nellore/ananthasagaram",
    "task": "mine",
    "status": "pending"
   },
   {
-   "unit": "tehsil:ap/parvathipuram-manyam/mandal",
+   "unit": "tehsil:ap/sri-potti-sri-ramulu-nellore/anumasamudrampeta",
    "task": "mine",
    "status": "pending"
   },
   {
-   "unit": "tehsil:ap/parvathipuram-manyam/palakonda-revenue-division",
+   "unit": "tehsil:ap/sri-potti-sri-ramulu-nellore/atmakur",
    "task": "mine",
    "status": "pending"
   },
   {
-   "unit": "tehsil:ap/parvathipuram-manyam/jiyyammavalasa",
+   "unit": "tehsil:ap/sri-potti-sri-ramulu-nellore/chejerla",
    "task": "mine",
    "status": "pending"
   },
   {
-   "unit": "tehsil:ap/parvathipuram-manyam/gummalaxmipuram",
+   "unit": "tehsil:ap/sri-potti-sri-ramulu-nellore/kaluvoya",
    "task": "mine",
    "status": "pending"
   },
   {
-   "unit": "tehsil:ap/parvathipuram-manyam/kurupam",
+   "unit": "tehsil:ap/sri-potti-sri-ramulu-nellore/marripadu",
    "task": "mine",
    "status": "pending"
   },
   {
-   "unit": "tehsil:ap/parvathipuram-manyam/seethampeta",
+   "unit": "tehsil:ap/sri-potti-sri-ramulu-nellore/sangam",
    "task": "mine",
    "status": "pending"
   },
   {
-   "unit": "tehsil:ap/parvathipuram-manyam/bhamini",
+   "unit": "tehsil:ap/sri-potti-sri-ramulu-nellore/seetharamapuram",
    "task": "mine",
    "status": "pending"
   },
   {
-   "unit": "tehsil:ap/parvathipuram-manyam/veeraghattam",
+   "unit": "tehsil:ap/sri-potti-sri-ramulu-nellore/udayagiri",
    "task": "mine",
    "status": "pending"
   },
   {
-   "unit": "tehsil:ap/parvathipuram-manyam/parvathipuram-revenue-division",
+   "unit": "tehsil:ap/sri-potti-sri-ramulu-nellore/gudur-revenue-division",
    "task": "mine",
    "status": "pending"
   },
   {
-   "unit": "tehsil:ap/parvathipuram-manyam/seethanagaram",
+   "unit": "tehsil:ap/sri-potti-sri-ramulu-nellore/gudur",
    "task": "mine",
    "status": "pending"
   },
   {
-   "unit": "tehsil:ap/parvathipuram-manyam/balijipeta",
+   "unit": "tehsil:ap/sri-potti-sri-ramulu-nellore/kota",
    "task": "mine",
    "status": "pending"
   },
   {
-   "unit": "tehsil:ap/parvathipuram-manyam/salur",
+   "unit": "tehsil:ap/sri-potti-sri-ramulu-nellore/chillakur",
    "task": "mine",
    "status": "pending"
   },
   {
-   "unit": "tehsil:ap/parvathipuram-manyam/panchipenta",
+   "unit": "tehsil:ap/sri-potti-sri-ramulu-nellore/kavali-revenue-division",
    "task": "mine",
    "status": "pending"
   },
   {
-   "unit": "tehsil:ap/parvathipuram-manyam/makkuva",
+   "unit": "tehsil:ap/sri-potti-sri-ramulu-nellore/allur",
    "task": "mine",
    "status": "pending"
   },
   {
-   "unit": "tehsil:ap/parvathipuram-manyam/komarada",
+   "unit": "tehsil:ap/sri-potti-sri-ramulu-nellore/bogole",
    "task": "mine",
    "status": "pending"
   },
   {
-   "unit": "tehsil:ap/parvathipuram-manyam/garugubilli",
+   "unit": "tehsil:ap/sri-potti-sri-ramulu-nellore/dagadarthi",
    "task": "mine",
    "status": "pending"
   },
   {
-   "unit": "tehsil:ap/polavaram/deccan-chronicle",
+   "unit": "tehsil:ap/sri-potti-sri-ramulu-nellore/duttalur",
    "task": "mine",
    "status": "pending"
   },
   {
-   "unit": "tehsil:ap/polavaram/government-of-india",
+   "unit": "tehsil:ap/sri-potti-sri-ramulu-nellore/jaladanki",
    "task": "mine",
    "status": "pending"
   },
   {
-   "unit": "tehsil:ap/polavaram/chinturu-revenue-division",
+   "unit": "tehsil:ap/sri-potti-sri-ramulu-nellore/kaligiri",
    "task": "mine",
    "status": "pending"
   },
   {
-   "unit": "tehsil:ap/polavaram/chinturu",
+   "unit": "tehsil:ap/sri-potti-sri-ramulu-nellore/kavali",
    "task": "mine",
    "status": "pending"
   },
   {
-   "unit": "tehsil:ap/polavaram/rampachodavaram-revenue-division",
+   "unit": "tehsil:ap/sri-potti-sri-ramulu-nellore/kodavalur",
    "task": "mine",
    "status": "pending"
   },
   {
-   "unit": "tehsil:ap/polavaram/addateegala",
+   "unit": "tehsil:ap/sri-potti-sri-ramulu-nellore/kondapuram",
    "task": "mine",
    "status": "pending"
   },
   {
-   "unit": "tehsil:ap/polavaram/devipatnam",
+   "unit": "tehsil:ap/sri-potti-sri-ramulu-nellore/varikuntapadu",
    "task": "mine",
    "status": "pending"
   },
   {
-   "unit": "tehsil:ap/polavaram/gangavaram",
+   "unit": "tehsil:ap/sri-potti-sri-ramulu-nellore/vidavalur",
    "task": "mine",
    "status": "pending"
   },
   {
-   "unit": "tehsil:ap/polavaram/maredumilli",
+   "unit": "tehsil:ap/sri-potti-sri-ramulu-nellore/vinjamur",
    "task": "mine",
    "status": "pending"
   },
   {
-   "unit": "tehsil:ap/polavaram/rajavommangi",
+   "unit": "tehsil:ap/sri-potti-sri-ramulu-nellore/nellore-revenue-division",
    "task": "mine",
    "status": "pending"
   },
   {
-   "unit": "tehsil:ap/polavaram/y-ramavaram",
+   "unit": "tehsil:ap/sri-potti-sri-ramulu-nellore/buchireddypalem",
    "task": "mine",
    "status": "pending"
   },
   {
-   "unit": "tehsil:ap/prakasam/addanki",
+   "unit": "tehsil:ap/sri-potti-sri-ramulu-nellore/indukurpet",
    "task": "mine",
    "status": "pending"
   },
   {
-   "unit": "tehsil:ap/prakasam/kandukur",
+   "unit": "tehsil:ap/sri-potti-sri-ramulu-nellore/kovur",
    "task": "mine",
    "status": "pending"
   },
   {
-   "unit": "tehsil:ap/prakasam/ongole",
+   "unit": "tehsil:ap/sri-potti-sri-ramulu-nellore/manubolu",
    "task": "mine",
    "status": "pending"
   },
   {
-   "unit": "tehsil:ap/prakasam/deccan-chronicle",
+   "unit": "tehsil:ap/sri-potti-sri-ramulu-nellore/muthukur",
    "task": "mine",
    "status": "pending"
   },
   {
-   "unit": "tehsil:ap/prakasam/government-of-india",
+   "unit": "tehsil:ap/sri-potti-sri-ramulu-nellore/nellore-rural",
    "task": "mine",
    "status": "pending"
   },
   {
-   "unit": "tehsil:ap/prakasam/chimakurthi",
+   "unit": "tehsil:ap/sri-potti-sri-ramulu-nellore/nellore-urban",
    "task": "mine",
    "status": "pending"
   },
   {
-   "unit": "tehsil:ap/prakasam/kothapatnam",
+   "unit": "tehsil:ap/sri-potti-sri-ramulu-nellore/podalakur",
    "task": "mine",
    "status": "pending"
   },
   {
-   "unit": "tehsil:ap/prakasam/maddipadu",
+   "unit": "tehsil:ap/sri-potti-sri-ramulu-nellore/rapur",
    "task": "mine",
    "status": "pending"
   },
   {
-   "unit": "tehsil:ap/prakasam/naguluppalapadu",
+   "unit": "tehsil:ap/sri-potti-sri-ramulu-nellore/sydapuram",
    "task": "mine",
    "status": "pending"
   },
   {
-   "unit": "tehsil:ap/prakasam/ongole-urban",
+   "unit": "tehsil:ap/sri-potti-sri-ramulu-nellore/thotapalli-gudur",
    "task": "mine",
    "status": "pending"
   },
   {
-   "unit": "tehsil:ap/prakasam/tanguturu",
+   "unit": "tehsil:ap/sri-potti-sri-ramulu-nellore/venkatachalam",
    "task": "mine",
    "status": "pending"
   },
   {
-   "unit": "tehsil:ap/prakasam/santhanuthalapadu",
+   "unit": "tehsil:ap/sri-sathya-sai/madakasira",
    "task": "mine",
    "status": "pending"
   },
   {
-   "unit": "tehsil:ap/prakasam/kondapi",
+   "unit": "tehsil:ap/sri-sathya-sai/kadiri",
    "task": "mine",
    "status": "pending"
   },
   {
-   "unit": "tehsil:ap/prakasam/ongole-rural",
+   "unit": "tehsil:ap/sri-sathya-sai/penukonda",
    "task": "mine",
    "status": "pending"
   },
   {
-   "unit": "tehsil:ap/prakasam/singarayakonda",
+   "unit": "tehsil:ap/sri-sathya-sai/puttaparthi",
    "task": "mine",
    "status": "pending"
   },
   {
-   "unit": "tehsil:ap/prakasam/zarugumalli",
+   "unit": "tehsil:ap/sri-sathya-sai/dharmavaram-revenue-division",
    "task": "mine",
    "status": "pending"
   },
   {
-   "unit": "tehsil:ap/prakasam/darsi",
+   "unit": "tehsil:ap/sri-sathya-sai/bathalapalle",
    "task": "mine",
    "status": "pending"
   },
   {
-   "unit": "tehsil:ap/prakasam/donakonda",
+   "unit": "tehsil:ap/sri-sathya-sai/chennekothapalle",
    "task": "mine",
    "status": "pending"
   },
   {
-   "unit": "tehsil:ap/prakasam/thallur",
+   "unit": "tehsil:ap/sri-sathya-sai/dharmavaram",
    "task": "mine",
    "status": "pending"
   },
   {
-   "unit": "tehsil:ap/prakasam/mundlamuru",
+   "unit": "tehsil:ap/sri-sathya-sai/kanaganapalle",
    "task": "mine",
    "status": "pending"
   },
   {
-   "unit": "tehsil:ap/prakasam/santhamaguluru",
+   "unit": "tehsil:ap/sri-sathya-sai/mudigubba",
    "task": "mine",
    "status": "pending"
   },
   {
-   "unit": "tehsil:ap/prakasam/kurichedu",
+   "unit": "tehsil:ap/sri-sathya-sai/ramagiri",
    "task": "mine",
    "status": "pending"
   },
   {
-   "unit": "tehsil:ap/prakasam/ballikurava",
+   "unit": "tehsil:ap/sri-sathya-sai/tadimarri",
    "task": "mine",
    "status": "pending"
   },
   {
-   "unit": "tehsil:ap/prakasam/j-panguluru",
+   "unit": "tehsil:ap/sri-sathya-sai/kadiri-revenue-division",
    "task": "mine",
    "status": "pending"
   },
   {
-   "unit": "tehsil:ap/prakasam/korisapadu",
+   "unit": "tehsil:ap/sri-sathya-sai/gandlapenta",
    "task": "mine",
    "status": "pending"
   },
   {
-   "unit": "tehsil:ap/prakasam/kandukuru",
+   "unit": "tehsil:ap/sri-sathya-sai/nallacheruvu",
    "task": "mine",
    "status": "pending"
   },
   {
-   "unit": "tehsil:ap/prakasam/marripudi",
+   "unit": "tehsil:ap/sri-sathya-sai/nambulapulakunta",
    "task": "mine",
    "status": "pending"
   },
   {
-   "unit": "tehsil:ap/prakasam/gudluru",
+   "unit": "tehsil:ap/sri-sathya-sai/talupula",
    "task": "mine",
    "status": "pending"
   },
   {
-   "unit": "tehsil:ap/prakasam/ulavapadu",
+   "unit": "tehsil:ap/sri-sathya-sai/tanakal",
    "task": "mine",
    "status": "pending"
   },
   {
-   "unit": "tehsil:ap/prakasam/ponnaluru",
+   "unit": "tehsil:ap/sri-sathya-sai/madakasira-revenue-division",
    "task": "mine",
    "status": "pending"
   },
   {
-   "unit": "tehsil:ap/prakasam/voletivaripalem",
+   "unit": "tehsil:ap/sri-sathya-sai/agali",
    "task": "mine",
    "status": "pending"
   },
   {
-   "unit": "tehsil:ap/prakasam/lingasamudram",
+   "unit": "tehsil:ap/sri-sathya-sai/amarapuram",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/sri-sathya-sai/gudibanda",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/sri-sathya-sai/rolla",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/sri-sathya-sai/penukonda-revenue-division",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/sri-sathya-sai/chilamathur",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/sri-sathya-sai/gorantla-sri-sathya-sai",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/sri-sathya-sai/hindupur",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/sri-sathya-sai/lepakshi",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/sri-sathya-sai/parigi",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/sri-sathya-sai/roddam",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/sri-sathya-sai/somandepalle",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/sri-sathya-sai/puttaparthi-revenue-division",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/sri-sathya-sai/amadagur",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/sri-sathya-sai/bukkapatnam",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/sri-sathya-sai/kothacheruvu",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/sri-sathya-sai/nallamada",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/sri-sathya-sai/obuladevaracheruvu",
    "task": "mine",
    "status": "pending"
   }

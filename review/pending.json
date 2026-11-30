@@ -1,9 +1,429 @@
 {
  "meta": {
   "title": "गोंडवाना समीक्षा-कतार",
-  "updated": "2026-11-29T02:29:33.375121+00:00"
+  "updated": "2026-11-30T02:52:16.034040+00:00"
  },
  "queue": [
+  {
+   "id": "region:district-ap-tirupati-75a54229",
+   "kind": "region",
+   "subtype": "place",
+   "title": "Deepavali",
+   "subtitle": "आंध्र प्रदेश · Tirupati",
+   "reason": "क्षेत्र-क्रॉलर (district-अनुभाग-खनन): place उम्मीदवार — प्रकाशन पूर्व मानव-सत्यापन आवश्यक",
+   "source_file": "gondwana_regions.json",
+   "record_id": "district:ap/tirupati",
+   "payload": {
+    "unit_id": "district:ap/tirupati",
+    "entity": {
+     "kind": "place",
+     "name_hi": "Deepavali",
+     "desc_hi": "du festivals , including Sankranti , Ugadi , Krishna Janmashtami , Maha Shivaratri , Ganesh Chaturthi , Deepavali , Rama Navami , and Kartik Poornima . Srivari Brahmotsavam is a nine-day event, celebrated during the months of September–October, when the temple of Tirumala witness",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Tirupati"
+     ],
+     "added": "crawl",
+     "verify": true
+    }
+   },
+   "status": "pending",
+   "added": "2026-11-30",
+   "added_by": "region-crawl",
+   "decision": null,
+   "decided_by": null,
+   "decided_at": null,
+   "note": ""
+  },
+  {
+   "id": "region:district-ap-tirupati-b553151a",
+   "kind": "region",
+   "subtype": "place",
+   "title": "Ganesh Chaturthi",
+   "subtitle": "आंध्र प्रदेश · Tirupati",
+   "reason": "क्षेत्र-क्रॉलर (district-अनुभाग-खनन): place उम्मीदवार — प्रकाशन पूर्व मानव-सत्यापन आवश्यक",
+   "source_file": "gondwana_regions.json",
+   "record_id": "district:ap/tirupati",
+   "payload": {
+    "unit_id": "district:ap/tirupati",
+    "entity": {
+     "kind": "place",
+     "name_hi": "Ganesh Chaturthi",
+     "desc_hi": "of Hindu festivals|Hindu festivals , including Sankranti , Ugadi , Krishna Janmashtami , Maha Shivaratri , Ganesh Chaturthi , Deepavali , Rama Navami , and Kartik Poornima . Srivari Brahmotsavam is a nine-day event, celebrated during the months of September–October, when the temp",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Tirupati"
+     ],
+     "added": "crawl",
+     "verify": true
+    }
+   },
+   "status": "pending",
+   "added": "2026-11-30",
+   "added_by": "region-crawl",
+   "decision": null,
+   "decided_by": null,
+   "decided_at": null,
+   "note": ""
+  },
+  {
+   "id": "region:district-ap-tirupati-57b11ec4",
+   "kind": "region",
+   "subtype": "place",
+   "title": "Maha Shivaratri",
+   "subtitle": "आंध्र प्रदेश · Tirupati",
+   "reason": "क्षेत्र-क्रॉलर (district-अनुभाग-खनन): place उम्मीदवार — प्रकाशन पूर्व मानव-सत्यापन आवश्यक",
+   "source_file": "gondwana_regions.json",
+   "record_id": "district:ap/tirupati",
+   "payload": {
+    "unit_id": "district:ap/tirupati",
+    "entity": {
+     "kind": "place",
+     "name_hi": "Maha Shivaratri",
+     "desc_hi": "tes all major List of Hindu festivals|Hindu festivals , including Sankranti , Ugadi , Krishna Janmashtami , Maha Shivaratri , Ganesh Chaturthi , Deepavali , Rama Navami , and Kartik Poornima . Srivari Brahmotsavam is a nine-day event, celebrated during the months of September–Oct",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Tirupati"
+     ],
+     "added": "crawl",
+     "verify": true
+    }
+   },
+   "status": "pending",
+   "added": "2026-11-30",
+   "added_by": "region-crawl",
+   "decision": null,
+   "decided_by": null,
+   "decided_at": null,
+   "note": ""
+  },
+  {
+   "id": "region:district-ap-tirupati-5547e848",
+   "kind": "region",
+   "subtype": "place",
+   "title": "Krishna Janmashtami",
+   "subtitle": "आंध्र प्रदेश · Tirupati",
+   "reason": "क्षेत्र-क्रॉलर (district-अनुभाग-खनन): place उम्मीदवार — प्रकाशन पूर्व मानव-सत्यापन आवश्यक",
+   "source_file": "gondwana_regions.json",
+   "record_id": "district:ap/tirupati",
+   "payload": {
+    "unit_id": "district:ap/tirupati",
+    "entity": {
+     "kind": "place",
+     "name_hi": "Krishna Janmashtami",
+     "desc_hi": "The city celebrates all major List of Hindu festivals|Hindu festivals , including Sankranti , Ugadi , Krishna Janmashtami , Maha Shivaratri , Ganesh Chaturthi , Deepavali , Rama Navami , and Kartik Poornima . Srivari Brahmotsavam is a nine-day event, celebrated during the months ",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Tirupati"
+     ],
+     "added": "crawl",
+     "verify": true
+    }
+   },
+   "status": "pending",
+   "added": "2026-11-30",
+   "added_by": "region-crawl",
+   "decision": null,
+   "decided_by": null,
+   "decided_at": null,
+   "note": ""
+  },
+  {
+   "id": "region:district-ap-tirupati-b09b22ce",
+   "kind": "region",
+   "subtype": "festival",
+   "title": "Ugadi",
+   "subtitle": "आंध्र प्रदेश · Tirupati",
+   "reason": "क्षेत्र-क्रॉलर (district-अनुभाग-खनन): festival उम्मीदवार — प्रकाशन पूर्व मानव-सत्यापन आवश्यक",
+   "source_file": "gondwana_regions.json",
+   "record_id": "district:ap/tirupati",
+   "payload": {
+    "unit_id": "district:ap/tirupati",
+    "entity": {
+     "kind": "festival",
+     "name_hi": "Ugadi",
+     "desc_hi": "The city celebrates all major List of Hindu festivals|Hindu festivals , including Sankranti , Ugadi , Krishna Janmashtami , Maha Shivaratri , Ganesh Chaturthi , Deepavali , Rama Navami , and Kartik Poornima . Srivari Brahmotsavam is a nine-day event, celebrated during the months ",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Tirupati"
+     ],
+     "added": "crawl",
+     "verify": true
+    }
+   },
+   "status": "pending",
+   "added": "2026-11-30",
+   "added_by": "region-crawl",
+   "decision": null,
+   "decided_by": null,
+   "decided_at": null,
+   "note": ""
+  },
+  {
+   "id": "region:district-ap-tirupati-7e9b3723",
+   "kind": "region",
+   "subtype": "festival",
+   "title": "Sankranti",
+   "subtitle": "आंध्र प्रदेश · Tirupati",
+   "reason": "क्षेत्र-क्रॉलर (district-अनुभाग-खनन): festival उम्मीदवार — प्रकाशन पूर्व मानव-सत्यापन आवश्यक",
+   "source_file": "gondwana_regions.json",
+   "record_id": "district:ap/tirupati",
+   "payload": {
+    "unit_id": "district:ap/tirupati",
+    "entity": {
+     "kind": "festival",
+     "name_hi": "Sankranti",
+     "desc_hi": "The city celebrates all major List of Hindu festivals|Hindu festivals , including Sankranti , Ugadi , Krishna Janmashtami , Maha Shivaratri , Ganesh Chaturthi , Deepavali , Rama Navami , and Kartik Poornima . Srivari Brahmotsavam is a nine-day event, celebrated during the months ",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Tirupati"
+     ],
+     "added": "crawl",
+     "verify": true
+    }
+   },
+   "status": "pending",
+   "added": "2026-11-30",
+   "added_by": "region-crawl",
+   "decision": null,
+   "decided_by": null,
+   "decided_at": null,
+   "note": ""
+  },
+  {
+   "id": "region:district-ap-tirupati-70f075cc",
+   "kind": "region",
+   "subtype": "festival",
+   "title": "Hindu festivals",
+   "subtitle": "आंध्र प्रदेश · Tirupati",
+   "reason": "क्षेत्र-क्रॉलर (district-अनुभाग-खनन): festival उम्मीदवार — प्रकाशन पूर्व मानव-सत्यापन आवश्यक",
+   "source_file": "gondwana_regions.json",
+   "record_id": "district:ap/tirupati",
+   "payload": {
+    "unit_id": "district:ap/tirupati",
+    "entity": {
+     "kind": "festival",
+     "name_hi": "Hindu festivals",
+     "desc_hi": "The city celebrates all major List of Hindu festivals|Hindu festivals , including Sankranti , Ugadi , Krishna Janmashtami , Maha Shivaratri , Ganesh Chaturthi , Deepavali , Rama Navami , and Kartik Poornima . Srivari Brahmotsavam is a nine",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Tirupati"
+     ],
+     "added": "crawl",
+     "verify": true
+    }
+   },
+   "status": "pending",
+   "added": "2026-11-30",
+   "added_by": "region-crawl",
+   "decision": null,
+   "decided_by": null,
+   "decided_at": null,
+   "note": ""
+  },
+  {
+   "id": "region:district-ap-tirupati-28f57996",
+   "kind": "region",
+   "subtype": "place",
+   "title": "Tirumala Venkateswara Temple",
+   "subtitle": "आंध्र प्रदेश · Tirupati",
+   "reason": "क्षेत्र-क्रॉलर (district-अनुभाग-खनन): place उम्मीदवार — प्रकाशन पूर्व मानव-सत्यापन आवश्यक",
+   "source_file": "gondwana_regions.json",
+   "record_id": "district:ap/tirupati",
+   "payload": {
+    "unit_id": "district:ap/tirupati",
+    "entity": {
+     "kind": "place",
+     "name_hi": "Tirumala Venkateswara Temple",
+     "desc_hi": "The Tirumala Venkateswara Temple and a number of other temples in and around the city attract large numbers of tourists. {{cite web|title=Tirupati Tour – Andhra Pradesh Tourism|url=http://www.aptdc.gov.in/tirupathi.html|website=www.aptd",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Tirupati"
+     ],
+     "added": "crawl",
+     "verify": true
+    }
+   },
+   "status": "pending",
+   "added": "2026-11-30",
+   "added_by": "region-crawl",
+   "decision": null,
+   "decided_by": null,
+   "decided_at": null,
+   "note": ""
+  },
+  {
+   "id": "region:district-ap-sri-potti-sri-ramulu-nellore-26a91f8d",
+   "kind": "region",
+   "subtype": "place",
+   "title": "Mypadu Beach",
+   "subtitle": "आंध्र प्रदेश · Sri Potti Sri Ramulu Nellore",
+   "reason": "क्षेत्र-क्रॉलर (district-अनुभाग-खनन): place उम्मीदवार — प्रकाशन पूर्व मानव-सत्यापन आवश्यक",
+   "source_file": "gondwana_regions.json",
+   "record_id": "district:ap/sri-potti-sri-ramulu-nellore",
+   "payload": {
+    "unit_id": "district:ap/sri-potti-sri-ramulu-nellore",
+    "entity": {
+     "kind": "place",
+     "name_hi": "Mypadu Beach",
+     "desc_hi": "f |access-date=2023-06-28 |year=2023 }} </ref> Mypadu Beach , Koduru Beach are popular beaches in the district. </ref>",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Sri_Potti_Sri_Ramulu_Nellore_district"
+     ],
+     "added": "crawl",
+     "verify": true
+    }
+   },
+   "status": "pending",
+   "added": "2026-11-30",
+   "added_by": "region-crawl",
+   "decision": null,
+   "decided_by": null,
+   "decided_at": null,
+   "note": ""
+  },
+  {
+   "id": "region:district-ap-sri-potti-sri-ramulu-nellore-934e478b",
+   "kind": "region",
+   "subtype": "place",
+   "title": "Udayagiri Fort",
+   "subtitle": "आंध्र प्रदेश · Sri Potti Sri Ramulu Nellore",
+   "reason": "क्षेत्र-क्रॉलर (district-अनुभाग-खनन): place उम्मीदवार — प्रकाशन पूर्व मानव-सत्यापन आवश्यक",
+   "source_file": "gondwana_regions.json",
+   "record_id": "district:ap/sri-potti-sri-ramulu-nellore",
+   "payload": {
+    "unit_id": "district:ap/sri-potti-sri-ramulu-nellore",
+    "entity": {
+     "kind": "place",
+     "name_hi": "Udayagiri Fort",
+     "desc_hi": "sila Dam|Somasila dam on Pennar river, Kandaleru Dam|Kandaleru dam on Kandaleru river are popular with tourists. Udayagiri Fort at a height of 3079 feet is in ruins. Ranganatha temple, Balakrishna mandiram, Paruveta Mandapam, Chinna Masjid and pedda Masjid reflect the various cul",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Sri_Potti_Sri_Ramulu_Nellore_district"
+     ],
+     "added": "crawl",
+     "verify": true
+    }
+   },
+   "status": "pending",
+   "added": "2026-11-30",
+   "added_by": "region-crawl",
+   "decision": null,
+   "decided_by": null,
+   "decided_at": null,
+   "note": ""
+  },
+  {
+   "id": "region:district-ap-sri-potti-sri-ramulu-nellore-acc60d5c",
+   "kind": "region",
+   "subtype": "place",
+   "title": "Kandaleru dam",
+   "subtitle": "आंध्र प्रदेश · Sri Potti Sri Ramulu Nellore",
+   "reason": "क्षेत्र-क्रॉलर (district-अनुभाग-खनन): place उम्मीदवार — प्रकाशन पूर्व मानव-सत्यापन आवश्यक",
+   "source_file": "gondwana_regions.json",
+   "record_id": "district:ap/sri-potti-sri-ramulu-nellore",
+   "payload": {
+    "unit_id": "district:ap/sri-potti-sri-ramulu-nellore",
+    "entity": {
+     "kind": "place",
+     "name_hi": "Kandaleru dam",
+     "desc_hi": "the banks of the Kanlangi river. Chengalamma Jatara is celebrated here. Somasila Dam|Somasila dam on Pennar river, Kandaleru Dam|Kandaleru dam on Kandaleru river are popular with tourists. Udayagiri Fort at a height of 3079 feet is in ruins. Ranganatha temple, Balakrishna mandira",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Sri_Potti_Sri_Ramulu_Nellore_district"
+     ],
+     "added": "crawl",
+     "verify": true
+    }
+   },
+   "status": "pending",
+   "added": "2026-11-30",
+   "added_by": "region-crawl",
+   "decision": null,
+   "decided_by": null,
+   "decided_at": null,
+   "note": ""
+  },
+  {
+   "id": "region:district-ap-sri-potti-sri-ramulu-nellore-3124c4cb",
+   "kind": "region",
+   "subtype": "place",
+   "title": "Somasila dam",
+   "subtitle": "आंध्र प्रदेश · Sri Potti Sri Ramulu Nellore",
+   "reason": "क्षेत्र-क्रॉलर (district-अनुभाग-खनन): place उम्मीदवार — प्रकाशन पूर्व मानव-सत्यापन आवश्यक",
+   "source_file": "gondwana_regions.json",
+   "record_id": "district:ap/sri-potti-sri-ramulu-nellore",
+   "payload": {
+    "unit_id": "district:ap/sri-potti-sri-ramulu-nellore",
+    "entity": {
+     "kind": "place",
+     "name_hi": "Somasila dam",
+     "desc_hi": "the village of Sullurpeta . It was built on the banks of the Kanlangi river. Chengalamma Jatara is celebrated here. Somasila Dam|Somasila dam on Pennar river, Kandaleru Dam|Kandaleru dam on Kandaleru river are popular with tourists. Udayagiri Fort at a height of 3079 feet is in r",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Sri_Potti_Sri_Ramulu_Nellore_district"
+     ],
+     "added": "crawl",
+     "verify": true
+    }
+   },
+   "status": "pending",
+   "added": "2026-11-30",
+   "added_by": "region-crawl",
+   "decision": null,
+   "decided_by": null,
+   "decided_at": null,
+   "note": ""
+  },
+  {
+   "id": "region:district-ap-sri-potti-sri-ramulu-nellore-5e247946",
+   "kind": "region",
+   "subtype": "place",
+   "title": "Sullurpeta",
+   "subtitle": "आंध्र प्रदेश · Sri Potti Sri Ramulu Nellore",
+   "reason": "क्षेत्र-क्रॉलर (district-अनुभाग-खनन): place उम्मीदवार — प्रकाशन पूर्व मानव-सत्यापन आवश्यक",
+   "source_file": "gondwana_regions.json",
+   "record_id": "district:ap/sri-potti-sri-ramulu-nellore",
+   "payload": {
+    "unit_id": "district:ap/sri-potti-sri-ramulu-nellore",
+    "entity": {
+     "kind": "place",
+     "name_hi": "Sullurpeta",
+     "desc_hi": "mhaswamy. It is one of the Nava Narasimhas (nine manifestations). Chengalamma Parameswari temple lies in the village of Sullurpeta . It was built on the banks of the Kanlangi river. Chengalamma Jatara is celebrated here. Somasila Dam|Somasila dam on Pennar river, Kandaleru Dam|Ka",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Sri_Potti_Sri_Ramulu_Nellore_district"
+     ],
+     "added": "crawl",
+     "verify": true
+    }
+   },
+   "status": "pending",
+   "added": "2026-11-30",
+   "added_by": "region-crawl",
+   "decision": null,
+   "decided_by": null,
+   "decided_at": null,
+   "note": ""
+  },
+  {
+   "id": "region:district-ap-sri-potti-sri-ramulu-nellore-d799d031",
+   "kind": "region",
+   "subtype": "place",
+   "title": "Penchalakona",
+   "subtitle": "आंध्र प्रदेश · Sri Potti Sri Ramulu Nellore",
+   "reason": "क्षेत्र-क्रॉलर (district-अनुभाग-खनन): place उम्मीदवार — प्रकाशन पूर्व मानव-सत्यापन आवश्यक",
+   "source_file": "gondwana_regions.json",
+   "record_id": "district:ap/sri-potti-sri-ramulu-nellore",
+   "payload": {
+    "unit_id": "district:ap/sri-potti-sri-ramulu-nellore",
+    "entity": {
+     "kind": "place",
+     "name_hi": "Penchalakona",
+     "desc_hi": "as said to be done by the poet Tikkana based at this place. Lord Narasimha appears as a huge of rock in ‘Yoga mudra' in Penchalakona . The deity is known as Somasila Narasimhaswamy. It is one of the Nava Narasimhas (nine manifestations). Chengalamma Parameswari temple lies in the",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Sri_Potti_Sri_Ramulu_Nellore_district"
+     ],
+     "added": "crawl",
+     "verify": true
+    }
+   },
+   "status": "pending",
+   "added": "2026-11-30",
+   "added_by": "region-crawl",
+   "decision": null,
+   "decided_by": null,
+   "decided_at": null,
+   "note": ""
+  },
   {
    "id": "region:district-ap-prakasam-9bb0a457",
    "kind": "region",

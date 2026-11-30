@@ -18,11 +18,11 @@
    "place": "धार्मिक/दर्शन स्थल",
    "story": "लोक-कथा (बुजुर्ग-वाणी)"
   },
-  "updated": "2026-11-29T02:29:11+00:00",
+  "updated": "2026-11-30T02:51:53+00:00",
   "coverage": {
    "states": 29,
    "districts": 776,
-   "tehsils": 264,
+   "tehsils": 341,
    "posts": 0,
    "panchayats": 0,
    "villages": 0,
@@ -9595,6 +9595,622 @@
    "parent": "district:ap/prakasam",
    "entities": [],
    "source_admin": "https://en.wikipedia.org/wiki/Prakasam_district"
+  },
+  {
+   "id": "tehsil:ap/sri-potti-sri-ramulu-nellore/allur",
+   "level": "tehsil",
+   "name_hi": "Allur",
+   "parent": "district:ap/sri-potti-sri-ramulu-nellore",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Potti_Sri_Ramulu_Nellore_district"
+  },
+  {
+   "id": "tehsil:ap/sri-potti-sri-ramulu-nellore/ananthasagaram",
+   "level": "tehsil",
+   "name_hi": "Ananthasagaram",
+   "parent": "district:ap/sri-potti-sri-ramulu-nellore",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Potti_Sri_Ramulu_Nellore_district"
+  },
+  {
+   "id": "tehsil:ap/sri-potti-sri-ramulu-nellore/anumasamudrampeta",
+   "level": "tehsil",
+   "name_hi": "Anumasamudrampeta",
+   "parent": "district:ap/sri-potti-sri-ramulu-nellore",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Potti_Sri_Ramulu_Nellore_district"
+  },
+  {
+   "id": "tehsil:ap/sri-potti-sri-ramulu-nellore/atmakur",
+   "level": "tehsil",
+   "name_hi": "Atmakur",
+   "parent": "district:ap/sri-potti-sri-ramulu-nellore",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Potti_Sri_Ramulu_Nellore_district"
+  },
+  {
+   "id": "tehsil:ap/sri-potti-sri-ramulu-nellore/atmakur-revenue-division",
+   "level": "tehsil",
+   "name_hi": "Atmakur revenue division",
+   "parent": "district:ap/sri-potti-sri-ramulu-nellore",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Potti_Sri_Ramulu_Nellore_district"
+  },
+  {
+   "id": "tehsil:ap/sri-potti-sri-ramulu-nellore/bogole",
+   "level": "tehsil",
+   "name_hi": "Bogole",
+   "parent": "district:ap/sri-potti-sri-ramulu-nellore",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Potti_Sri_Ramulu_Nellore_district"
+  },
+  {
+   "id": "tehsil:ap/sri-potti-sri-ramulu-nellore/buchireddypalem",
+   "level": "tehsil",
+   "name_hi": "Buchireddypalem",
+   "parent": "district:ap/sri-potti-sri-ramulu-nellore",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Potti_Sri_Ramulu_Nellore_district"
+  },
+  {
+   "id": "tehsil:ap/sri-potti-sri-ramulu-nellore/chejerla",
+   "level": "tehsil",
+   "name_hi": "Chejerla",
+   "parent": "district:ap/sri-potti-sri-ramulu-nellore",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Potti_Sri_Ramulu_Nellore_district"
+  },
+  {
+   "id": "tehsil:ap/sri-potti-sri-ramulu-nellore/chillakur",
+   "level": "tehsil",
+   "name_hi": "Chillakur",
+   "parent": "district:ap/sri-potti-sri-ramulu-nellore",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Potti_Sri_Ramulu_Nellore_district"
+  },
+  {
+   "id": "tehsil:ap/sri-potti-sri-ramulu-nellore/dagadarthi",
+   "level": "tehsil",
+   "name_hi": "Dagadarthi",
+   "parent": "district:ap/sri-potti-sri-ramulu-nellore",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Potti_Sri_Ramulu_Nellore_district"
+  },
+  {
+   "id": "tehsil:ap/sri-potti-sri-ramulu-nellore/duttalur",
+   "level": "tehsil",
+   "name_hi": "Duttalur",
+   "parent": "district:ap/sri-potti-sri-ramulu-nellore",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Potti_Sri_Ramulu_Nellore_district"
+  },
+  {
+   "id": "tehsil:ap/sri-potti-sri-ramulu-nellore/gudur",
+   "level": "tehsil",
+   "name_hi": "Gudur",
+   "parent": "district:ap/sri-potti-sri-ramulu-nellore",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Potti_Sri_Ramulu_Nellore_district"
+  },
+  {
+   "id": "tehsil:ap/sri-potti-sri-ramulu-nellore/gudur-revenue-division",
+   "level": "tehsil",
+   "name_hi": "Gudur revenue division",
+   "parent": "district:ap/sri-potti-sri-ramulu-nellore",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Potti_Sri_Ramulu_Nellore_district"
+  },
+  {
+   "id": "tehsil:ap/sri-potti-sri-ramulu-nellore/indukurpet",
+   "level": "tehsil",
+   "name_hi": "Indukurpet",
+   "parent": "district:ap/sri-potti-sri-ramulu-nellore",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Potti_Sri_Ramulu_Nellore_district"
+  },
+  {
+   "id": "tehsil:ap/sri-potti-sri-ramulu-nellore/jaladanki",
+   "level": "tehsil",
+   "name_hi": "Jaladanki",
+   "parent": "district:ap/sri-potti-sri-ramulu-nellore",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Potti_Sri_Ramulu_Nellore_district"
+  },
+  {
+   "id": "tehsil:ap/sri-potti-sri-ramulu-nellore/kaligiri",
+   "level": "tehsil",
+   "name_hi": "Kaligiri",
+   "parent": "district:ap/sri-potti-sri-ramulu-nellore",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Potti_Sri_Ramulu_Nellore_district"
+  },
+  {
+   "id": "tehsil:ap/sri-potti-sri-ramulu-nellore/kaluvoya",
+   "level": "tehsil",
+   "name_hi": "Kaluvoya",
+   "parent": "district:ap/sri-potti-sri-ramulu-nellore",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Potti_Sri_Ramulu_Nellore_district"
+  },
+  {
+   "id": "tehsil:ap/sri-potti-sri-ramulu-nellore/kavali",
+   "level": "tehsil",
+   "name_hi": "Kavali",
+   "parent": "district:ap/sri-potti-sri-ramulu-nellore",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Potti_Sri_Ramulu_Nellore_district"
+  },
+  {
+   "id": "tehsil:ap/sri-potti-sri-ramulu-nellore/kavali-revenue-division",
+   "level": "tehsil",
+   "name_hi": "Kavali revenue division",
+   "parent": "district:ap/sri-potti-sri-ramulu-nellore",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Potti_Sri_Ramulu_Nellore_district"
+  },
+  {
+   "id": "tehsil:ap/sri-potti-sri-ramulu-nellore/kodavalur",
+   "level": "tehsil",
+   "name_hi": "Kodavalur",
+   "parent": "district:ap/sri-potti-sri-ramulu-nellore",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Potti_Sri_Ramulu_Nellore_district"
+  },
+  {
+   "id": "tehsil:ap/sri-potti-sri-ramulu-nellore/kondapuram",
+   "level": "tehsil",
+   "name_hi": "Kondapuram",
+   "parent": "district:ap/sri-potti-sri-ramulu-nellore",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Potti_Sri_Ramulu_Nellore_district"
+  },
+  {
+   "id": "tehsil:ap/sri-potti-sri-ramulu-nellore/kota",
+   "level": "tehsil",
+   "name_hi": "Kota",
+   "parent": "district:ap/sri-potti-sri-ramulu-nellore",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Potti_Sri_Ramulu_Nellore_district"
+  },
+  {
+   "id": "tehsil:ap/sri-potti-sri-ramulu-nellore/kovur",
+   "level": "tehsil",
+   "name_hi": "Kovur",
+   "parent": "district:ap/sri-potti-sri-ramulu-nellore",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Potti_Sri_Ramulu_Nellore_district"
+  },
+  {
+   "id": "tehsil:ap/sri-potti-sri-ramulu-nellore/manubolu",
+   "level": "tehsil",
+   "name_hi": "Manubolu",
+   "parent": "district:ap/sri-potti-sri-ramulu-nellore",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Potti_Sri_Ramulu_Nellore_district"
+  },
+  {
+   "id": "tehsil:ap/sri-potti-sri-ramulu-nellore/marripadu",
+   "level": "tehsil",
+   "name_hi": "Marripadu",
+   "parent": "district:ap/sri-potti-sri-ramulu-nellore",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Potti_Sri_Ramulu_Nellore_district"
+  },
+  {
+   "id": "tehsil:ap/sri-potti-sri-ramulu-nellore/muthukur",
+   "level": "tehsil",
+   "name_hi": "Muthukur",
+   "parent": "district:ap/sri-potti-sri-ramulu-nellore",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Potti_Sri_Ramulu_Nellore_district"
+  },
+  {
+   "id": "tehsil:ap/sri-potti-sri-ramulu-nellore/nellore-revenue-division",
+   "level": "tehsil",
+   "name_hi": "Nellore revenue division",
+   "parent": "district:ap/sri-potti-sri-ramulu-nellore",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Potti_Sri_Ramulu_Nellore_district"
+  },
+  {
+   "id": "tehsil:ap/sri-potti-sri-ramulu-nellore/nellore-rural",
+   "level": "tehsil",
+   "name_hi": "Nellore rural",
+   "parent": "district:ap/sri-potti-sri-ramulu-nellore",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Potti_Sri_Ramulu_Nellore_district"
+  },
+  {
+   "id": "tehsil:ap/sri-potti-sri-ramulu-nellore/nellore-urban",
+   "level": "tehsil",
+   "name_hi": "Nellore urban",
+   "parent": "district:ap/sri-potti-sri-ramulu-nellore",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Potti_Sri_Ramulu_Nellore_district"
+  },
+  {
+   "id": "tehsil:ap/sri-potti-sri-ramulu-nellore/podalakur",
+   "level": "tehsil",
+   "name_hi": "Podalakur",
+   "parent": "district:ap/sri-potti-sri-ramulu-nellore",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Potti_Sri_Ramulu_Nellore_district"
+  },
+  {
+   "id": "tehsil:ap/sri-potti-sri-ramulu-nellore/rapur",
+   "level": "tehsil",
+   "name_hi": "Rapur",
+   "parent": "district:ap/sri-potti-sri-ramulu-nellore",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Potti_Sri_Ramulu_Nellore_district"
+  },
+  {
+   "id": "tehsil:ap/sri-potti-sri-ramulu-nellore/sangam",
+   "level": "tehsil",
+   "name_hi": "Sangam",
+   "parent": "district:ap/sri-potti-sri-ramulu-nellore",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Potti_Sri_Ramulu_Nellore_district"
+  },
+  {
+   "id": "tehsil:ap/sri-potti-sri-ramulu-nellore/seetharamapuram",
+   "level": "tehsil",
+   "name_hi": "Seetharamapuram",
+   "parent": "district:ap/sri-potti-sri-ramulu-nellore",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Potti_Sri_Ramulu_Nellore_district"
+  },
+  {
+   "id": "tehsil:ap/sri-potti-sri-ramulu-nellore/sydapuram",
+   "level": "tehsil",
+   "name_hi": "Sydapuram",
+   "parent": "district:ap/sri-potti-sri-ramulu-nellore",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Potti_Sri_Ramulu_Nellore_district"
+  },
+  {
+   "id": "tehsil:ap/sri-potti-sri-ramulu-nellore/thotapalli-gudur",
+   "level": "tehsil",
+   "name_hi": "Thotapalli Gudur",
+   "parent": "district:ap/sri-potti-sri-ramulu-nellore",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Potti_Sri_Ramulu_Nellore_district"
+  },
+  {
+   "id": "tehsil:ap/sri-potti-sri-ramulu-nellore/udayagiri",
+   "level": "tehsil",
+   "name_hi": "Udayagiri",
+   "parent": "district:ap/sri-potti-sri-ramulu-nellore",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Potti_Sri_Ramulu_Nellore_district"
+  },
+  {
+   "id": "tehsil:ap/sri-potti-sri-ramulu-nellore/varikuntapadu",
+   "level": "tehsil",
+   "name_hi": "Varikuntapadu",
+   "parent": "district:ap/sri-potti-sri-ramulu-nellore",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Potti_Sri_Ramulu_Nellore_district"
+  },
+  {
+   "id": "tehsil:ap/sri-potti-sri-ramulu-nellore/venkatachalam",
+   "level": "tehsil",
+   "name_hi": "Venkatachalam",
+   "parent": "district:ap/sri-potti-sri-ramulu-nellore",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Potti_Sri_Ramulu_Nellore_district"
+  },
+  {
+   "id": "tehsil:ap/sri-potti-sri-ramulu-nellore/vidavalur",
+   "level": "tehsil",
+   "name_hi": "Vidavalur",
+   "parent": "district:ap/sri-potti-sri-ramulu-nellore",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Potti_Sri_Ramulu_Nellore_district"
+  },
+  {
+   "id": "tehsil:ap/sri-potti-sri-ramulu-nellore/vinjamur",
+   "level": "tehsil",
+   "name_hi": "Vinjamur",
+   "parent": "district:ap/sri-potti-sri-ramulu-nellore",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Potti_Sri_Ramulu_Nellore_district"
+  },
+  {
+   "id": "tehsil:ap/sri-sathya-sai/agali",
+   "level": "tehsil",
+   "name_hi": "Agali",
+   "parent": "district:ap/sri-sathya-sai",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Sathya_Sai_district"
+  },
+  {
+   "id": "tehsil:ap/sri-sathya-sai/amadagur",
+   "level": "tehsil",
+   "name_hi": "Amadagur",
+   "parent": "district:ap/sri-sathya-sai",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Sathya_Sai_district"
+  },
+  {
+   "id": "tehsil:ap/sri-sathya-sai/amarapuram",
+   "level": "tehsil",
+   "name_hi": "Amarapuram",
+   "parent": "district:ap/sri-sathya-sai",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Sathya_Sai_district"
+  },
+  {
+   "id": "tehsil:ap/sri-sathya-sai/bathalapalle",
+   "level": "tehsil",
+   "name_hi": "Bathalapalle",
+   "parent": "district:ap/sri-sathya-sai",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Sathya_Sai_district"
+  },
+  {
+   "id": "tehsil:ap/sri-sathya-sai/bukkapatnam",
+   "level": "tehsil",
+   "name_hi": "Bukkapatnam",
+   "parent": "district:ap/sri-sathya-sai",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Sathya_Sai_district"
+  },
+  {
+   "id": "tehsil:ap/sri-sathya-sai/chennekothapalle",
+   "level": "tehsil",
+   "name_hi": "Chennekothapalle",
+   "parent": "district:ap/sri-sathya-sai",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Sathya_Sai_district"
+  },
+  {
+   "id": "tehsil:ap/sri-sathya-sai/chilamathur",
+   "level": "tehsil",
+   "name_hi": "Chilamathur",
+   "parent": "district:ap/sri-sathya-sai",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Sathya_Sai_district"
+  },
+  {
+   "id": "tehsil:ap/sri-sathya-sai/dharmavaram",
+   "level": "tehsil",
+   "name_hi": "Dharmavaram",
+   "parent": "district:ap/sri-sathya-sai",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Sathya_Sai_district"
+  },
+  {
+   "id": "tehsil:ap/sri-sathya-sai/dharmavaram-revenue-division",
+   "level": "tehsil",
+   "name_hi": "Dharmavaram revenue division",
+   "parent": "district:ap/sri-sathya-sai",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Sathya_Sai_district"
+  },
+  {
+   "id": "tehsil:ap/sri-sathya-sai/gandlapenta",
+   "level": "tehsil",
+   "name_hi": "Gandlapenta",
+   "parent": "district:ap/sri-sathya-sai",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Sathya_Sai_district"
+  },
+  {
+   "id": "tehsil:ap/sri-sathya-sai/gorantla-sri-sathya-sai",
+   "level": "tehsil",
+   "name_hi": "Gorantla, Sri Sathya Sai",
+   "parent": "district:ap/sri-sathya-sai",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Sathya_Sai_district"
+  },
+  {
+   "id": "tehsil:ap/sri-sathya-sai/gudibanda",
+   "level": "tehsil",
+   "name_hi": "Gudibanda",
+   "parent": "district:ap/sri-sathya-sai",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Sathya_Sai_district"
+  },
+  {
+   "id": "tehsil:ap/sri-sathya-sai/hindupur",
+   "level": "tehsil",
+   "name_hi": "Hindupur",
+   "parent": "district:ap/sri-sathya-sai",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Sathya_Sai_district"
+  },
+  {
+   "id": "tehsil:ap/sri-sathya-sai/kadiri",
+   "level": "tehsil",
+   "name_hi": "Kadiri",
+   "parent": "district:ap/sri-sathya-sai",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Sathya_Sai_district"
+  },
+  {
+   "id": "tehsil:ap/sri-sathya-sai/kadiri-revenue-division",
+   "level": "tehsil",
+   "name_hi": "Kadiri revenue division",
+   "parent": "district:ap/sri-sathya-sai",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Sathya_Sai_district"
+  },
+  {
+   "id": "tehsil:ap/sri-sathya-sai/kanaganapalle",
+   "level": "tehsil",
+   "name_hi": "Kanaganapalle",
+   "parent": "district:ap/sri-sathya-sai",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Sathya_Sai_district"
+  },
+  {
+   "id": "tehsil:ap/sri-sathya-sai/kothacheruvu",
+   "level": "tehsil",
+   "name_hi": "Kothacheruvu",
+   "parent": "district:ap/sri-sathya-sai",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Sathya_Sai_district"
+  },
+  {
+   "id": "tehsil:ap/sri-sathya-sai/lepakshi",
+   "level": "tehsil",
+   "name_hi": "Lepakshi",
+   "parent": "district:ap/sri-sathya-sai",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Sathya_Sai_district"
+  },
+  {
+   "id": "tehsil:ap/sri-sathya-sai/madakasira",
+   "level": "tehsil",
+   "name_hi": "Madakasira",
+   "parent": "district:ap/sri-sathya-sai",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Sathya_Sai_district"
+  },
+  {
+   "id": "tehsil:ap/sri-sathya-sai/madakasira-revenue-division",
+   "level": "tehsil",
+   "name_hi": "Madakasira revenue division",
+   "parent": "district:ap/sri-sathya-sai",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Sathya_Sai_district"
+  },
+  {
+   "id": "tehsil:ap/sri-sathya-sai/mudigubba",
+   "level": "tehsil",
+   "name_hi": "Mudigubba",
+   "parent": "district:ap/sri-sathya-sai",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Sathya_Sai_district"
+  },
+  {
+   "id": "tehsil:ap/sri-sathya-sai/nallacheruvu",
+   "level": "tehsil",
+   "name_hi": "Nallacheruvu",
+   "parent": "district:ap/sri-sathya-sai",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Sathya_Sai_district"
+  },
+  {
+   "id": "tehsil:ap/sri-sathya-sai/nallamada",
+   "level": "tehsil",
+   "name_hi": "Nallamada",
+   "parent": "district:ap/sri-sathya-sai",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Sathya_Sai_district"
+  },
+  {
+   "id": "tehsil:ap/sri-sathya-sai/nambulapulakunta",
+   "level": "tehsil",
+   "name_hi": "Nambulapulakunta",
+   "parent": "district:ap/sri-sathya-sai",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Sathya_Sai_district"
+  },
+  {
+   "id": "tehsil:ap/sri-sathya-sai/obuladevaracheruvu",
+   "level": "tehsil",
+   "name_hi": "Obuladevaracheruvu",
+   "parent": "district:ap/sri-sathya-sai",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Sathya_Sai_district"
+  },
+  {
+   "id": "tehsil:ap/sri-sathya-sai/parigi",
+   "level": "tehsil",
+   "name_hi": "Parigi",
+   "parent": "district:ap/sri-sathya-sai",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Sathya_Sai_district"
+  },
+  {
+   "id": "tehsil:ap/sri-sathya-sai/penukonda",
+   "level": "tehsil",
+   "name_hi": "Penukonda",
+   "parent": "district:ap/sri-sathya-sai",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Sathya_Sai_district"
+  },
+  {
+   "id": "tehsil:ap/sri-sathya-sai/penukonda-revenue-division",
+   "level": "tehsil",
+   "name_hi": "Penukonda revenue division",
+   "parent": "district:ap/sri-sathya-sai",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Sathya_Sai_district"
+  },
+  {
+   "id": "tehsil:ap/sri-sathya-sai/puttaparthi",
+   "level": "tehsil",
+   "name_hi": "Puttaparthi",
+   "parent": "district:ap/sri-sathya-sai",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Sathya_Sai_district"
+  },
+  {
+   "id": "tehsil:ap/sri-sathya-sai/puttaparthi-revenue-division",
+   "level": "tehsil",
+   "name_hi": "Puttaparthi revenue division",
+   "parent": "district:ap/sri-sathya-sai",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Sathya_Sai_district"
+  },
+  {
+   "id": "tehsil:ap/sri-sathya-sai/ramagiri",
+   "level": "tehsil",
+   "name_hi": "Ramagiri",
+   "parent": "district:ap/sri-sathya-sai",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Sathya_Sai_district"
+  },
+  {
+   "id": "tehsil:ap/sri-sathya-sai/roddam",
+   "level": "tehsil",
+   "name_hi": "Roddam",
+   "parent": "district:ap/sri-sathya-sai",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Sathya_Sai_district"
+  },
+  {
+   "id": "tehsil:ap/sri-sathya-sai/rolla",
+   "level": "tehsil",
+   "name_hi": "Rolla",
+   "parent": "district:ap/sri-sathya-sai",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Sathya_Sai_district"
+  },
+  {
+   "id": "tehsil:ap/sri-sathya-sai/somandepalle",
+   "level": "tehsil",
+   "name_hi": "Somandepalle",
+   "parent": "district:ap/sri-sathya-sai",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Sathya_Sai_district"
+  },
+  {
+   "id": "tehsil:ap/sri-sathya-sai/tadimarri",
+   "level": "tehsil",
+   "name_hi": "Tadimarri",
+   "parent": "district:ap/sri-sathya-sai",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Sathya_Sai_district"
+  },
+  {
+   "id": "tehsil:ap/sri-sathya-sai/talupula",
+   "level": "tehsil",
+   "name_hi": "Talupula",
+   "parent": "district:ap/sri-sathya-sai",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Sathya_Sai_district"
+  },
+  {
+   "id": "tehsil:ap/sri-sathya-sai/tanakal",
+   "level": "tehsil",
+   "name_hi": "Tanakal",
+   "parent": "district:ap/sri-sathya-sai",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/Sri_Sathya_Sai_district"
   },
   {
    "id": "tehsil:cg/kabirdham/bodla",
