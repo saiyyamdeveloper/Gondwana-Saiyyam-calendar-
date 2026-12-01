@@ -18,11 +18,11 @@
    "place": "धार्मिक/दर्शन स्थल",
    "story": "लोक-कथा (बुजुर्ग-वाणी)"
   },
-  "updated": "2026-11-30T02:51:53+00:00",
+  "updated": "2026-12-01T10:05:47+00:00",
   "coverage": {
    "states": 29,
    "districts": 776,
-   "tehsils": 341,
+   "tehsils": 411,
    "posts": 0,
    "panchayats": 0,
    "villages": 0,
@@ -10211,6 +10211,566 @@
    "parent": "district:ap/sri-sathya-sai",
    "entities": [],
    "source_admin": "https://en.wikipedia.org/wiki/Sri_Sathya_Sai_district"
+  },
+  {
+   "id": "tehsil:ap/west-godavari/achanta",
+   "level": "tehsil",
+   "name_hi": "Achanta",
+   "parent": "district:ap/west-godavari",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/West_Godavari"
+  },
+  {
+   "id": "tehsil:ap/west-godavari/akiveedu",
+   "level": "tehsil",
+   "name_hi": "Akiveedu",
+   "parent": "district:ap/west-godavari",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/West_Godavari"
+  },
+  {
+   "id": "tehsil:ap/west-godavari/attili",
+   "level": "tehsil",
+   "name_hi": "Attili",
+   "parent": "district:ap/west-godavari",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/West_Godavari"
+  },
+  {
+   "id": "tehsil:ap/west-godavari/bhimavaram",
+   "level": "tehsil",
+   "name_hi": "Bhimavaram",
+   "parent": "district:ap/west-godavari",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/West_Godavari"
+  },
+  {
+   "id": "tehsil:ap/west-godavari/bhimavaram-revenue-division",
+   "level": "tehsil",
+   "name_hi": "Bhimavaram revenue division",
+   "parent": "district:ap/west-godavari",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/West_Godavari"
+  },
+  {
+   "id": "tehsil:ap/west-godavari/ganapavaram",
+   "level": "tehsil",
+   "name_hi": "Ganapavaram",
+   "parent": "district:ap/west-godavari",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/West_Godavari"
+  },
+  {
+   "id": "tehsil:ap/west-godavari/iragavaram",
+   "level": "tehsil",
+   "name_hi": "Iragavaram",
+   "parent": "district:ap/west-godavari",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/West_Godavari"
+  },
+  {
+   "id": "tehsil:ap/west-godavari/kalla",
+   "level": "tehsil",
+   "name_hi": "Kalla",
+   "parent": "district:ap/west-godavari",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/West_Godavari"
+  },
+  {
+   "id": "tehsil:ap/west-godavari/mandals",
+   "level": "tehsil",
+   "name_hi": "mandals",
+   "parent": "district:ap/west-godavari",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/West_Godavari"
+  },
+  {
+   "id": "tehsil:ap/west-godavari/mogalthur",
+   "level": "tehsil",
+   "name_hi": "Mogalthur",
+   "parent": "district:ap/west-godavari",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/West_Godavari"
+  },
+  {
+   "id": "tehsil:ap/west-godavari/narasapuram",
+   "level": "tehsil",
+   "name_hi": "Narasapuram",
+   "parent": "district:ap/west-godavari",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/West_Godavari"
+  },
+  {
+   "id": "tehsil:ap/west-godavari/narasapuram-revenue-division",
+   "level": "tehsil",
+   "name_hi": "Narasapuram revenue division",
+   "parent": "district:ap/west-godavari",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/West_Godavari"
+  },
+  {
+   "id": "tehsil:ap/west-godavari/palakoderu",
+   "level": "tehsil",
+   "name_hi": "Palakoderu",
+   "parent": "district:ap/west-godavari",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/West_Godavari"
+  },
+  {
+   "id": "tehsil:ap/west-godavari/palakollu",
+   "level": "tehsil",
+   "name_hi": "Palakollu",
+   "parent": "district:ap/west-godavari",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/West_Godavari"
+  },
+  {
+   "id": "tehsil:ap/west-godavari/pentapadu",
+   "level": "tehsil",
+   "name_hi": "Pentapadu",
+   "parent": "district:ap/west-godavari",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/West_Godavari"
+  },
+  {
+   "id": "tehsil:ap/west-godavari/penugonda",
+   "level": "tehsil",
+   "name_hi": "Penugonda",
+   "parent": "district:ap/west-godavari",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/West_Godavari"
+  },
+  {
+   "id": "tehsil:ap/west-godavari/penumantra",
+   "level": "tehsil",
+   "name_hi": "Penumantra",
+   "parent": "district:ap/west-godavari",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/West_Godavari"
+  },
+  {
+   "id": "tehsil:ap/west-godavari/poduru",
+   "level": "tehsil",
+   "name_hi": "Poduru",
+   "parent": "district:ap/west-godavari",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/West_Godavari"
+  },
+  {
+   "id": "tehsil:ap/west-godavari/tadepalligudem",
+   "level": "tehsil",
+   "name_hi": "Tadepalligudem",
+   "parent": "district:ap/west-godavari",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/West_Godavari"
+  },
+  {
+   "id": "tehsil:ap/west-godavari/tadepalligudem-revenue-division",
+   "level": "tehsil",
+   "name_hi": "Tadepalligudem revenue division",
+   "parent": "district:ap/west-godavari",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/West_Godavari"
+  },
+  {
+   "id": "tehsil:ap/west-godavari/tanuku",
+   "level": "tehsil",
+   "name_hi": "Tanuku",
+   "parent": "district:ap/west-godavari",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/West_Godavari"
+  },
+  {
+   "id": "tehsil:ap/west-godavari/undi",
+   "level": "tehsil",
+   "name_hi": "Undi",
+   "parent": "district:ap/west-godavari",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/West_Godavari"
+  },
+  {
+   "id": "tehsil:ap/west-godavari/veeravasaram",
+   "level": "tehsil",
+   "name_hi": "Veeravasaram",
+   "parent": "district:ap/west-godavari",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/West_Godavari"
+  },
+  {
+   "id": "tehsil:ap/west-godavari/yelamanchili",
+   "level": "tehsil",
+   "name_hi": "Yelamanchili",
+   "parent": "district:ap/west-godavari",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/West_Godavari"
+  },
+  {
+   "id": "tehsil:ap/ysr-kadapa/atlur",
+   "level": "tehsil",
+   "name_hi": "Atlur",
+   "parent": "district:ap/ysr-kadapa",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/YSR_Kadapa_district"
+  },
+  {
+   "id": "tehsil:ap/ysr-kadapa/b-kodur",
+   "level": "tehsil",
+   "name_hi": "B. Kodur",
+   "parent": "district:ap/ysr-kadapa",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/YSR_Kadapa_district"
+  },
+  {
+   "id": "tehsil:ap/ysr-kadapa/badvel",
+   "level": "tehsil",
+   "name_hi": "Badvel",
+   "parent": "district:ap/ysr-kadapa",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/YSR_Kadapa_district"
+  },
+  {
+   "id": "tehsil:ap/ysr-kadapa/badvel-revenue-division",
+   "level": "tehsil",
+   "name_hi": "Badvel revenue division",
+   "parent": "district:ap/ysr-kadapa",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/YSR_Kadapa_district"
+  },
+  {
+   "id": "tehsil:ap/ysr-kadapa/brahmamgari-matam",
+   "level": "tehsil",
+   "name_hi": "Brahmamgari Matam",
+   "parent": "district:ap/ysr-kadapa",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/YSR_Kadapa_district"
+  },
+  {
+   "id": "tehsil:ap/ysr-kadapa/chakarayapet",
+   "level": "tehsil",
+   "name_hi": "Chakarayapet",
+   "parent": "district:ap/ysr-kadapa",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/YSR_Kadapa_district"
+  },
+  {
+   "id": "tehsil:ap/ysr-kadapa/chapadu",
+   "level": "tehsil",
+   "name_hi": "Chapadu",
+   "parent": "district:ap/ysr-kadapa",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/YSR_Kadapa_district"
+  },
+  {
+   "id": "tehsil:ap/ysr-kadapa/chennur",
+   "level": "tehsil",
+   "name_hi": "Chennur",
+   "parent": "district:ap/ysr-kadapa",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/YSR_Kadapa_district"
+  },
+  {
+   "id": "tehsil:ap/ysr-kadapa/chinthakommadinne",
+   "level": "tehsil",
+   "name_hi": "Chinthakommadinne",
+   "parent": "district:ap/ysr-kadapa",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/YSR_Kadapa_district"
+  },
+  {
+   "id": "tehsil:ap/ysr-kadapa/duvvur",
+   "level": "tehsil",
+   "name_hi": "Duvvur",
+   "parent": "district:ap/ysr-kadapa",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/YSR_Kadapa_district"
+  },
+  {
+   "id": "tehsil:ap/ysr-kadapa/gopavaram",
+   "level": "tehsil",
+   "name_hi": "Gopavaram",
+   "parent": "district:ap/ysr-kadapa",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/YSR_Kadapa_district"
+  },
+  {
+   "id": "tehsil:ap/ysr-kadapa/jammalamadugu",
+   "level": "tehsil",
+   "name_hi": "Jammalamadugu",
+   "parent": "district:ap/ysr-kadapa",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/YSR_Kadapa_district"
+  },
+  {
+   "id": "tehsil:ap/ysr-kadapa/jammalamadugu-revenue-division",
+   "level": "tehsil",
+   "name_hi": "Jammalamadugu revenue division",
+   "parent": "district:ap/ysr-kadapa",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/YSR_Kadapa_district"
+  },
+  {
+   "id": "tehsil:ap/ysr-kadapa/kadapa",
+   "level": "tehsil",
+   "name_hi": "Kadapa",
+   "parent": "district:ap/ysr-kadapa",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/YSR_Kadapa_district"
+  },
+  {
+   "id": "tehsil:ap/ysr-kadapa/kadapa-revenue-division",
+   "level": "tehsil",
+   "name_hi": "Kadapa revenue division",
+   "parent": "district:ap/ysr-kadapa",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/YSR_Kadapa_district"
+  },
+  {
+   "id": "tehsil:ap/ysr-kadapa/kalasapadu",
+   "level": "tehsil",
+   "name_hi": "Kalasapadu",
+   "parent": "district:ap/ysr-kadapa",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/YSR_Kadapa_district"
+  },
+  {
+   "id": "tehsil:ap/ysr-kadapa/kamalapuram",
+   "level": "tehsil",
+   "name_hi": "Kamalapuram",
+   "parent": "district:ap/ysr-kadapa",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/YSR_Kadapa_district"
+  },
+  {
+   "id": "tehsil:ap/ysr-kadapa/khajipeta",
+   "level": "tehsil",
+   "name_hi": "Khajipeta",
+   "parent": "district:ap/ysr-kadapa",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/YSR_Kadapa_district"
+  },
+  {
+   "id": "tehsil:ap/ysr-kadapa/kondapuram",
+   "level": "tehsil",
+   "name_hi": "Kondapuram",
+   "parent": "district:ap/ysr-kadapa",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/YSR_Kadapa_district"
+  },
+  {
+   "id": "tehsil:ap/ysr-kadapa/lingala",
+   "level": "tehsil",
+   "name_hi": "Lingala",
+   "parent": "district:ap/ysr-kadapa",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/YSR_Kadapa_district"
+  },
+  {
+   "id": "tehsil:ap/ysr-kadapa/mandal",
+   "level": "tehsil",
+   "name_hi": "mandal",
+   "parent": "district:ap/ysr-kadapa",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/YSR_Kadapa_district"
+  },
+  {
+   "id": "tehsil:ap/ysr-kadapa/muddanur",
+   "level": "tehsil",
+   "name_hi": "Muddanur",
+   "parent": "district:ap/ysr-kadapa",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/YSR_Kadapa_district"
+  },
+  {
+   "id": "tehsil:ap/ysr-kadapa/mydukur",
+   "level": "tehsil",
+   "name_hi": "Mydukur",
+   "parent": "district:ap/ysr-kadapa",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/YSR_Kadapa_district"
+  },
+  {
+   "id": "tehsil:ap/ysr-kadapa/mylavaram",
+   "level": "tehsil",
+   "name_hi": "Mylavaram",
+   "parent": "district:ap/ysr-kadapa",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/YSR_Kadapa_district"
+  },
+  {
+   "id": "tehsil:ap/ysr-kadapa/nandalur",
+   "level": "tehsil",
+   "name_hi": "Nandalur",
+   "parent": "district:ap/ysr-kadapa",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/YSR_Kadapa_district"
+  },
+  {
+   "id": "tehsil:ap/ysr-kadapa/peddamudium",
+   "level": "tehsil",
+   "name_hi": "Peddamudium",
+   "parent": "district:ap/ysr-kadapa",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/YSR_Kadapa_district"
+  },
+  {
+   "id": "tehsil:ap/ysr-kadapa/pendlimarri",
+   "level": "tehsil",
+   "name_hi": "Pendlimarri",
+   "parent": "district:ap/ysr-kadapa",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/YSR_Kadapa_district"
+  },
+  {
+   "id": "tehsil:ap/ysr-kadapa/porumamilla",
+   "level": "tehsil",
+   "name_hi": "Porumamilla",
+   "parent": "district:ap/ysr-kadapa",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/YSR_Kadapa_district"
+  },
+  {
+   "id": "tehsil:ap/ysr-kadapa/proddatur",
+   "level": "tehsil",
+   "name_hi": "Proddatur",
+   "parent": "district:ap/ysr-kadapa",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/YSR_Kadapa_district"
+  },
+  {
+   "id": "tehsil:ap/ysr-kadapa/pulivendula",
+   "level": "tehsil",
+   "name_hi": "Pulivendula",
+   "parent": "district:ap/ysr-kadapa",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/YSR_Kadapa_district"
+  },
+  {
+   "id": "tehsil:ap/ysr-kadapa/pulivendula-revenue-division",
+   "level": "tehsil",
+   "name_hi": "Pulivendula revenue division",
+   "parent": "district:ap/ysr-kadapa",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/YSR_Kadapa_district"
+  },
+  {
+   "id": "tehsil:ap/ysr-kadapa/rajampeta",
+   "level": "tehsil",
+   "name_hi": "Rajampeta",
+   "parent": "district:ap/ysr-kadapa",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/YSR_Kadapa_district"
+  },
+  {
+   "id": "tehsil:ap/ysr-kadapa/rajampeta-revenue-division",
+   "level": "tehsil",
+   "name_hi": "Rajampeta revenue division",
+   "parent": "district:ap/ysr-kadapa",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/YSR_Kadapa_district"
+  },
+  {
+   "id": "tehsil:ap/ysr-kadapa/rajupalem",
+   "level": "tehsil",
+   "name_hi": "Rajupalem",
+   "parent": "district:ap/ysr-kadapa",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/YSR_Kadapa_district"
+  },
+  {
+   "id": "tehsil:ap/ysr-kadapa/siddavatam",
+   "level": "tehsil",
+   "name_hi": "Siddavatam",
+   "parent": "district:ap/ysr-kadapa",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/YSR_Kadapa_district"
+  },
+  {
+   "id": "tehsil:ap/ysr-kadapa/simhadripuram",
+   "level": "tehsil",
+   "name_hi": "Simhadripuram",
+   "parent": "district:ap/ysr-kadapa",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/YSR_Kadapa_district"
+  },
+  {
+   "id": "tehsil:ap/ysr-kadapa/sri-avadhutha-kasinayana",
+   "level": "tehsil",
+   "name_hi": "Sri Avadhutha Kasinayana",
+   "parent": "district:ap/ysr-kadapa",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/YSR_Kadapa_district"
+  },
+  {
+   "id": "tehsil:ap/ysr-kadapa/t-sundupalle",
+   "level": "tehsil",
+   "name_hi": "T. Sundupalle",
+   "parent": "district:ap/ysr-kadapa",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/YSR_Kadapa_district"
+  },
+  {
+   "id": "tehsil:ap/ysr-kadapa/thondur",
+   "level": "tehsil",
+   "name_hi": "Thondur",
+   "parent": "district:ap/ysr-kadapa",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/YSR_Kadapa_district"
+  },
+  {
+   "id": "tehsil:ap/ysr-kadapa/vallur",
+   "level": "tehsil",
+   "name_hi": "Vallur",
+   "parent": "district:ap/ysr-kadapa",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/YSR_Kadapa_district"
+  },
+  {
+   "id": "tehsil:ap/ysr-kadapa/veeraballi",
+   "level": "tehsil",
+   "name_hi": "Veeraballi",
+   "parent": "district:ap/ysr-kadapa",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/YSR_Kadapa_district"
+  },
+  {
+   "id": "tehsil:ap/ysr-kadapa/veerapunayunipalle",
+   "level": "tehsil",
+   "name_hi": "Veerapunayunipalle",
+   "parent": "district:ap/ysr-kadapa",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/YSR_Kadapa_district"
+  },
+  {
+   "id": "tehsil:ap/ysr-kadapa/vempalle",
+   "level": "tehsil",
+   "name_hi": "Vempalle",
+   "parent": "district:ap/ysr-kadapa",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/YSR_Kadapa_district"
+  },
+  {
+   "id": "tehsil:ap/ysr-kadapa/vemula",
+   "level": "tehsil",
+   "name_hi": "Vemula",
+   "parent": "district:ap/ysr-kadapa",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/YSR_Kadapa_district"
+  },
+  {
+   "id": "tehsil:ap/ysr-kadapa/vontimitta",
+   "level": "tehsil",
+   "name_hi": "Vontimitta",
+   "parent": "district:ap/ysr-kadapa",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/YSR_Kadapa_district"
+  },
+  {
+   "id": "tehsil:ap/ysr-kadapa/yerraguntla",
+   "level": "tehsil",
+   "name_hi": "Yerraguntla",
+   "parent": "district:ap/ysr-kadapa",
+   "entities": [],
+   "source_admin": "https://en.wikipedia.org/wiki/YSR_Kadapa_district"
   },
   {
    "id": "tehsil:cg/kabirdham/bodla",

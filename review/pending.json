@@ -1,9 +1,459 @@
 {
  "meta": {
   "title": "गोंडवाना समीक्षा-कतार",
-  "updated": "2026-11-30T02:52:16.034040+00:00"
+  "updated": "2026-12-01T10:06:28.713521+00:00"
  },
  "queue": [
+  {
+   "id": "region:district-ap-ysr-kadapa-29747090",
+   "kind": "region",
+   "subtype": "place",
+   "title": "Kodandarama Temple",
+   "subtitle": "आंध्र प्रदेश · YSR Kadapa",
+   "reason": "क्षेत्र-क्रॉलर (district-अनुभाग-खनन): place उम्मीदवार — प्रकाशन पूर्व मानव-सत्यापन आवश्यक",
+   "source_file": "gondwana_regions.json",
+   "record_id": "district:ap/ysr-kadapa",
+   "payload": {
+    "unit_id": "district:ap/ysr-kadapa",
+    "entity": {
+     "kind": "place",
+     "name_hi": "Kodandarama Temple",
+     "desc_hi": "ry saint and clairvoyant entered Jeevasamadhi. The annual prayer festival is held for 6 days in the month of Vysakha. Kodandarama Temple, Vontimitta|Kodandarama Temple dedicated to the god Rama , is located in Vontimitta . The temple is built in Vijayanagara architecture|Vijayana",
+     "sources": [
+      "https://en.wikipedia.org/wiki/YSR_Kadapa_district"
+     ],
+     "added": "crawl",
+     "verify": true
+    }
+   },
+   "status": "pending",
+   "added": "2026-12-01",
+   "added_by": "region-crawl",
+   "decision": null,
+   "decided_by": null,
+   "decided_at": null,
+   "note": ""
+  },
+  {
+   "id": "region:district-ap-ysr-kadapa-95350a36",
+   "kind": "region",
+   "subtype": "place",
+   "title": "Brahmamgari Matham",
+   "subtitle": "आंध्र प्रदेश · YSR Kadapa",
+   "reason": "क्षेत्र-क्रॉलर (district-अनुभाग-खनन): place उम्मीदवार — प्रकाशन पूर्व मानव-सत्यापन आवश्यक",
+   "source_file": "gondwana_regions.json",
+   "record_id": "district:ap/ysr-kadapa",
+   "payload": {
+    "unit_id": "district:ap/ysr-kadapa",
+    "entity": {
+     "kind": "place",
+     "name_hi": "Brahmamgari Matham",
+     "desc_hi": "an area of 30 acres and has 17 bastions. It is called the southern gate way of Srisailam . Brahmamgari Matham (B. Mattam), is the place where SreeVeerabrahmendra Swamy, a 17th-century saint and clairvoyant entered Jeevasamadhi. The annual prayer festival is held for 6 days in the",
+     "sources": [
+      "https://en.wikipedia.org/wiki/YSR_Kadapa_district"
+     ],
+     "added": "crawl",
+     "verify": true
+    }
+   },
+   "status": "pending",
+   "added": "2026-12-01",
+   "added_by": "region-crawl",
+   "decision": null,
+   "decided_by": null,
+   "decided_at": null,
+   "note": ""
+  },
+  {
+   "id": "region:district-ap-ysr-kadapa-cf6a100d",
+   "kind": "region",
+   "subtype": "place",
+   "title": "Srisailam",
+   "subtitle": "आंध्र प्रदेश · YSR Kadapa",
+   "reason": "क्षेत्र-क्रॉलर (district-अनुभाग-खनन): place उम्मीदवार — प्रकाशन पूर्व मानव-सत्यापन आवश्यक",
+   "source_file": "gondwana_regions.json",
+   "record_id": "district:ap/ysr-kadapa",
+   "payload": {
+    "unit_id": "district:ap/ysr-kadapa",
+    "entity": {
+     "kind": "place",
+     "name_hi": "Srisailam",
+     "desc_hi": "December 2023}} The fort is spread over an area of 30 acres and has 17 bastions. It is called the southern gate way of Srisailam . Brahmamgari Matham (B. Mattam), is the place where SreeVeerabrahmendra Swamy, a 17th-century saint and clairvoyant entered Jeevasamadhi. The annual p",
+     "sources": [
+      "https://en.wikipedia.org/wiki/YSR_Kadapa_district"
+     ],
+     "added": "crawl",
+     "verify": true
+    }
+   },
+   "status": "pending",
+   "added": "2026-12-01",
+   "added_by": "region-crawl",
+   "decision": null,
+   "decided_by": null,
+   "decided_at": null,
+   "note": ""
+  },
+  {
+   "id": "region:district-ap-ysr-kadapa-4e26712d",
+   "kind": "region",
+   "subtype": "place",
+   "title": "Siddavatam",
+   "subtitle": "आंध्र प्रदेश · YSR Kadapa",
+   "reason": "क्षेत्र-क्रॉलर (district-अनुभाग-खनन): place उम्मीदवार — प्रकाशन पूर्व मानव-सत्यापन आवश्यक",
+   "source_file": "gondwana_regions.json",
+   "record_id": "district:ap/ysr-kadapa",
+   "payload": {
+    "unit_id": "district:ap/ysr-kadapa",
+    "entity": {
+     "kind": "place",
+     "name_hi": "Siddavatam",
+     "desc_hi": "Pushpagiri Temple Complex|Pushpagiri File:Indian_Grand_Canyon_Sudhakar_Bichali.jpg| Gandikota gorge </gallery> Siddavatam (Sidhout), which is 25 km from Kadapa town, is famous for its fort and temples. Matli Maharajas built the fort in A.D. 1303. Hyder Ali destroyed it in 1770. T",
+     "sources": [
+      "https://en.wikipedia.org/wiki/YSR_Kadapa_district"
+     ],
+     "added": "crawl",
+     "verify": true
+    }
+   },
+   "status": "pending",
+   "added": "2026-12-01",
+   "added_by": "region-crawl",
+   "decision": null,
+   "decided_by": null,
+   "decided_at": null,
+   "note": ""
+  },
+  {
+   "id": "region:district-ap-ysr-kadapa-066a3499",
+   "kind": "region",
+   "subtype": "place",
+   "title": "Pushpagiri",
+   "subtitle": "आंध्र प्रदेश · YSR Kadapa",
+   "reason": "क्षेत्र-क्रॉलर (district-अनुभाग-खनन): place उम्मीदवार — प्रकाशन पूर्व मानव-सत्यापन आवश्यक",
+   "source_file": "gondwana_regions.json",
+   "record_id": "district:ap/ysr-kadapa",
+   "payload": {
+    "unit_id": "district:ap/ysr-kadapa",
+    "entity": {
+     "kind": "place",
+     "name_hi": "Pushpagiri",
+     "desc_hi": "File:10th to 15th century Chennakesava temples group, Pushpagiri, Andhra Pradesh India - 04.jpg|Chennakeshava temple at Pushpagiri Temple Complex|Pushpagiri File:Indian_Grand_Canyon_Sudhakar_Bichali.jpg| Gandikota gorge </gallery> Siddavatam (Sidhout), which is 25 km from Kadapa ",
+     "sources": [
+      "https://en.wikipedia.org/wiki/YSR_Kadapa_district"
+     ],
+     "added": "crawl",
+     "verify": true
+    }
+   },
+   "status": "pending",
+   "added": "2026-12-01",
+   "added_by": "region-crawl",
+   "decision": null,
+   "decided_by": null,
+   "decided_at": null,
+   "note": ""
+  },
+  {
+   "id": "region:district-ap-ysr-kadapa-1bf5be8d",
+   "kind": "region",
+   "subtype": "place",
+   "title": "Gandikota",
+   "subtitle": "आंध्र प्रदेश · YSR Kadapa",
+   "reason": "क्षेत्र-क्रॉलर (district-अनुभाग-खनन): place उम्मीदवार — प्रकाशन पूर्व मानव-सत्यापन आवश्यक",
+   "source_file": "gondwana_regions.json",
+   "record_id": "district:ap/ysr-kadapa",
+   "payload": {
+    "unit_id": "district:ap/ysr-kadapa",
+    "entity": {
+     "kind": "place",
+     "name_hi": "Gandikota",
+     "desc_hi": "Madhavaraya Swamy Temple, Gandikota.jpg|Jamia Masjid and Madhavaraya Temple, Gandikota|Madhavaraya Swamy Temple at Gandikota File:10th to 15th century Chennakesava temples group, Pushpagiri, Andhra Pradesh India - 04.jpg|Chennakeshava temple at Pushpagiri Temple Complex|Pushpagir",
+     "sources": [
+      "https://en.wikipedia.org/wiki/YSR_Kadapa_district"
+     ],
+     "added": "crawl",
+     "verify": true
+    }
+   },
+   "status": "pending",
+   "added": "2026-12-01",
+   "added_by": "region-crawl",
+   "decision": null,
+   "decided_by": null,
+   "decided_at": null,
+   "note": ""
+  },
+  {
+   "id": "region:district-ap-ysr-kadapa-e5529cf3",
+   "kind": "region",
+   "subtype": "place",
+   "title": "Madhavaraya Swamy Temple",
+   "subtitle": "आंध्र प्रदेश · YSR Kadapa",
+   "reason": "क्षेत्र-क्रॉलर (district-अनुभाग-खनन): place उम्मीदवार — प्रकाशन पूर्व मानव-सत्यापन आवश्यक",
+   "source_file": "gondwana_regions.json",
+   "record_id": "district:ap/ysr-kadapa",
+   "payload": {
+    "unit_id": "district:ap/ysr-kadapa",
+    "entity": {
+     "kind": "place",
+     "name_hi": "Madhavaraya Swamy Temple",
+     "desc_hi": "25.jpg| Kodandarama Temple, Vontimitta File:Jama Masjid and Madhavaraya Swamy Temple, Gandikota.jpg|Jamia Masjid and Madhavaraya Temple, Gandikota|Madhavaraya Swamy Temple at Gandikota File:10th to 15th century Chennakesava temples group, Pushpagiri, Andhra Pradesh India - 04.jpg",
+     "sources": [
+      "https://en.wikipedia.org/wiki/YSR_Kadapa_district"
+     ],
+     "added": "crawl",
+     "verify": true
+    }
+   },
+   "status": "pending",
+   "added": "2026-12-01",
+   "added_by": "region-crawl",
+   "decision": null,
+   "decided_by": null,
+   "decided_at": null,
+   "note": ""
+  },
+  {
+   "id": "region:district-ap-ysr-kadapa-d8a508fb",
+   "kind": "region",
+   "subtype": "place",
+   "title": "Kodandarama Temple, Vontimitta",
+   "subtitle": "आंध्र प्रदेश · YSR Kadapa",
+   "reason": "क्षेत्र-क्रॉलर (district-अनुभाग-खनन): place उम्मीदवार — प्रकाशन पूर्व मानव-सत्यापन आवश्यक",
+   "source_file": "gondwana_regions.json",
+   "record_id": "district:ap/ysr-kadapa",
+   "payload": {
+    "unit_id": "district:ap/ysr-kadapa",
+    "entity": {
+     "kind": "place",
+     "name_hi": "Kodandarama Temple, Vontimitta",
+     "desc_hi": "<gallery> File:16th_century_Kodandarama_temple,_Vontimitta,_Andhra_Pradesh_India_-_25.jpg| Kodandarama Temple, Vontimitta File:Jama Masjid and Madhavaraya Swamy Temple, Gandikota.jpg|Jamia Masjid and Madhavaraya Temple, Gandikota|Madhavaraya Swamy Temple at Gandikota File:10th to",
+     "sources": [
+      "https://en.wikipedia.org/wiki/YSR_Kadapa_district"
+     ],
+     "added": "crawl",
+     "verify": true
+    }
+   },
+   "status": "pending",
+   "added": "2026-12-01",
+   "added_by": "region-crawl",
+   "decision": null,
+   "decided_by": null,
+   "decided_at": null,
+   "note": ""
+  },
+  {
+   "id": "region:district-ap-west-godavari-4a7f5160",
+   "kind": "region",
+   "subtype": "place",
+   "title": "The Hindu",
+   "subtitle": "आंध्र प्रदेश · West Godavari",
+   "reason": "क्षेत्र-क्रॉलर (district-अनुभाग-खनन): place उम्मीदवार — प्रकाशन पूर्व मानव-सत्यापन आवश्यक",
+   "source_file": "gondwana_regions.json",
+   "record_id": "district:ap/west-godavari",
+   "payload": {
+    "unit_id": "district:ap/west-godavari",
+    "entity": {
+     "kind": "place",
+     "name_hi": "The Hindu",
+     "desc_hi": "rticle8283754.ece|url-status=live|archive-date=19 June 2021|title=Kolleru Lake gets facelift|url-access=limited|website= The Hindu }}</ref>",
+     "sources": [
+      "https://en.wikipedia.org/wiki/West_Godavari"
+     ],
+     "added": "crawl",
+     "verify": true
+    }
+   },
+   "status": "pending",
+   "added": "2026-12-01",
+   "added_by": "region-crawl",
+   "decision": null,
+   "decided_by": null,
+   "decided_at": null,
+   "note": ""
+  },
+  {
+   "id": "region:district-ap-west-godavari-502f517a",
+   "kind": "region",
+   "subtype": "place",
+   "title": "bird sanctuary",
+   "subtitle": "आंध्र प्रदेश · West Godavari",
+   "reason": "क्षेत्र-क्रॉलर (district-अनुभाग-खनन): place उम्मीदवार — प्रकाशन पूर्व मानव-सत्यापन आवश्यक",
+   "source_file": "gondwana_regions.json",
+   "record_id": "district:ap/west-godavari",
+   "payload": {
+    "unit_id": "district:ap/west-godavari",
+    "entity": {
+     "kind": "place",
+     "name_hi": "bird sanctuary",
+     "desc_hi": "at Narasapuram, West Godavari|Narasapuram , the Kolleru Lake (the largest fresh water lake in the country and a bird sanctuary ), {{cite web|url=https://www.thehindu.com/news/cities/Visakhapatnam/kolleru-lake-draws-attention-of-global-meet/article8283754.ece|archive-url=https://w",
+     "sources": [
+      "https://en.wikipedia.org/wiki/West_Godavari"
+     ],
+     "added": "crawl",
+     "verify": true
+    }
+   },
+   "status": "pending",
+   "added": "2026-12-01",
+   "added_by": "region-crawl",
+   "decision": null,
+   "decided_by": null,
+   "decided_at": null,
+   "note": ""
+  },
+  {
+   "id": "region:district-ap-west-godavari-e6524da3",
+   "kind": "region",
+   "subtype": "place",
+   "title": "Kolleru Lake",
+   "subtitle": "आंध्र प्रदेश · West Godavari",
+   "reason": "क्षेत्र-क्रॉलर (district-अनुभाग-खनन): place उम्मीदवार — प्रकाशन पूर्व मानव-सत्यापन आवश्यक",
+   "source_file": "gondwana_regions.json",
+   "record_id": "district:ap/west-godavari",
+   "payload": {
+    "unit_id": "district:ap/west-godavari",
+    "entity": {
+     "kind": "place",
+     "name_hi": "Kolleru Lake",
+     "desc_hi": "}</ref> Other tourist destinations of importance are Perupalem Beach at Narasapuram, West Godavari|Narasapuram , the Kolleru Lake (the largest fresh water lake in the country and a bird sanctuary ), {{cite web|url=https://www.thehindu.com/news/cities/Visakhapatnam/kolleru-lake-dr",
+     "sources": [
+      "https://en.wikipedia.org/wiki/West_Godavari"
+     ],
+     "added": "crawl",
+     "verify": true
+    }
+   },
+   "status": "pending",
+   "added": "2026-12-01",
+   "added_by": "region-crawl",
+   "decision": null,
+   "decided_by": null,
+   "decided_at": null,
+   "note": ""
+  },
+  {
+   "id": "region:district-ap-west-godavari-a42e470f",
+   "kind": "region",
+   "subtype": "place",
+   "title": "Narasapuram",
+   "subtitle": "आंध्र प्रदेश · West Godavari",
+   "reason": "क्षेत्र-क्रॉलर (district-अनुभाग-खनन): place उम्मीदवार — प्रकाशन पूर्व मानव-सत्यापन आवश्यक",
+   "source_file": "gondwana_regions.json",
+   "record_id": "district:ap/west-godavari",
+   "payload": {
+    "unit_id": "district:ap/west-godavari",
+    "entity": {
+     "kind": "place",
+     "name_hi": "Narasapuram",
+     "desc_hi": "tions/212073|title=Someswaralayam in Bhimavaram}}</ref> Other tourist destinations of importance are Perupalem Beach at Narasapuram, West Godavari|Narasapuram , the Kolleru Lake (the largest fresh water lake in the country and a bird sanctuary ), {{cite web|url=https://www.thehin",
+     "sources": [
+      "https://en.wikipedia.org/wiki/West_Godavari"
+     ],
+     "added": "crawl",
+     "verify": true
+    }
+   },
+   "status": "pending",
+   "added": "2026-12-01",
+   "added_by": "region-crawl",
+   "decision": null,
+   "decided_by": null,
+   "decided_at": null,
+   "note": ""
+  },
+  {
+   "id": "region:district-ap-west-godavari-fa0b61e4",
+   "kind": "region",
+   "subtype": "place",
+   "title": "Bhimavaram",
+   "subtitle": "आंध्र प्रदेश · West Godavari",
+   "reason": "क्षेत्र-क्रॉलर (district-अनुभाग-खनन): place उम्मीदवार — प्रकाशन पूर्व मानव-सत्यापन आवश्यक",
+   "source_file": "gondwana_regions.json",
+   "record_id": "district:ap/west-godavari",
+   "payload": {
+    "unit_id": "district:ap/west-godavari",
+    "entity": {
+     "kind": "place",
+     "name_hi": "Bhimavaram",
+     "desc_hi": "Some of the religious destinations include Pancharama Kshetras of Ksheerarama|Palakollu and Bhimavaram . </ref> Other tourist destinations of importance are P",
+     "sources": [
+      "https://en.wikipedia.org/wiki/West_Godavari"
+     ],
+     "added": "crawl",
+     "verify": true
+    }
+   },
+   "status": "pending",
+   "added": "2026-12-01",
+   "added_by": "region-crawl",
+   "decision": null,
+   "decided_by": null,
+   "decided_at": null,
+   "note": ""
+  },
+  {
+   "id": "region:district-ap-west-godavari-384c2a05",
+   "kind": "region",
+   "subtype": "place",
+   "title": "Palakollu",
+   "subtitle": "आंध्र प्रदेश · West Godavari",
+   "reason": "क्षेत्र-क्रॉलर (district-अनुभाग-खनन): place उम्मीदवार — प्रकाशन पूर्व मानव-सत्यापन आवश्यक",
+   "source_file": "gondwana_regions.json",
+   "record_id": "district:ap/west-godavari",
+   "payload": {
+    "unit_id": "district:ap/west-godavari",
+    "entity": {
+     "kind": "place",
+     "name_hi": "Palakollu",
+     "desc_hi": "Some of the religious destinations include Pancharama Kshetras of Ksheerarama|Palakollu and Bhimavaram . </ref> Other tourist de",
+     "sources": [
+      "https://en.wikipedia.org/wiki/West_Godavari"
+     ],
+     "added": "crawl",
+     "verify": true
+    }
+   },
+   "status": "pending",
+   "added": "2026-12-01",
+   "added_by": "region-crawl",
+   "decision": null,
+   "decided_by": null,
+   "decided_at": null,
+   "note": ""
+  },
+  {
+   "id": "region:district-ap-west-godavari-9ad9bbbe",
+   "kind": "region",
+   "subtype": "place",
+   "title": "Pancharama Kshetras",
+   "subtitle": "आंध्र प्रदेश · West Godavari",
+   "reason": "क्षेत्र-क्रॉलर (district-अनुभाग-खनन): place उम्मीदवार — प्रकाशन पूर्व मानव-सत्यापन आवश्यक",
+   "source_file": "gondwana_regions.json",
+   "record_id": "district:ap/west-godavari",
+   "payload": {
+    "unit_id": "district:ap/west-godavari",
+    "entity": {
+     "kind": "place",
+     "name_hi": "Pancharama Kshetras",
+     "desc_hi": "Some of the religious destinations include Pancharama Kshetras of Ksheerarama|Palakollu and Bhimavaram . {{cite web|url=http://www.thehansindia.com/posts/index/Andhra-Pradesh/2016-03-08/Fervour-gaiety-mark-Sivaratri-celebrations/212073|title=Someswaralayam in Bhimavar",
+     "sources": [
+      "https://en.wikipedia.org/wiki/West_Godavari"
+     ],
+     "added": "crawl",
+     "verify": true
+    }
+   },
+   "status": "pending",
+   "added": "2026-12-01",
+   "added_by": "region-crawl",
+   "decision": null,
+   "decided_by": null,
+   "decided_at": null,
+   "note": ""
+  },
   {
    "id": "region:district-ap-tirupati-75a54229",
    "kind": "region",
