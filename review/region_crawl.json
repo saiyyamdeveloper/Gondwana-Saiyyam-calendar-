@@ -3,8 +3,8 @@
   "title": "क्षेत्र-क्रॉल चैकलिस्ट (BFS) — jobs कभी नहीं मिटते; कोई इकाई नहीं छूटेगी",
   "created": "2026-09-13T06:21:37+00:00",
   "order": "ST-जनसंख्या प्राथमिकता → क्रमवार BFS",
-  "updated": "2026-12-01T10:05:47+00:00",
-  "progress": "185/1216 done, 337 blocked"
+  "updated": "2026-12-01T10:07:26+00:00",
+  "progress": "185/1216 done, 343 blocked"
  },
  "jobs": [
   {
@@ -3939,32 +3939,44 @@
   {
    "unit": "tehsil:ap/alluri-sitharama-raju/dumbriguda",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-01T10:07:22+00:00"
   },
   {
    "unit": "tehsil:ap/alluri-sitharama-raju/ganagaraju-madugula",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "पृष्ठ नहीं मिला",
+   "blocked_at": "2026-12-01T10:07:23+00:00"
   },
   {
    "unit": "tehsil:ap/alluri-sitharama-raju/gudem-kotha-veedhi",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-01T10:07:23+00:00"
   },
   {
    "unit": "tehsil:ap/alluri-sitharama-raju/hukumpeta",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-01T10:07:24+00:00"
   },
   {
    "unit": "tehsil:ap/alluri-sitharama-raju/koyyuru",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-01T10:07:25+00:00"
   },
   {
    "unit": "tehsil:ap/alluri-sitharama-raju/munchingiputtu",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "पृष्ठ नहीं मिला",
+   "blocked_at": "2026-12-01T10:07:25+00:00"
   },
   {
    "unit": "tehsil:ap/alluri-sitharama-raju/paderu",
@@ -4908,6 +4920,356 @@
   },
   {
    "unit": "tehsil:ap/sri-sathya-sai/tanakal",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/west-godavari/achanta",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/west-godavari/akiveedu",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/west-godavari/attili",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/west-godavari/bhimavaram",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/west-godavari/bhimavaram-revenue-division",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/west-godavari/ganapavaram",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/west-godavari/iragavaram",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/west-godavari/kalla",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/west-godavari/mandals",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/west-godavari/mogalthur",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/west-godavari/narasapuram",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/west-godavari/narasapuram-revenue-division",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/west-godavari/palakoderu",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/west-godavari/palakollu",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/west-godavari/pentapadu",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/west-godavari/penugonda",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/west-godavari/penumantra",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/west-godavari/poduru",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/west-godavari/tadepalligudem",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/west-godavari/tadepalligudem-revenue-division",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/west-godavari/tanuku",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/west-godavari/undi",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/west-godavari/veeravasaram",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/west-godavari/yelamanchili",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/ysr-kadapa/atlur",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/ysr-kadapa/b-kodur",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/ysr-kadapa/badvel",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/ysr-kadapa/badvel-revenue-division",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/ysr-kadapa/brahmamgari-matam",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/ysr-kadapa/chakarayapet",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/ysr-kadapa/chapadu",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/ysr-kadapa/chennur",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/ysr-kadapa/chinthakommadinne",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/ysr-kadapa/duvvur",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/ysr-kadapa/gopavaram",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/ysr-kadapa/jammalamadugu",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/ysr-kadapa/jammalamadugu-revenue-division",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/ysr-kadapa/kadapa",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/ysr-kadapa/kadapa-revenue-division",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/ysr-kadapa/kalasapadu",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/ysr-kadapa/kamalapuram",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/ysr-kadapa/khajipeta",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/ysr-kadapa/kondapuram",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/ysr-kadapa/lingala",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/ysr-kadapa/mandal",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/ysr-kadapa/muddanur",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/ysr-kadapa/mydukur",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/ysr-kadapa/mylavaram",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/ysr-kadapa/nandalur",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/ysr-kadapa/peddamudium",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/ysr-kadapa/pendlimarri",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/ysr-kadapa/porumamilla",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/ysr-kadapa/proddatur",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/ysr-kadapa/pulivendula",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/ysr-kadapa/pulivendula-revenue-division",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/ysr-kadapa/rajampeta",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/ysr-kadapa/rajampeta-revenue-division",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/ysr-kadapa/rajupalem",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/ysr-kadapa/siddavatam",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/ysr-kadapa/simhadripuram",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/ysr-kadapa/sri-avadhutha-kasinayana",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/ysr-kadapa/t-sundupalle",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/ysr-kadapa/thondur",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/ysr-kadapa/vallur",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/ysr-kadapa/veeraballi",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/ysr-kadapa/veerapunayunipalle",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/ysr-kadapa/vempalle",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/ysr-kadapa/vemula",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/ysr-kadapa/vontimitta",
+   "task": "mine",
+   "status": "pending"
+  },
+  {
+   "unit": "tehsil:ap/ysr-kadapa/yerraguntla",
    "task": "mine",
    "status": "pending"
   },
@@ -7053,356 +7415,6 @@
   },
   {
    "unit": "district:hr/yamunanagar",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/west-godavari/bhimavaram",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/west-godavari/tadepalligudem",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/west-godavari/narasapuram",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/west-godavari/mandals",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/west-godavari/bhimavaram-revenue-division",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/west-godavari/akiveedu",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/west-godavari/ganapavaram",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/west-godavari/kalla",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/west-godavari/palakoderu",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/west-godavari/undi",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/west-godavari/veeravasaram",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/west-godavari/narasapuram-revenue-division",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/west-godavari/achanta",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/west-godavari/mogalthur",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/west-godavari/palakollu",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/west-godavari/penugonda",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/west-godavari/penumantra",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/west-godavari/poduru",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/west-godavari/yelamanchili",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/west-godavari/tadepalligudem-revenue-division",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/west-godavari/attili",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/west-godavari/iragavaram",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/west-godavari/pentapadu",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/west-godavari/tanuku",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/ysr-kadapa/badvel",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/ysr-kadapa/jammalamadugu",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/ysr-kadapa/kadapa",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/ysr-kadapa/pulivendula",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/ysr-kadapa/mandal",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/ysr-kadapa/badvel-revenue-division",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/ysr-kadapa/atlur",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/ysr-kadapa/b-kodur",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/ysr-kadapa/brahmamgari-matam",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/ysr-kadapa/chapadu",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/ysr-kadapa/duvvur",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/ysr-kadapa/gopavaram",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/ysr-kadapa/kalasapadu",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/ysr-kadapa/khajipeta",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/ysr-kadapa/mydukur",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/ysr-kadapa/porumamilla",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/ysr-kadapa/sri-avadhutha-kasinayana",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/ysr-kadapa/jammalamadugu-revenue-division",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/ysr-kadapa/kondapuram",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/ysr-kadapa/muddanur",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/ysr-kadapa/mylavaram",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/ysr-kadapa/peddamudium",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/ysr-kadapa/proddatur",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/ysr-kadapa/rajupalem",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/ysr-kadapa/kadapa-revenue-division",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/ysr-kadapa/chennur",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/ysr-kadapa/chinthakommadinne",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/ysr-kadapa/kamalapuram",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/ysr-kadapa/pendlimarri",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/ysr-kadapa/siddavatam",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/ysr-kadapa/vallur",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/ysr-kadapa/vontimitta",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/ysr-kadapa/yerraguntla",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/ysr-kadapa/pulivendula-revenue-division",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/ysr-kadapa/chakarayapet",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/ysr-kadapa/lingala",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/ysr-kadapa/simhadripuram",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/ysr-kadapa/thondur",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/ysr-kadapa/veerapunayunipalle",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/ysr-kadapa/vempalle",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/ysr-kadapa/vemula",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/ysr-kadapa/rajampeta-revenue-division",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/ysr-kadapa/nandalur",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/ysr-kadapa/rajampeta",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/ysr-kadapa/veeraballi",
-   "task": "mine",
-   "status": "pending"
-  },
-  {
-   "unit": "tehsil:ap/ysr-kadapa/t-sundupalle",
    "task": "mine",
    "status": "pending"
   }
