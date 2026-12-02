@@ -5,17 +5,10 @@
   "death": null,
   "source": "wikidata:Q1945121"
  },
- "checked_at": "2026-12-01T10:07:35.928603+00:00",
+ "checked_at": "2026-12-02T16:58:08.764483+00:00",
  "score": 35,
  "verdict": "weak",
  "checks": [
-  {
-   "name": "wiki-hi-mismatch",
-   "ok": false,
-   "pts": 0,
-   "detail": "top-hit \"पालकोल्लु\" नाम से मेल नहीं खाता — छोड़ा",
-   "link": ""
-  },
   {
    "name": "wiki-hi",
    "ok": false,
