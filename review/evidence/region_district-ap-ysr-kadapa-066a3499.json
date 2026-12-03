@@ -5,7 +5,7 @@
   "death": null,
   "source": "wikidata:Q14474090"
  },
- "checked_at": "2026-12-02T16:58:01.592195+00:00",
+ "checked_at": "2026-12-03T21:06:59.154126+00:00",
  "score": 35,
  "verdict": "weak",
  "checks": [
@@ -27,8 +27,8 @@
    "name": "wiki-en",
    "ok": true,
    "pts": 20,
-   "detail": "पृष्ठ मिला: Pushpagiri (mountain); सारांश में नाम-टोकन ✓",
-   "link": "https://en.wikipedia.org/wiki/Pushpagiri%20%28mountain%29"
+   "detail": "पृष्ठ मिला: Pushpagiri Temple Complex; सारांश में नाम-टोकन ✓",
+   "link": "https://en.wikipedia.org/wiki/Pushpagiri%20Temple%20Complex"
   },
   {
    "name": "wikidata",

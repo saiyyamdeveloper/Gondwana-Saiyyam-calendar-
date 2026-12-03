@@ -3,8 +3,8 @@
   "title": "क्षेत्र-क्रॉल चैकलिस्ट (BFS) — jobs कभी नहीं मिटते; कोई इकाई नहीं छूटेगी",
   "created": "2026-09-13T06:21:37+00:00",
   "order": "ST-जनसंख्या प्राथमिकता → क्रमवार BFS",
-  "updated": "2026-12-02T16:57:54+00:00",
-  "progress": "185/1216 done, 349 blocked"
+  "updated": "2026-12-03T21:06:53+00:00",
+  "progress": "185/1216 done, 355 blocked"
  },
  "jobs": [
   {
@@ -4023,32 +4023,44 @@
   {
    "unit": "tehsil:ap/dr-b-r-ambedkar-konaseema/amalapuram",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-03T21:06:50+00:00"
   },
   {
    "unit": "tehsil:ap/dr-b-r-ambedkar-konaseema/amalapuram-revenue-division",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-03T21:06:50+00:00"
   },
   {
    "unit": "tehsil:ap/dr-b-r-ambedkar-konaseema/ambajipeta",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-03T21:06:51+00:00"
   },
   {
    "unit": "tehsil:ap/dr-b-r-ambedkar-konaseema/atreyapuram",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-03T21:06:51+00:00"
   },
   {
    "unit": "tehsil:ap/dr-b-r-ambedkar-konaseema/i-polavaram",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "पृष्ठ नहीं मिला",
+   "blocked_at": "2026-12-03T21:06:52+00:00"
   },
   {
    "unit": "tehsil:ap/dr-b-r-ambedkar-konaseema/k-gangavaram",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "पृष्ठ नहीं मिला",
+   "blocked_at": "2026-12-03T21:06:53+00:00"
   },
   {
    "unit": "tehsil:ap/dr-b-r-ambedkar-konaseema/katrenikona",

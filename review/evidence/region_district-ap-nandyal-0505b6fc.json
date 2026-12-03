@@ -5,7 +5,7 @@
   "death": null,
   "source": "wikidata:Q1344358"
  },
- "checked_at": "2026-12-02T16:58:25.481150+00:00",
+ "checked_at": "2026-12-03T21:07:26.988258+00:00",
  "score": 35,
  "verdict": "weak",
  "checks": [
@@ -27,8 +27,8 @@
    "name": "wiki-en",
    "ok": true,
    "pts": 20,
-   "detail": "पृष्ठ मिला: Jyotirlinga",
-   "link": "https://en.wikipedia.org/wiki/Jyotirlinga"
+   "detail": "पृष्ठ मिला: Mahakaleshwar Jyotirlinga; सारांश में नाम-टोकन ✓",
+   "link": "https://en.wikipedia.org/wiki/Mahakaleshwar%20Jyotirlinga"
   },
   {
    "name": "wikidata",
