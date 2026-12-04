@@ -3,8 +3,8 @@
   "title": "क्षेत्र-क्रॉल चैकलिस्ट (BFS) — jobs कभी नहीं मिटते; कोई इकाई नहीं छूटेगी",
   "created": "2026-09-13T06:21:37+00:00",
   "order": "ST-जनसंख्या प्राथमिकता → क्रमवार BFS",
-  "updated": "2026-12-03T21:06:53+00:00",
-  "progress": "185/1216 done, 355 blocked"
+  "updated": "2026-12-04T10:45:09+00:00",
+  "progress": "185/1216 done, 361 blocked"
  },
  "jobs": [
   {
@@ -4065,32 +4065,44 @@
   {
    "unit": "tehsil:ap/dr-b-r-ambedkar-konaseema/katrenikona",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-04T10:45:06+00:00"
   },
   {
    "unit": "tehsil:ap/dr-b-r-ambedkar-konaseema/kothapeta",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "पृष्ठ नहीं मिला",
+   "blocked_at": "2026-12-04T10:45:07+00:00"
   },
   {
    "unit": "tehsil:ap/dr-b-r-ambedkar-konaseema/kothapeta-revenue-division",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-04T10:45:07+00:00"
   },
   {
    "unit": "tehsil:ap/dr-b-r-ambedkar-konaseema/malikipuram",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-04T10:45:08+00:00"
   },
   {
    "unit": "tehsil:ap/dr-b-r-ambedkar-konaseema/mamidikuduru",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-04T10:45:08+00:00"
   },
   {
    "unit": "tehsil:ap/dr-b-r-ambedkar-konaseema/mandals",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-04T10:45:09+00:00"
   },
   {
    "unit": "tehsil:ap/dr-b-r-ambedkar-konaseema/mummidivaram",
