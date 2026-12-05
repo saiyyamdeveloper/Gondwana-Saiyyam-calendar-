@@ -3,8 +3,8 @@
   "title": "क्षेत्र-क्रॉल चैकलिस्ट (BFS) — jobs कभी नहीं मिटते; कोई इकाई नहीं छूटेगी",
   "created": "2026-09-13T06:21:37+00:00",
   "order": "ST-जनसंख्या प्राथमिकता → क्रमवार BFS",
-  "updated": "2026-12-04T10:45:09+00:00",
-  "progress": "185/1216 done, 361 blocked"
+  "updated": "2026-12-05T02:59:22+00:00",
+  "progress": "185/1216 done, 367 blocked"
  },
  "jobs": [
   {
@@ -4107,32 +4107,44 @@
   {
    "unit": "tehsil:ap/dr-b-r-ambedkar-konaseema/mummidivaram",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-05T02:59:19+00:00"
   },
   {
    "unit": "tehsil:ap/dr-b-r-ambedkar-konaseema/p-gannavaram",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-05T02:59:19+00:00"
   },
   {
    "unit": "tehsil:ap/dr-b-r-ambedkar-konaseema/ramachandrapuram",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "पृष्ठ नहीं मिला",
+   "blocked_at": "2026-12-05T02:59:20+00:00"
   },
   {
    "unit": "tehsil:ap/dr-b-r-ambedkar-konaseema/ramachandrapuram-revenue-division",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-05T02:59:20+00:00"
   },
   {
    "unit": "tehsil:ap/dr-b-r-ambedkar-konaseema/ravulapalem",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-05T02:59:21+00:00"
   },
   {
    "unit": "tehsil:ap/dr-b-r-ambedkar-konaseema/razole",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "पृष्ठ नहीं मिला",
+   "blocked_at": "2026-12-05T02:59:22+00:00"
   },
   {
    "unit": "tehsil:ap/dr-b-r-ambedkar-konaseema/sakhinetipalle",
