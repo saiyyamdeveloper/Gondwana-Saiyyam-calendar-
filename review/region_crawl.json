@@ -3,8 +3,8 @@
   "title": "क्षेत्र-क्रॉल चैकलिस्ट (BFS) — jobs कभी नहीं मिटते; कोई इकाई नहीं छूटेगी",
   "created": "2026-09-13T06:21:37+00:00",
   "order": "ST-जनसंख्या प्राथमिकता → क्रमवार BFS",
-  "updated": "2026-12-05T02:59:22+00:00",
-  "progress": "185/1216 done, 367 blocked"
+  "updated": "2026-12-06T02:34:56+00:00",
+  "progress": "185/1216 done, 373 blocked"
  },
  "jobs": [
   {
@@ -4149,32 +4149,44 @@
   {
    "unit": "tehsil:ap/dr-b-r-ambedkar-konaseema/sakhinetipalle",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-06T02:34:53+00:00"
   },
   {
    "unit": "tehsil:ap/dr-b-r-ambedkar-konaseema/uppalaguptam",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-06T02:34:53+00:00"
   },
   {
    "unit": "tehsil:ap/east-godavari/anaparthi",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-06T02:34:54+00:00"
   },
   {
    "unit": "tehsil:ap/east-godavari/biccavolu",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-06T02:34:54+00:00"
   },
   {
    "unit": "tehsil:ap/east-godavari/chagallu",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "पृष्ठ नहीं मिला",
+   "blocked_at": "2026-12-06T02:34:55+00:00"
   },
   {
    "unit": "tehsil:ap/east-godavari/devarapalle",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "पृष्ठ नहीं मिला",
+   "blocked_at": "2026-12-06T02:34:56+00:00"
   },
   {
    "unit": "tehsil:ap/east-godavari/gokavaram",
