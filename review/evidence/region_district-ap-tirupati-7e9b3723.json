@@ -5,7 +5,7 @@
   "death": null,
   "source": "wikidata:Q10253"
  },
- "checked_at": "2026-12-06T02:35:11.623469+00:00",
+ "checked_at": "2026-12-07T02:46:26.327453+00:00",
  "score": 35,
  "verdict": "weak",
  "checks": [
@@ -27,8 +27,8 @@
    "name": "wiki-en",
    "ok": true,
    "pts": 20,
-   "detail": "पृष्ठ मिला: Sankranti; सारांश में नाम-टोकन ✓",
-   "link": "https://en.wikipedia.org/wiki/Sankranti"
+   "detail": "पृष्ठ मिला: Makar Sankranti; सारांश में नाम-टोकन ✓",
+   "link": "https://en.wikipedia.org/wiki/Makar%20Sankranti"
   },
   {
    "name": "wikidata",

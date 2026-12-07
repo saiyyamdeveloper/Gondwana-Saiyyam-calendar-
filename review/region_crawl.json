@@ -3,8 +3,8 @@
   "title": "क्षेत्र-क्रॉल चैकलिस्ट (BFS) — jobs कभी नहीं मिटते; कोई इकाई नहीं छूटेगी",
   "created": "2026-09-13T06:21:37+00:00",
   "order": "ST-जनसंख्या प्राथमिकता → क्रमवार BFS",
-  "updated": "2026-12-06T02:34:56+00:00",
-  "progress": "185/1216 done, 373 blocked"
+  "updated": "2026-12-07T02:46:12+00:00",
+  "progress": "185/1216 done, 379 blocked"
  },
  "jobs": [
   {
@@ -4191,32 +4191,44 @@
   {
    "unit": "tehsil:ap/east-godavari/gokavaram",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-07T02:46:08+00:00"
   },
   {
    "unit": "tehsil:ap/east-godavari/gopalapuram",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "पृष्ठ नहीं मिला",
+   "blocked_at": "2026-12-07T02:46:09+00:00"
   },
   {
    "unit": "tehsil:ap/east-godavari/kadiam",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-07T02:46:09+00:00"
   },
   {
    "unit": "tehsil:ap/east-godavari/kapileswarapuram",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "पृष्ठ नहीं मिला",
+   "blocked_at": "2026-12-07T02:46:10+00:00"
   },
   {
    "unit": "tehsil:ap/east-godavari/korukonda",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "पृष्ठ नहीं मिला",
+   "blocked_at": "2026-12-07T02:46:11+00:00"
   },
   {
    "unit": "tehsil:ap/east-godavari/kovvur",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-07T02:46:11+00:00"
   },
   {
    "unit": "tehsil:ap/east-godavari/kovvur-division",
