@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "गोंडवाना समीक्षा-कतार",
-  "updated": "2026-12-07T02:46:40.077523+00:00"
+  "updated": "2026-12-08T07:13:23.346829+00:00"
  },
  "queue": [
   {
@@ -26842,6 +26842,39 @@
    },
    "status": "pending",
    "added": "2026-11-11",
+   "added_by": "automation:discover",
+   "isNew": true,
+   "decision": null,
+   "decided_by": null,
+   "decided_at": null,
+   "note": ""
+  },
+  {
+   "id": "person:wd-Q29869207",
+   "kind": "person",
+   "subtype": "auto-discovered",
+   "title": "Satish Chandra Basumatary",
+   "subtitle": "Bodo people · विकिडेटा से स्वतः खोज",
+   "reason": "विकिडेटा जनजाति-माइनिंग (P172) से नई खोज — प्रकाशन पूर्व सत्यापन आवश्यक",
+   "source_file": "mahapurush_database.json",
+   "record_id": "wd-Q29869207",
+   "payload": {
+    "id": "wd-Q29869207",
+    "name_hi": "Satish Chandra Basumatary",
+    "name_en": "Satish Chandra Basumatary",
+    "birth": "1901",
+    "death": "1974",
+    "tribe_hi": "Bodo people",
+    "category": "auto-discovered",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Satish_Chandra_Basumatary",
+     "https://www.wikidata.org/wiki/Q29869207"
+    ],
+    "verify": true,
+    "verify_note": "स्वतः-खोज: विकिडेटा P172=Bodo people"
+   },
+   "status": "pending",
+   "added": "2026-12-08",
    "added_by": "automation:discover",
    "isNew": true,
    "decision": null,
