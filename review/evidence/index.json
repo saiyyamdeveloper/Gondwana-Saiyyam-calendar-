@@ -5844,67 +5844,67 @@
   "n_sources": 0
  },
  "region:district-ap-nandyal-3fbff0e6": {
-  "score": 0,
-  "verdict": "nosource",
-  "checked_at": "2026-12-08T07:14:41.593456+00:00",
-  "summary_hi": "Shiva: स्कोर 0/100 (⚪ स्वतंत्र स्रोत नहीं)। मिले सबूत: कोई नहीं। विकिपीडिया/विकिडेटा पर प्रलेखन नहीं मिला — यह असत्य का प्रमाण नहीं (कई आदिवासी नायक ऑनलाइन अनुपलब्ध); आपकी जाँच निर्णायक।",
-  "n_sources": 0
+  "score": 35,
+  "verdict": "weak",
+  "checked_at": "2026-12-09T06:00:40.356626+00:00",
+  "summary_hi": "Shiva: स्कोर 35/100 (🟠 कमज़ोर सबूत)। मिले सबूत: wiki-en, wikidata।",
+  "n_sources": 2
  },
  "region:district-ap-nandyal-9f86f97e": {
-  "score": 0,
-  "verdict": "nosource",
-  "checked_at": "2026-12-08T07:14:41.611230+00:00",
-  "summary_hi": "Shakta pithas: स्कोर 0/100 (⚪ स्वतंत्र स्रोत नहीं)। मिले सबूत: कोई नहीं। विकिपीडिया/विकिडेटा पर प्रलेखन नहीं मिला — यह असत्य का प्रमाण नहीं (कई आदिवासी नायक ऑनलाइन अनुपलब्ध); आपकी जाँच निर्णायक।",
-  "n_sources": 0
+  "score": 35,
+  "verdict": "weak",
+  "checked_at": "2026-12-09T06:00:41.209575+00:00",
+  "summary_hi": "Shakta pithas: स्कोर 35/100 (🟠 कमज़ोर सबूत)। मिले सबूत: wiki-en, wikidata।",
+  "n_sources": 2
  },
  "region:district-ap-nandyal-0505b6fc": {
-  "score": 0,
-  "verdict": "nosource",
-  "checked_at": "2026-12-08T07:14:41.633807+00:00",
-  "summary_hi": "Jyotirlingas: स्कोर 0/100 (⚪ स्वतंत्र स्रोत नहीं)। मिले सबूत: कोई नहीं। विकिपीडिया/विकिडेटा पर प्रलेखन नहीं मिला — यह असत्य का प्रमाण नहीं (कई आदिवासी नायक ऑनलाइन अनुपलब्ध); आपकी जाँच निर्णायक।",
-  "n_sources": 0
+  "score": 35,
+  "verdict": "weak",
+  "checked_at": "2026-12-09T06:00:42.008335+00:00",
+  "summary_hi": "Jyotirlingas: स्कोर 35/100 (🟠 कमज़ोर सबूत)। मिले सबूत: wiki-en, wikidata।",
+  "n_sources": 2
  },
  "region:district-ap-nandyal-cf6a100d": {
-  "score": 0,
-  "verdict": "nosource",
-  "checked_at": "2026-12-08T07:14:41.652620+00:00",
-  "summary_hi": "Srisailam: स्कोर 0/100 (⚪ स्वतंत्र स्रोत नहीं)। मिले सबूत: कोई नहीं। विकिपीडिया/विकिडेटा पर प्रलेखन नहीं मिला — यह असत्य का प्रमाण नहीं (कई आदिवासी नायक ऑनलाइन अनुपलब्ध); आपकी जाँच निर्णायक।",
-  "n_sources": 0
+  "score": 35,
+  "verdict": "weak",
+  "checked_at": "2026-12-09T06:00:42.813795+00:00",
+  "summary_hi": "Srisailam: स्कोर 35/100 (🟠 कमज़ोर सबूत)। मिले सबूत: wiki-en, wikidata।",
+  "n_sources": 2
  },
  "region:district-ap-nandyal-909ebeb9": {
-  "score": 0,
-  "verdict": "nosource",
-  "checked_at": "2026-12-08T07:14:41.672007+00:00",
-  "summary_hi": "Lord Shiva: स्कोर 0/100 (⚪ स्वतंत्र स्रोत नहीं)। मिले सबूत: कोई नहीं। विकिपीडिया/विकिडेटा पर प्रलेखन नहीं मिला — यह असत्य का प्रमाण नहीं (कई आदिवासी नायक ऑनलाइन अनुपलब्ध); आपकी जाँच निर्णायक।",
-  "n_sources": 0
+  "score": 15,
+  "verdict": "weak",
+  "checked_at": "2026-12-09T06:00:43.673922+00:00",
+  "summary_hi": "Lord Shiva: स्कोर 15/100 (🟠 कमज़ोर सबूत)। मिले सबूत: wikidata।",
+  "n_sources": 1
  },
  "region:district-ap-nandyal-203c87af": {
-  "score": 0,
-  "verdict": "nosource",
-  "checked_at": "2026-12-08T07:14:41.690975+00:00",
-  "summary_hi": "Mahanandiswara Swamy Temple: स्कोर 0/100 (⚪ स्वतंत्र स्रोत नहीं)। मिले सबूत: कोई नहीं। विकिपीडिया/विकिडेटा पर प्रलेखन नहीं मिला — यह असत्य का प्रमाण नहीं (कई आदिवासी नायक ऑनलाइन अनुपलब्ध); आपकी जाँच निर्णायक।",
-  "n_sources": 0
+  "score": 15,
+  "verdict": "weak",
+  "checked_at": "2026-12-09T06:00:44.400348+00:00",
+  "summary_hi": "Mahanandiswara Swamy Temple: स्कोर 15/100 (🟠 कमज़ोर सबूत)। मिले सबूत: wikidata।",
+  "n_sources": 1
  },
  "region:district-ap-nandyal-b077d157": {
-  "score": 0,
-  "verdict": "nosource",
-  "checked_at": "2026-12-08T07:14:41.709768+00:00",
-  "summary_hi": "Nallamala: स्कोर 0/100 (⚪ स्वतंत्र स्रोत नहीं)। मिले सबूत: कोई नहीं। विकिपीडिया/विकिडेटा पर प्रलेखन नहीं मिला — यह असत्य का प्रमाण नहीं (कई आदिवासी नायक ऑनलाइन अनुपलब्ध); आपकी जाँच निर्णायक।",
-  "n_sources": 0
+  "score": 35,
+  "verdict": "weak",
+  "checked_at": "2026-12-09T06:00:45.311171+00:00",
+  "summary_hi": "Nallamala: स्कोर 35/100 (🟠 कमज़ोर सबूत)। मिले सबूत: wiki-en, wikidata।",
+  "n_sources": 2
  },
  "region:district-ap-nandyal-f4d9e0ab": {
-  "score": 0,
-  "verdict": "nosource",
-  "checked_at": "2026-12-08T07:14:41.729040+00:00",
-  "summary_hi": "Mahanandi: स्कोर 0/100 (⚪ स्वतंत्र स्रोत नहीं)। मिले सबूत: कोई नहीं। विकिपीडिया/विकिडेटा पर प्रलेखन नहीं मिला — यह असत्य का प्रमाण नहीं (कई आदिवासी नायक ऑनलाइन अनुपलब्ध); आपकी जाँच निर्णायक।",
-  "n_sources": 0
+  "score": 35,
+  "verdict": "weak",
+  "checked_at": "2026-12-09T06:00:46.148750+00:00",
+  "summary_hi": "Mahanandi: स्कोर 35/100 (🟠 कमज़ोर सबूत)। मिले सबूत: wiki-en, wikidata।",
+  "n_sources": 2
  },
  "region:district-ap-krishna-b3c63590": {
-  "score": 0,
-  "verdict": "nosource",
-  "checked_at": "2026-12-08T07:14:41.747768+00:00",
-  "summary_hi": "Subhadra: स्कोर 0/100 (⚪ स्वतंत्र स्रोत नहीं)। मिले सबूत: कोई नहीं। विकिपीडिया/विकिडेटा पर प्रलेखन नहीं मिला — यह असत्य का प्रमाण नहीं (कई आदिवासी नायक ऑनलाइन अनुपलब्ध); आपकी जाँच निर्णायक।",
-  "n_sources": 0
+  "score": 35,
+  "verdict": "weak",
+  "checked_at": "2026-12-09T06:00:46.978870+00:00",
+  "summary_hi": "Subhadra: स्कोर 35/100 (🟠 कमज़ोर सबूत)। मिले सबूत: wiki-en, wikidata।",
+  "n_sources": 2
  },
  "region:district-ap-krishna-fa0177db": {
   "score": 35,
@@ -6005,219 +6005,219 @@
   "n_sources": 2
  },
  "region:district-ap-prakasam-9bb0a457": {
-  "score": 0,
-  "verdict": "nosource",
-  "checked_at": "2026-12-08T07:14:41.554612+00:00",
-  "summary_hi": "Manikeswaram: स्कोर 0/100 (⚪ स्वतंत्र स्रोत नहीं)। मिले सबूत: कोई नहीं। विकिपीडिया/विकिडेटा पर प्रलेखन नहीं मिला — यह असत्य का प्रमाण नहीं (कई आदिवासी नायक ऑनलाइन अनुपलब्ध); आपकी जाँच निर्णायक।",
-  "n_sources": 0
+  "score": 35,
+  "verdict": "weak",
+  "checked_at": "2026-12-09T06:00:38.310470+00:00",
+  "summary_hi": "Manikeswaram: स्कोर 35/100 (🟠 कमज़ोर सबूत)। मिले सबूत: wiki-en, wikidata।",
+  "n_sources": 2
  },
  "region:district-ap-prakasam-dd657e74": {
-  "score": 0,
-  "verdict": "nosource",
-  "checked_at": "2026-12-08T07:14:41.574610+00:00",
-  "summary_hi": "Singarakonda: स्कोर 0/100 (⚪ स्वतंत्र स्रोत नहीं)। मिले सबूत: कोई नहीं। विकिपीडिया/विकिडेटा पर प्रलेखन नहीं मिला — यह असत्य का प्रमाण नहीं (कई आदिवासी नायक ऑनलाइन अनुपलब्ध); आपकी जाँच निर्णायक।",
-  "n_sources": 0
+  "score": 35,
+  "verdict": "weak",
+  "checked_at": "2026-12-09T06:00:39.407952+00:00",
+  "summary_hi": "Singarakonda: स्कोर 35/100 (🟠 कमज़ोर सबूत)। मिले सबूत: wiki-en, wikidata।",
+  "n_sources": 2
  },
  "region:district-ap-tirupati-75a54229": {
   "score": 15,
   "verdict": "weak",
-  "checked_at": "2026-12-08T07:14:39.489149+00:00",
+  "checked_at": "2026-12-09T06:00:25.622939+00:00",
   "summary_hi": "Deepavali: स्कोर 15/100 (🟠 कमज़ोर सबूत)। मिले सबूत: wikidata।",
   "n_sources": 1
  },
  "region:district-ap-tirupati-b553151a": {
   "score": 35,
   "verdict": "weak",
-  "checked_at": "2026-12-08T07:14:39.858938+00:00",
+  "checked_at": "2026-12-09T06:00:26.488117+00:00",
   "summary_hi": "Ganesh Chaturthi: स्कोर 35/100 (🟠 कमज़ोर सबूत)। मिले सबूत: wiki-en, wikidata।",
   "n_sources": 2
  },
  "region:district-ap-tirupati-57b11ec4": {
   "score": 35,
   "verdict": "weak",
-  "checked_at": "2026-12-08T07:14:40.337904+00:00",
+  "checked_at": "2026-12-09T06:00:27.388294+00:00",
   "summary_hi": "Maha Shivaratri: स्कोर 35/100 (🟠 कमज़ोर सबूत)। मिले सबूत: wiki-en, wikidata।",
   "n_sources": 2
  },
  "region:district-ap-tirupati-5547e848": {
   "score": 35,
   "verdict": "weak",
-  "checked_at": "2026-12-08T07:14:40.772427+00:00",
+  "checked_at": "2026-12-09T06:00:28.302335+00:00",
   "summary_hi": "Krishna Janmashtami: स्कोर 35/100 (🟠 कमज़ोर सबूत)। मिले सबूत: wiki-en, wikidata।",
   "n_sources": 2
  },
  "region:district-ap-tirupati-b09b22ce": {
   "score": 35,
   "verdict": "weak",
-  "checked_at": "2026-12-08T07:14:41.087712+00:00",
+  "checked_at": "2026-12-09T06:00:29.101857+00:00",
   "summary_hi": "Ugadi: स्कोर 35/100 (🟠 कमज़ोर सबूत)। मिले सबूत: wiki-en, wikidata।",
   "n_sources": 2
  },
  "region:district-ap-tirupati-7e9b3723": {
-  "score": 20,
+  "score": 35,
   "verdict": "weak",
-  "checked_at": "2026-12-08T07:14:41.305436+00:00",
-  "summary_hi": "Sankranti: स्कोर 20/100 (🟠 कमज़ोर सबूत)। मिले सबूत: wiki-en।",
-  "n_sources": 1
+  "checked_at": "2026-12-09T06:00:29.909088+00:00",
+  "summary_hi": "Sankranti: स्कोर 35/100 (🟠 कमज़ोर सबूत)। मिले सबूत: wiki-en, wikidata।",
+  "n_sources": 2
  },
  "region:district-ap-tirupati-70f075cc": {
-  "score": 0,
-  "verdict": "nosource",
-  "checked_at": "2026-12-08T07:14:41.344834+00:00",
-  "summary_hi": "Hindu festivals: स्कोर 0/100 (⚪ स्वतंत्र स्रोत नहीं)। मिले सबूत: कोई नहीं। विकिपीडिया/विकिडेटा पर प्रलेखन नहीं मिला — यह असत्य का प्रमाण नहीं (कई आदिवासी नायक ऑनलाइन अनुपलब्ध); आपकी जाँच निर्णायक।",
-  "n_sources": 0
+  "score": 35,
+  "verdict": "weak",
+  "checked_at": "2026-12-09T06:00:30.919321+00:00",
+  "summary_hi": "Hindu festivals: स्कोर 35/100 (🟠 कमज़ोर सबूत)। मिले सबूत: wiki-en, wikidata।",
+  "n_sources": 2
  },
  "region:district-ap-tirupati-28f57996": {
-  "score": 0,
-  "verdict": "nosource",
-  "checked_at": "2026-12-08T07:14:41.378585+00:00",
-  "summary_hi": "Tirumala Venkateswara Temple: स्कोर 0/100 (⚪ स्वतंत्र स्रोत नहीं)। मिले सबूत: कोई नहीं। विकिपीडिया/विकिडेटा पर प्रलेखन नहीं मिला — यह असत्य का प्रमाण नहीं (कई आदिवासी नायक ऑनलाइन अनुपलब्ध); आपकी जाँच निर्णायक।",
-  "n_sources": 0
+  "score": 35,
+  "verdict": "weak",
+  "checked_at": "2026-12-09T06:00:31.913667+00:00",
+  "summary_hi": "Tirumala Venkateswara Temple: स्कोर 35/100 (🟠 कमज़ोर सबूत)। मिले सबूत: wiki-en, wikidata।",
+  "n_sources": 2
  },
  "region:district-ap-sri-potti-sri-ramulu-nellore-26a91f8d": {
-  "score": 0,
-  "verdict": "nosource",
-  "checked_at": "2026-12-08T07:14:41.405509+00:00",
-  "summary_hi": "Mypadu Beach: स्कोर 0/100 (⚪ स्वतंत्र स्रोत नहीं)। मिले सबूत: कोई नहीं। विकिपीडिया/विकिडेटा पर प्रलेखन नहीं मिला — यह असत्य का प्रमाण नहीं (कई आदिवासी नायक ऑनलाइन अनुपलब्ध); आपकी जाँच निर्णायक।",
-  "n_sources": 0
+  "score": 35,
+  "verdict": "weak",
+  "checked_at": "2026-12-09T06:00:32.810735+00:00",
+  "summary_hi": "Mypadu Beach: स्कोर 35/100 (🟠 कमज़ोर सबूत)। मिले सबूत: wiki-en, wikidata।",
+  "n_sources": 2
  },
  "region:district-ap-sri-potti-sri-ramulu-nellore-934e478b": {
-  "score": 0,
-  "verdict": "nosource",
-  "checked_at": "2026-12-08T07:14:41.430694+00:00",
-  "summary_hi": "Udayagiri Fort: स्कोर 0/100 (⚪ स्वतंत्र स्रोत नहीं)। मिले सबूत: कोई नहीं। विकिपीडिया/विकिडेटा पर प्रलेखन नहीं मिला — यह असत्य का प्रमाण नहीं (कई आदिवासी नायक ऑनलाइन अनुपलब्ध); आपकी जाँच निर्णायक।",
-  "n_sources": 0
+  "score": 35,
+  "verdict": "weak",
+  "checked_at": "2026-12-09T06:00:33.629390+00:00",
+  "summary_hi": "Udayagiri Fort: स्कोर 35/100 (🟠 कमज़ोर सबूत)। मिले सबूत: wiki-en, wikidata।",
+  "n_sources": 2
  },
  "region:district-ap-sri-potti-sri-ramulu-nellore-acc60d5c": {
-  "score": 0,
-  "verdict": "nosource",
-  "checked_at": "2026-12-08T07:14:41.460639+00:00",
-  "summary_hi": "Kandaleru dam: स्कोर 0/100 (⚪ स्वतंत्र स्रोत नहीं)। मिले सबूत: कोई नहीं। विकिपीडिया/विकिडेटा पर प्रलेखन नहीं मिला — यह असत्य का प्रमाण नहीं (कई आदिवासी नायक ऑनलाइन अनुपलब्ध); आपकी जाँच निर्णायक।",
-  "n_sources": 0
+  "score": 35,
+  "verdict": "weak",
+  "checked_at": "2026-12-09T06:00:34.463889+00:00",
+  "summary_hi": "Kandaleru dam: स्कोर 35/100 (🟠 कमज़ोर सबूत)। मिले सबूत: wiki-en, wikidata।",
+  "n_sources": 2
  },
  "region:district-ap-sri-potti-sri-ramulu-nellore-3124c4cb": {
-  "score": 0,
-  "verdict": "nosource",
-  "checked_at": "2026-12-08T07:14:41.484365+00:00",
-  "summary_hi": "Somasila dam: स्कोर 0/100 (⚪ स्वतंत्र स्रोत नहीं)। मिले सबूत: कोई नहीं। विकिपीडिया/विकिडेटा पर प्रलेखन नहीं मिला — यह असत्य का प्रमाण नहीं (कई आदिवासी नायक ऑनलाइन अनुपलब्ध); आपकी जाँच निर्णायक।",
-  "n_sources": 0
+  "score": 35,
+  "verdict": "weak",
+  "checked_at": "2026-12-09T06:00:35.789571+00:00",
+  "summary_hi": "Somasila dam: स्कोर 35/100 (🟠 कमज़ोर सबूत)। मिले सबूत: wiki-en, wikidata।",
+  "n_sources": 2
  },
  "region:district-ap-sri-potti-sri-ramulu-nellore-5e247946": {
-  "score": 0,
-  "verdict": "nosource",
-  "checked_at": "2026-12-08T07:14:41.503819+00:00",
-  "summary_hi": "Sullurpeta: स्कोर 0/100 (⚪ स्वतंत्र स्रोत नहीं)। मिले सबूत: कोई नहीं। विकिपीडिया/विकिडेटा पर प्रलेखन नहीं मिला — यह असत्य का प्रमाण नहीं (कई आदिवासी नायक ऑनलाइन अनुपलब्ध); आपकी जाँच निर्णायक।",
-  "n_sources": 0
+  "score": 35,
+  "verdict": "weak",
+  "checked_at": "2026-12-09T06:00:36.655240+00:00",
+  "summary_hi": "Sullurpeta: स्कोर 35/100 (🟠 कमज़ोर सबूत)। मिले सबूत: wiki-en, wikidata।",
+  "n_sources": 2
  },
  "region:district-ap-sri-potti-sri-ramulu-nellore-d799d031": {
-  "score": 0,
-  "verdict": "nosource",
-  "checked_at": "2026-12-08T07:14:41.527593+00:00",
-  "summary_hi": "Penchalakona: स्कोर 0/100 (⚪ स्वतंत्र स्रोत नहीं)। मिले सबूत: कोई नहीं। विकिपीडिया/विकिडेटा पर प्रलेखन नहीं मिला — यह असत्य का प्रमाण नहीं (कई आदिवासी नायक ऑनलाइन अनुपलब्ध); आपकी जाँच निर्णायक।",
-  "n_sources": 0
+  "score": 35,
+  "verdict": "weak",
+  "checked_at": "2026-12-09T06:00:37.436206+00:00",
+  "summary_hi": "Penchalakona: स्कोर 35/100 (🟠 कमज़ोर सबूत)। मिले सबूत: wiki-en, wikidata।",
+  "n_sources": 2
  },
  "region:district-ap-ysr-kadapa-29747090": {
   "score": 35,
   "verdict": "weak",
-  "checked_at": "2026-12-08T07:14:33.080260+00:00",
+  "checked_at": "2026-12-09T06:00:10.959416+00:00",
   "summary_hi": "Kodandarama Temple: स्कोर 35/100 (🟠 कमज़ोर सबूत)। मिले सबूत: wiki-en, wikidata।",
   "n_sources": 2
  },
  "region:district-ap-ysr-kadapa-95350a36": {
   "score": 35,
   "verdict": "weak",
-  "checked_at": "2026-12-08T07:14:33.473279+00:00",
+  "checked_at": "2026-12-09T06:00:11.830719+00:00",
   "summary_hi": "Brahmamgari Matham: स्कोर 35/100 (🟠 कमज़ोर सबूत)। मिले सबूत: wiki-en, wikidata।",
   "n_sources": 2
  },
  "region:district-ap-ysr-kadapa-cf6a100d": {
   "score": 35,
   "verdict": "weak",
-  "checked_at": "2026-12-08T07:14:33.880799+00:00",
+  "checked_at": "2026-12-09T06:00:12.695461+00:00",
   "summary_hi": "Srisailam: स्कोर 35/100 (🟠 कमज़ोर सबूत)। मिले सबूत: wiki-en, wikidata।",
   "n_sources": 2
  },
  "region:district-ap-ysr-kadapa-4e26712d": {
   "score": 35,
   "verdict": "weak",
-  "checked_at": "2026-12-08T07:14:34.200602+00:00",
+  "checked_at": "2026-12-09T06:00:13.533427+00:00",
   "summary_hi": "Siddavatam: स्कोर 35/100 (🟠 कमज़ोर सबूत)। मिले सबूत: wiki-en, wikidata।",
   "n_sources": 2
  },
  "region:district-ap-ysr-kadapa-066a3499": {
   "score": 35,
   "verdict": "weak",
-  "checked_at": "2026-12-08T07:14:34.548685+00:00",
+  "checked_at": "2026-12-09T06:00:14.810420+00:00",
   "summary_hi": "Pushpagiri: स्कोर 35/100 (🟠 कमज़ोर सबूत)। मिले सबूत: wiki-en, wikidata।",
   "n_sources": 2
  },
  "region:district-ap-ysr-kadapa-1bf5be8d": {
   "score": 35,
   "verdict": "weak",
-  "checked_at": "2026-12-08T07:14:34.941439+00:00",
+  "checked_at": "2026-12-09T06:00:15.670378+00:00",
   "summary_hi": "Gandikota: स्कोर 35/100 (🟠 कमज़ोर सबूत)। मिले सबूत: wiki-en, wikidata।",
   "n_sources": 2
  },
  "region:district-ap-ysr-kadapa-e5529cf3": {
   "score": 35,
   "verdict": "weak",
-  "checked_at": "2026-12-08T07:14:35.382665+00:00",
+  "checked_at": "2026-12-09T06:00:16.595329+00:00",
   "summary_hi": "Madhavaraya Swamy Temple: स्कोर 35/100 (🟠 कमज़ोर सबूत)। मिले सबूत: wiki-en, wikidata।",
   "n_sources": 2
  },
  "region:district-ap-ysr-kadapa-d8a508fb": {
   "score": 35,
   "verdict": "weak",
-  "checked_at": "2026-12-08T07:14:35.850073+00:00",
+  "checked_at": "2026-12-09T06:00:17.431936+00:00",
   "summary_hi": "Kodandarama Temple, Vontimitta: स्कोर 35/100 (🟠 कमज़ोर सबूत)। मिले सबूत: wiki-en, wikidata।",
   "n_sources": 2
  },
  "region:district-ap-west-godavari-4a7f5160": {
   "score": 35,
   "verdict": "weak",
-  "checked_at": "2026-12-08T07:14:36.500351+00:00",
+  "checked_at": "2026-12-09T06:00:18.616250+00:00",
   "summary_hi": "The Hindu: स्कोर 35/100 (🟠 कमज़ोर सबूत)। मिले सबूत: wiki-en, wikidata।",
   "n_sources": 2
  },
  "region:district-ap-west-godavari-502f517a": {
   "score": 35,
   "verdict": "weak",
-  "checked_at": "2026-12-08T07:14:37.072366+00:00",
+  "checked_at": "2026-12-09T06:00:19.794461+00:00",
   "summary_hi": "bird sanctuary: स्कोर 35/100 (🟠 कमज़ोर सबूत)। मिले सबूत: wiki-en, wikidata।",
   "n_sources": 2
  },
  "region:district-ap-west-godavari-e6524da3": {
   "score": 35,
   "verdict": "weak",
-  "checked_at": "2026-12-08T07:14:37.453968+00:00",
+  "checked_at": "2026-12-09T06:00:20.659428+00:00",
   "summary_hi": "Kolleru Lake: स्कोर 35/100 (🟠 कमज़ोर सबूत)। मिले सबूत: wiki-en, wikidata।",
   "n_sources": 2
  },
  "region:district-ap-west-godavari-a42e470f": {
   "score": 35,
   "verdict": "weak",
-  "checked_at": "2026-12-08T07:14:37.826724+00:00",
+  "checked_at": "2026-12-09T06:00:21.673096+00:00",
   "summary_hi": "Narasapuram: स्कोर 35/100 (🟠 कमज़ोर सबूत)। मिले सबूत: wiki-en, wikidata।",
   "n_sources": 2
  },
  "region:district-ap-west-godavari-fa0b61e4": {
   "score": 35,
   "verdict": "weak",
-  "checked_at": "2026-12-08T07:14:38.169069+00:00",
+  "checked_at": "2026-12-09T06:00:22.567955+00:00",
   "summary_hi": "Bhimavaram: स्कोर 35/100 (🟠 कमज़ोर सबूत)। मिले सबूत: wiki-en, wikidata।",
   "n_sources": 2
  },
  "region:district-ap-west-godavari-384c2a05": {
   "score": 35,
   "verdict": "weak",
-  "checked_at": "2026-12-08T07:14:38.664907+00:00",
+  "checked_at": "2026-12-09T06:00:23.433870+00:00",
   "summary_hi": "Palakollu: स्कोर 35/100 (🟠 कमज़ोर सबूत)। मिले सबूत: wiki-en, wikidata।",
   "n_sources": 2
  },
  "region:district-ap-west-godavari-9ad9bbbe": {
   "score": 35,
   "verdict": "weak",
-  "checked_at": "2026-12-08T07:14:39.068886+00:00",
+  "checked_at": "2026-12-09T06:00:24.789118+00:00",
   "summary_hi": "Pancharama Kshetras: स्कोर 35/100 (🟠 कमज़ोर सबूत)। मिले सबूत: wiki-en, wikidata।",
   "n_sources": 2
  }

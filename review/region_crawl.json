@@ -3,8 +3,8 @@
   "title": "क्षेत्र-क्रॉल चैकलिस्ट (BFS) — jobs कभी नहीं मिटते; कोई इकाई नहीं छूटेगी",
   "created": "2026-09-13T06:21:37+00:00",
   "order": "ST-जनसंख्या प्राथमिकता → क्रमवार BFS",
-  "updated": "2026-12-08T07:14:31+00:00",
-  "progress": "185/1216 done, 391 blocked"
+  "updated": "2026-12-09T06:00:08+00:00",
+  "progress": "185/1216 done, 397 blocked"
  },
  "jobs": [
   {
@@ -4317,32 +4317,44 @@
   {
    "unit": "tehsil:ap/east-godavari/seethanagaram",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-09T06:00:05+00:00"
   },
   {
    "unit": "tehsil:ap/east-godavari/tallapudi",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-09T06:00:06+00:00"
   },
   {
    "unit": "tehsil:ap/east-godavari/undrajavaram",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-09T06:00:06+00:00"
   },
   {
    "unit": "tehsil:ap/parvathipuram-manyam/balijipeta",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-09T06:00:07+00:00"
   },
   {
    "unit": "tehsil:ap/parvathipuram-manyam/bhamini",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-09T06:00:08+00:00"
   },
   {
    "unit": "tehsil:ap/parvathipuram-manyam/garugubilli",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-09T06:00:08+00:00"
   },
   {
    "unit": "tehsil:ap/parvathipuram-manyam/gummalaxmipuram",
