@@ -3,8 +3,8 @@
   "title": "क्षेत्र-क्रॉल चैकलिस्ट (BFS) — jobs कभी नहीं मिटते; कोई इकाई नहीं छूटेगी",
   "created": "2026-09-13T06:21:37+00:00",
   "order": "ST-जनसंख्या प्राथमिकता → क्रमवार BFS",
-  "updated": "2026-12-09T06:00:08+00:00",
-  "progress": "185/1216 done, 397 blocked"
+  "updated": "2026-12-10T09:53:42+00:00",
+  "progress": "185/1216 done, 403 blocked"
  },
  "jobs": [
   {
@@ -4359,32 +4359,44 @@
   {
    "unit": "tehsil:ap/parvathipuram-manyam/gummalaxmipuram",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-10T09:53:38+00:00"
   },
   {
    "unit": "tehsil:ap/parvathipuram-manyam/jiyyammavalasa",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-10T09:53:39+00:00"
   },
   {
    "unit": "tehsil:ap/parvathipuram-manyam/komarada",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-10T09:53:40+00:00"
   },
   {
    "unit": "tehsil:ap/parvathipuram-manyam/kurupam",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-10T09:53:40+00:00"
   },
   {
    "unit": "tehsil:ap/parvathipuram-manyam/makkuva",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-10T09:53:41+00:00"
   },
   {
    "unit": "tehsil:ap/parvathipuram-manyam/mandal",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-10T09:53:41+00:00"
   },
   {
    "unit": "tehsil:ap/parvathipuram-manyam/palakonda",
