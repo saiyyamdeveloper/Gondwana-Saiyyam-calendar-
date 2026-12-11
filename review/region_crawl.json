@@ -3,8 +3,8 @@
   "title": "क्षेत्र-क्रॉल चैकलिस्ट (BFS) — jobs कभी नहीं मिटते; कोई इकाई नहीं छूटेगी",
   "created": "2026-09-13T06:21:37+00:00",
   "order": "ST-जनसंख्या प्राथमिकता → क्रमवार BFS",
-  "updated": "2026-12-10T09:53:42+00:00",
-  "progress": "185/1216 done, 403 blocked"
+  "updated": "2026-12-11T11:02:19+00:00",
+  "progress": "185/1216 done, 409 blocked"
  },
  "jobs": [
   {
@@ -4401,32 +4401,44 @@
   {
    "unit": "tehsil:ap/parvathipuram-manyam/palakonda",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-11T11:02:15+00:00"
   },
   {
    "unit": "tehsil:ap/parvathipuram-manyam/palakonda-revenue-division",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-11T11:02:15+00:00"
   },
   {
    "unit": "tehsil:ap/parvathipuram-manyam/panchipenta",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "पृष्ठ नहीं मिला",
+   "blocked_at": "2026-12-11T11:02:16+00:00"
   },
   {
    "unit": "tehsil:ap/parvathipuram-manyam/parvathipuram",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "पृष्ठ नहीं मिला",
+   "blocked_at": "2026-12-11T11:02:16+00:00"
   },
   {
    "unit": "tehsil:ap/parvathipuram-manyam/parvathipuram-revenue-division",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-11T11:02:17+00:00"
   },
   {
    "unit": "tehsil:ap/parvathipuram-manyam/salur",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-11T11:02:19+00:00"
   },
   {
    "unit": "tehsil:ap/parvathipuram-manyam/seethampeta",
