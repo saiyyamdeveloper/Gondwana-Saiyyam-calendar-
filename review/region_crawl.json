@@ -3,8 +3,8 @@
   "title": "क्षेत्र-क्रॉल चैकलिस्ट (BFS) — jobs कभी नहीं मिटते; कोई इकाई नहीं छूटेगी",
   "created": "2026-09-13T06:21:37+00:00",
   "order": "ST-जनसंख्या प्राथमिकता → क्रमवार BFS",
-  "updated": "2026-12-11T11:02:19+00:00",
-  "progress": "185/1216 done, 409 blocked"
+  "updated": "2026-12-12T11:21:21+00:00",
+  "progress": "185/1216 done, 415 blocked"
  },
  "jobs": [
   {
@@ -4443,32 +4443,44 @@
   {
    "unit": "tehsil:ap/parvathipuram-manyam/seethampeta",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-12T11:21:17+00:00"
   },
   {
    "unit": "tehsil:ap/parvathipuram-manyam/seethanagaram",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-12T11:21:18+00:00"
   },
   {
    "unit": "tehsil:ap/parvathipuram-manyam/veeraghattam",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-12T11:21:18+00:00"
   },
   {
    "unit": "tehsil:ap/polavaram/addateegala",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-12T11:21:19+00:00"
   },
   {
    "unit": "tehsil:ap/polavaram/chinturu",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "पृष्ठ नहीं मिला",
+   "blocked_at": "2026-12-12T11:21:20+00:00"
   },
   {
    "unit": "tehsil:ap/polavaram/chinturu-revenue-division",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-12T11:21:20+00:00"
   },
   {
    "unit": "tehsil:ap/polavaram/deccan-chronicle",

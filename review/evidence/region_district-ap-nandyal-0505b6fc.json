@@ -3,9 +3,9 @@
  "dates": {
   "birth": null,
   "death": null,
-  "source": "wikidata:Q1344358"
+  "source": "wikidata:Q8569397"
  },
- "checked_at": "2026-12-11T11:02:39.029848+00:00",
+ "checked_at": "2026-12-12T11:21:43.816033+00:00",
  "score": 35,
  "verdict": "weak",
  "checks": [
@@ -34,8 +34,8 @@
    "name": "wikidata",
    "ok": true,
    "pts": 15,
-   "detail": "आइटम Q1344358",
-   "link": "https://www.wikidata.org/wiki/Q1344358"
+   "detail": "आइटम Q8569397",
+   "link": "https://www.wikidata.org/wiki/Q8569397"
   },
   {
    "name": "internal-sources",
