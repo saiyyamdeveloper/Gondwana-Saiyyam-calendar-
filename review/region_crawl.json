@@ -3,8 +3,8 @@
   "title": "क्षेत्र-क्रॉल चैकलिस्ट (BFS) — jobs कभी नहीं मिटते; कोई इकाई नहीं छूटेगी",
   "created": "2026-09-13T06:21:37+00:00",
   "order": "ST-जनसंख्या प्राथमिकता → क्रमवार BFS",
-  "updated": "2026-12-12T11:21:21+00:00",
-  "progress": "185/1216 done, 415 blocked"
+  "updated": "2026-12-13T09:14:15+00:00",
+  "progress": "185/1216 done, 421 blocked"
  },
  "jobs": [
   {
@@ -4485,32 +4485,44 @@
   {
    "unit": "tehsil:ap/polavaram/deccan-chronicle",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-13T09:14:12+00:00"
   },
   {
    "unit": "tehsil:ap/polavaram/devipatnam",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-13T09:14:13+00:00"
   },
   {
    "unit": "tehsil:ap/polavaram/gangavaram",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "पृष्ठ नहीं मिला",
+   "blocked_at": "2026-12-13T09:14:13+00:00"
   },
   {
    "unit": "tehsil:ap/polavaram/government-of-india",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-13T09:14:14+00:00"
   },
   {
    "unit": "tehsil:ap/polavaram/maredumilli",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-13T09:14:14+00:00"
   },
   {
    "unit": "tehsil:ap/polavaram/rajavommangi",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-13T09:14:15+00:00"
   },
   {
    "unit": "tehsil:ap/polavaram/rampachodavaram-revenue-division",
