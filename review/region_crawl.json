@@ -3,8 +3,8 @@
   "title": "क्षेत्र-क्रॉल चैकलिस्ट (BFS) — jobs कभी नहीं मिटते; कोई इकाई नहीं छूटेगी",
   "created": "2026-09-13T06:21:37+00:00",
   "order": "ST-जनसंख्या प्राथमिकता → क्रमवार BFS",
-  "updated": "2026-12-13T09:14:15+00:00",
-  "progress": "185/1216 done, 421 blocked"
+  "updated": "2026-12-14T09:37:43+00:00",
+  "progress": "185/1216 done, 427 blocked"
  },
  "jobs": [
   {
@@ -4527,32 +4527,44 @@
   {
    "unit": "tehsil:ap/polavaram/rampachodavaram-revenue-division",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-14T09:37:40+00:00"
   },
   {
    "unit": "tehsil:ap/polavaram/y-ramavaram",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-14T09:37:41+00:00"
   },
   {
    "unit": "tehsil:ap/prakasam/addanki",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-14T09:37:41+00:00"
   },
   {
    "unit": "tehsil:ap/prakasam/ballikurava",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-14T09:37:42+00:00"
   },
   {
    "unit": "tehsil:ap/prakasam/chimakurthi",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-14T09:37:42+00:00"
   },
   {
    "unit": "tehsil:ap/prakasam/darsi",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-14T09:37:43+00:00"
   },
   {
    "unit": "tehsil:ap/prakasam/deccan-chronicle",
