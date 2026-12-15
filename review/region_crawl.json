@@ -3,8 +3,8 @@
   "title": "क्षेत्र-क्रॉल चैकलिस्ट (BFS) — jobs कभी नहीं मिटते; कोई इकाई नहीं छूटेगी",
   "created": "2026-09-13T06:21:37+00:00",
   "order": "ST-जनसंख्या प्राथमिकता → क्रमवार BFS",
-  "updated": "2026-12-14T09:37:43+00:00",
-  "progress": "185/1216 done, 427 blocked"
+  "updated": "2026-12-15T15:35:20+00:00",
+  "progress": "185/1216 done, 433 blocked"
  },
  "jobs": [
   {
@@ -4569,32 +4569,44 @@
   {
    "unit": "tehsil:ap/prakasam/deccan-chronicle",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-15T15:35:16+00:00"
   },
   {
    "unit": "tehsil:ap/prakasam/donakonda",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-15T15:35:17+00:00"
   },
   {
    "unit": "tehsil:ap/prakasam/government-of-india",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-15T15:35:17+00:00"
   },
   {
    "unit": "tehsil:ap/prakasam/gudluru",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-15T15:35:18+00:00"
   },
   {
    "unit": "tehsil:ap/prakasam/j-panguluru",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "पृष्ठ नहीं मिला",
+   "blocked_at": "2026-12-15T15:35:19+00:00"
   },
   {
    "unit": "tehsil:ap/prakasam/kandukur",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-15T15:35:19+00:00"
   },
   {
    "unit": "tehsil:ap/prakasam/kandukuru",
