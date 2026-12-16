@@ -3,8 +3,8 @@
   "title": "क्षेत्र-क्रॉल चैकलिस्ट (BFS) — jobs कभी नहीं मिटते; कोई इकाई नहीं छूटेगी",
   "created": "2026-09-13T06:21:37+00:00",
   "order": "ST-जनसंख्या प्राथमिकता → क्रमवार BFS",
-  "updated": "2026-12-15T15:35:20+00:00",
-  "progress": "185/1216 done, 433 blocked"
+  "updated": "2026-12-16T09:34:35+00:00",
+  "progress": "185/1216 done, 439 blocked"
  },
  "jobs": [
   {
@@ -4611,32 +4611,44 @@
   {
    "unit": "tehsil:ap/prakasam/kandukuru",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-16T09:34:32+00:00"
   },
   {
    "unit": "tehsil:ap/prakasam/kondapi",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-16T09:34:32+00:00"
   },
   {
    "unit": "tehsil:ap/prakasam/korisapadu",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-16T09:34:33+00:00"
   },
   {
    "unit": "tehsil:ap/prakasam/kothapatnam",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-16T09:34:33+00:00"
   },
   {
    "unit": "tehsil:ap/prakasam/kurichedu",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-16T09:34:34+00:00"
   },
   {
    "unit": "tehsil:ap/prakasam/lingasamudram",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-16T09:34:34+00:00"
   },
   {
    "unit": "tehsil:ap/prakasam/maddipadu",
