@@ -1,9 +1,129 @@
 {
  "meta": {
   "title": "गोंडवाना समीक्षा-कतार",
-  "updated": "2026-12-16T09:35:15.617180+00:00"
+  "updated": "2026-12-17T01:52:56.674033+00:00"
  },
  "queue": [
+  {
+   "id": "region:tehsil-ap-prakasam-ongole-3e5fb990",
+   "kind": "region",
+   "subtype": "place",
+   "title": "Gundlakamma Reservoir Project",
+   "subtitle": "आंध्र प्रदेश · Prakasam · Ongole",
+   "reason": "क्षेत्र-क्रॉलर (tehsil-अनुभाग-खनन): place उम्मीदवार — प्रकाशन पूर्व मानव-सत्यापन आवश्यक",
+   "source_file": "gondwana_regions.json",
+   "record_id": "tehsil:ap/prakasam/ongole",
+   "payload": {
+    "unit_id": "tehsil:ap/prakasam/ongole",
+    "entity": {
+     "kind": "place",
+     "name_hi": "Gundlakamma Reservoir Project",
+     "desc_hi": "away), Valluramma temple at Valluru, Tanguturu mandal|Valluru (about 11&nbsp;km away) and the Gundlakamma Reservoir Project at Mallavaram (approx. 20&nbsp;km away.)",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Ongole"
+     ],
+     "added": "crawl",
+     "verify": true
+    }
+   },
+   "status": "pending",
+   "added": "2026-12-17",
+   "added_by": "region-crawl",
+   "decision": null,
+   "decided_by": null,
+   "decided_at": null,
+   "note": ""
+  },
+  {
+   "id": "region:tehsil-ap-prakasam-ongole-540942bc",
+   "kind": "region",
+   "subtype": "place",
+   "title": "Valluru",
+   "subtitle": "आंध्र प्रदेश · Prakasam · Ongole",
+   "reason": "क्षेत्र-क्रॉलर (tehsil-अनुभाग-खनन): place उम्मीदवार — प्रकाशन पूर्व मानव-सत्यापन आवश्यक",
+   "source_file": "gondwana_regions.json",
+   "record_id": "tehsil:ap/prakasam/ongole",
+   "payload": {
+    "unit_id": "tehsil:ap/prakasam/ongole",
+    "entity": {
+     "kind": "place",
+     "name_hi": "Valluru",
+     "desc_hi": "ple places of tourist interest include: Kothapatnam beach (approx. away), Valluramma temple at Valluru, Tanguturu mandal|Valluru (about 11&nbsp;km away) and the Gundlakamma Reservoir Project at Mallavaram (approx. 20&nbsp;km away.)",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Ongole"
+     ],
+     "added": "crawl",
+     "verify": true
+    }
+   },
+   "status": "pending",
+   "added": "2026-12-17",
+   "added_by": "region-crawl",
+   "decision": null,
+   "decided_by": null,
+   "decided_at": null,
+   "note": ""
+  },
+  {
+   "id": "region:tehsil-ap-prakasam-ongole-3502fff8",
+   "kind": "region",
+   "subtype": "place",
+   "title": "Kothapatnam",
+   "subtitle": "आंध्र प्रदेश · Prakasam · Ongole",
+   "reason": "क्षेत्र-क्रॉलर (tehsil-अनुभाग-खनन): place उम्मीदवार — प्रकाशन पूर्व मानव-सत्यापन आवश्यक",
+   "source_file": "gondwana_regions.json",
+   "record_id": "tehsil:ap/prakasam/ongole",
+   "payload": {
+    "unit_id": "tehsil:ap/prakasam/ongole",
+    "entity": {
+     "kind": "place",
+     "name_hi": "Kothapatnam",
+     "desc_hi": "File:Kothapatnam-beach.jpg|thumb|Boats near Kothapatnam beach Multiple places of tourist interest include: Kothapatnam beach (approx. away), Valluramma temple at Valluru, Tanguturu mandal|Valluru (about 11&nbsp;km away) and the Gundlakamma Reservoir Project at Mallavaram (approx.",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Ongole"
+     ],
+     "added": "crawl",
+     "verify": true
+    }
+   },
+   "status": "pending",
+   "added": "2026-12-17",
+   "added_by": "region-crawl",
+   "decision": null,
+   "decided_by": null,
+   "decided_at": null,
+   "note": ""
+  },
+  {
+   "id": "region:tehsil-ap-prakasam-ongole-9469645d",
+   "kind": "region",
+   "subtype": "place",
+   "title": "thumb|Boats near Kothapatnam beach",
+   "subtitle": "आंध्र प्रदेश · Prakasam · Ongole",
+   "reason": "क्षेत्र-क्रॉलर (tehsil-अनुभाग-खनन): place उम्मीदवार — प्रकाशन पूर्व मानव-सत्यापन आवश्यक",
+   "source_file": "gondwana_regions.json",
+   "record_id": "tehsil:ap/prakasam/ongole",
+   "payload": {
+    "unit_id": "tehsil:ap/prakasam/ongole",
+    "entity": {
+     "kind": "place",
+     "name_hi": "thumb|Boats near Kothapatnam beach",
+     "desc_hi": "File:Kothapatnam-beach.jpg|thumb|Boats near Kothapatnam beach Multiple places of tourist interest include: Kothapatnam beach (approx. away), Valluramma temple at Valluru, Tanguturu mandal|Valluru (about 11&",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Ongole"
+     ],
+     "added": "crawl",
+     "verify": true
+    }
+   },
+   "status": "pending",
+   "added": "2026-12-17",
+   "added_by": "region-crawl",
+   "decision": null,
+   "decided_by": null,
+   "decided_at": null,
+   "note": ""
+  },
   {
    "id": "region:district-ap-ysr-kadapa-29747090",
    "kind": "region",
