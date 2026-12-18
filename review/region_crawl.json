@@ -3,8 +3,8 @@
   "title": "क्षेत्र-क्रॉल चैकलिस्ट (BFS) — jobs कभी नहीं मिटते; कोई इकाई नहीं छूटेगी",
   "created": "2026-09-13T06:21:37+00:00",
   "order": "ST-जनसंख्या प्राथमिकता → क्रमवार BFS",
-  "updated": "2026-12-17T01:52:31+00:00",
-  "progress": "186/1216 done, 444 blocked"
+  "updated": "2026-12-18T00:54:26+00:00",
+  "progress": "186/1216 done, 450 blocked"
  },
  "jobs": [
   {
@@ -4696,32 +4696,44 @@
   {
    "unit": "tehsil:ap/prakasam/ongole-urban",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "पृष्ठ नहीं मिला",
+   "blocked_at": "2026-12-18T00:54:23+00:00"
   },
   {
    "unit": "tehsil:ap/prakasam/ponnaluru",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-18T00:54:23+00:00"
   },
   {
    "unit": "tehsil:ap/prakasam/santhamaguluru",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-18T00:54:24+00:00"
   },
   {
    "unit": "tehsil:ap/prakasam/santhanuthalapadu",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-18T00:54:24+00:00"
   },
   {
    "unit": "tehsil:ap/prakasam/singarayakonda",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-18T00:54:25+00:00"
   },
   {
    "unit": "tehsil:ap/prakasam/tanguturu",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-18T00:54:26+00:00"
   },
   {
    "unit": "tehsil:ap/prakasam/thallur",
