@@ -1,9 +1,39 @@
 {
  "meta": {
   "title": "गोंडवाना समीक्षा-कतार",
-  "updated": "2026-12-19T00:50:12.871461+00:00"
+  "updated": "2026-12-19T23:57:51.340903+00:00"
  },
  "queue": [
+  {
+   "id": "region:tehsil-ap-sri-potti-sri-ramulu-nellore-b-17e59154",
+   "kind": "region",
+   "subtype": "place",
+   "title": "Sri Kodanda Ramaswamy Brahmothsavam",
+   "subtitle": "आंध्र प्रदेश · Sri Potti Sri Ramulu Nellore · Buchireddypalem",
+   "reason": "क्षेत्र-क्रॉलर (tehsil-अनुभाग-खनन): place उम्मीदवार — प्रकाशन पूर्व मानव-सत्यापन आवश्यक",
+   "source_file": "gondwana_regions.json",
+   "record_id": "tehsil:ap/sri-potti-sri-ramulu-nellore/buchireddypalem",
+   "payload": {
+    "unit_id": "tehsil:ap/sri-potti-sri-ramulu-nellore/buchireddypalem",
+    "entity": {
+     "kind": "place",
+     "name_hi": "Sri Kodanda Ramaswamy Brahmothsavam",
+     "desc_hi": "'Sri Kodanda Ramaswamy Brahmothsavam ' {{Cite web |date=2021-12-03 |title=Sri Kodanda Ramaswamy Temple - Vontimitta - Complete Guide |url=https://xploreall.com/sri-kodanda-ramaswamy-temple/ |access-date=2026-09-06 |website=Xplore All",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Buchireddypalem"
+     ],
+     "added": "crawl",
+     "verify": true
+    }
+   },
+   "status": "pending",
+   "added": "2026-12-19",
+   "added_by": "region-crawl",
+   "decision": null,
+   "decided_by": null,
+   "decided_at": null,
+   "note": ""
+  },
   {
    "id": "region:tehsil-ap-prakasam-ongole-3e5fb990",
    "kind": "region",
