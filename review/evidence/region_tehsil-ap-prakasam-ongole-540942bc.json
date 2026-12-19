@@ -5,8 +5,8 @@
   "death": null,
   "source": "wikidata:Q37268976"
  },
- "checked_at": "2026-12-18T00:54:28.936486+00:00",
- "score": 15,
+ "checked_at": "2026-12-19T00:49:32.867277+00:00",
+ "score": 35,
  "verdict": "weak",
  "checks": [
   {
@@ -17,18 +17,11 @@
    "link": ""
   },
   {
-   "name": "wiki-en-mismatch",
-   "ok": false,
-   "pts": 0,
-   "detail": "top-hit \"Madhu Babu\" नाम से मेल नहीं खाता — छोड़ा",
-   "link": ""
-  },
-  {
    "name": "wiki-en",
-   "ok": false,
-   "pts": 0,
-   "detail": "कोई पृष्ठ नहीं मिला",
-   "link": ""
+   "ok": true,
+   "pts": 20,
+   "detail": "पृष्ठ मिला: Valluru, Achanta mandal; सारांश में नाम-टोकन ✓",
+   "link": "https://en.wikipedia.org/wiki/Valluru%2C%20Achanta%20mandal"
   },
   {
    "name": "wikidata",
@@ -54,8 +47,9 @@
  ],
  "conflicts": [],
  "sources_domains": [
+  "en.wikipedia.org",
   "wikidata.org"
  ],
- "summary_hi": "Valluru: स्कोर 15/100 (🟠 कमज़ोर सबूत)। मिले सबूत: wikidata।",
+ "summary_hi": "Valluru: स्कोर 35/100 (🟠 कमज़ोर सबूत)। मिले सबूत: wiki-en, wikidata।",
  "llm": null
 }
