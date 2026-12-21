@@ -3,8 +3,8 @@
   "title": "क्षेत्र-क्रॉल चैकलिस्ट (BFS) — jobs कभी नहीं मिटते; कोई इकाई नहीं छूटेगी",
   "created": "2026-09-13T06:21:37+00:00",
   "order": "ST-जनसंख्या प्राथमिकता → क्रमवार BFS",
-  "updated": "2026-12-19T23:57:16+00:00",
-  "progress": "187/1216 done, 461 blocked"
+  "updated": "2026-12-21T00:35:50+00:00",
+  "progress": "187/1216 done, 467 blocked"
  },
  "jobs": [
   {
@@ -4823,32 +4823,44 @@
   {
    "unit": "tehsil:ap/sri-potti-sri-ramulu-nellore/chillakur",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-21T00:35:46+00:00"
   },
   {
    "unit": "tehsil:ap/sri-potti-sri-ramulu-nellore/dagadarthi",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-21T00:35:47+00:00"
   },
   {
    "unit": "tehsil:ap/sri-potti-sri-ramulu-nellore/duttalur",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-21T00:35:47+00:00"
   },
   {
    "unit": "tehsil:ap/sri-potti-sri-ramulu-nellore/gudur",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-21T00:35:48+00:00"
   },
   {
    "unit": "tehsil:ap/sri-potti-sri-ramulu-nellore/gudur-revenue-division",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-21T00:35:49+00:00"
   },
   {
    "unit": "tehsil:ap/sri-potti-sri-ramulu-nellore/indukurpet",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-21T00:35:50+00:00"
   },
   {
    "unit": "tehsil:ap/sri-potti-sri-ramulu-nellore/jaladanki",
