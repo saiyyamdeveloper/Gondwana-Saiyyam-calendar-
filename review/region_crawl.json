@@ -3,8 +3,8 @@
   "title": "क्षेत्र-क्रॉल चैकलिस्ट (BFS) — jobs कभी नहीं मिटते; कोई इकाई नहीं छूटेगी",
   "created": "2026-09-13T06:21:37+00:00",
   "order": "ST-जनसंख्या प्राथमिकता → क्रमवार BFS",
-  "updated": "2026-12-21T00:35:50+00:00",
-  "progress": "187/1216 done, 467 blocked"
+  "updated": "2026-12-22T02:48:59+00:00",
+  "progress": "187/1216 done, 473 blocked"
  },
  "jobs": [
   {
@@ -4865,32 +4865,44 @@
   {
    "unit": "tehsil:ap/sri-potti-sri-ramulu-nellore/jaladanki",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-22T02:48:53+00:00"
   },
   {
    "unit": "tehsil:ap/sri-potti-sri-ramulu-nellore/kaligiri",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-22T02:48:55+00:00"
   },
   {
    "unit": "tehsil:ap/sri-potti-sri-ramulu-nellore/kaluvoya",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-22T02:48:55+00:00"
   },
   {
    "unit": "tehsil:ap/sri-potti-sri-ramulu-nellore/kavali",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-22T02:48:56+00:00"
   },
   {
    "unit": "tehsil:ap/sri-potti-sri-ramulu-nellore/kavali-revenue-division",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-22T02:48:58+00:00"
   },
   {
    "unit": "tehsil:ap/sri-potti-sri-ramulu-nellore/kodavalur",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-22T02:48:58+00:00"
   },
   {
    "unit": "tehsil:ap/sri-potti-sri-ramulu-nellore/kondapuram",
