@@ -1,9 +1,249 @@
 {
  "meta": {
   "title": "गोंडवाना समीक्षा-कतार",
-  "updated": "2026-12-23T01:35:51.132926+00:00"
+  "updated": "2026-12-24T01:43:32.567183+00:00"
  },
  "queue": [
+  {
+   "id": "region:tehsil-ap-sri-potti-sri-ramulu-nellore-s-01f2e48b",
+   "kind": "region",
+   "subtype": "place",
+   "title": "Seoul World Cup Stadium",
+   "subtitle": "आंध्र प्रदेश · Sri Potti Sri Ramulu Nellore · Sangam",
+   "reason": "क्षेत्र-क्रॉलर (tehsil-अनुभाग-खनन): place उम्मीदवार — प्रकाशन पूर्व मानव-सत्यापन आवश्यक",
+   "source_file": "gondwana_regions.json",
+   "record_id": "tehsil:ap/sri-potti-sri-ramulu-nellore/sangam",
+   "payload": {
+    "unit_id": "tehsil:ap/sri-potti-sri-ramulu-nellore/sangam",
+    "entity": {
+     "kind": "place",
+     "name_hi": "Seoul World Cup Stadium",
+     "desc_hi": "confluence of rivers in Karnataka * Sangam-dong , a neighbourhood of Mapo-gu, Seoul, South Korea *Sangam Stadium, the Seoul World Cup Stadium *<!--* Sangam-dong (Yeosu) , a neighbourhood of Yeosu , Jeollanam-do, South Korea -->",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Sangam"
+     ],
+     "added": "crawl",
+     "verify": true
+    }
+   },
+   "status": "pending",
+   "added": "2026-12-24",
+   "added_by": "region-crawl",
+   "decision": null,
+   "decided_by": null,
+   "decided_at": null,
+   "note": ""
+  },
+  {
+   "id": "region:tehsil-ap-sri-potti-sri-ramulu-nellore-s-6ce69ae9",
+   "kind": "region",
+   "subtype": "place",
+   "title": "Sangam-dong",
+   "subtitle": "आंध्र प्रदेश · Sri Potti Sri Ramulu Nellore · Sangam",
+   "reason": "क्षेत्र-क्रॉलर (tehsil-अनुभाग-खनन): place उम्मीदवार — प्रकाशन पूर्व मानव-सत्यापन आवश्यक",
+   "source_file": "gondwana_regions.json",
+   "record_id": "tehsil:ap/sri-potti-sri-ramulu-nellore/sangam",
+   "payload": {
+    "unit_id": "tehsil:ap/sri-potti-sri-ramulu-nellore/sangam",
+    "entity": {
+     "kind": "place",
+     "name_hi": "Sangam-dong",
+     "desc_hi": "al and village in Warangal district in Andhra Pradesh * Sangama, Srirangapatna , a confluence of rivers in Karnataka * Sangam-dong , a neighbourhood of Mapo-gu, Seoul, South Korea *Sangam Stadium, the Seoul World Cup Stadium *<!--* Sangam-dong (Yeosu) , a neighbourhood of Yeosu ,",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Sangam"
+     ],
+     "added": "crawl",
+     "verify": true
+    }
+   },
+   "status": "pending",
+   "added": "2026-12-24",
+   "added_by": "region-crawl",
+   "decision": null,
+   "decided_by": null,
+   "decided_at": null,
+   "note": ""
+  },
+  {
+   "id": "region:tehsil-ap-sri-potti-sri-ramulu-nellore-s-2a7a0f64",
+   "kind": "region",
+   "subtype": "place",
+   "title": "Sangama, Srirangapatna",
+   "subtitle": "आंध्र प्रदेश · Sri Potti Sri Ramulu Nellore · Sangam",
+   "reason": "क्षेत्र-क्रॉलर (tehsil-अनुभाग-खनन): place उम्मीदवार — प्रकाशन पूर्व मानव-सत्यापन आवश्यक",
+   "source_file": "gondwana_regions.json",
+   "record_id": "tehsil:ap/sri-potti-sri-ramulu-nellore/sangam",
+   "payload": {
+    "unit_id": "tehsil:ap/sri-potti-sri-ramulu-nellore/sangam",
+    "entity": {
+     "kind": "place",
+     "name_hi": "Sangama, Srirangapatna",
+     "desc_hi": "luence) in Andhra Pradesh * Sangam (Warangal district) , a mandal and village in Warangal district in Andhra Pradesh * Sangama, Srirangapatna , a confluence of rivers in Karnataka * Sangam-dong , a neighbourhood of Mapo-gu, Seoul, South Korea *Sangam Stadium, the Seoul World Cup ",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Sangam"
+     ],
+     "added": "crawl",
+     "verify": true
+    }
+   },
+   "status": "pending",
+   "added": "2026-12-24",
+   "added_by": "region-crawl",
+   "decision": null,
+   "decided_by": null,
+   "decided_at": null,
+   "note": ""
+  },
+  {
+   "id": "region:tehsil-ap-sri-potti-sri-ramulu-nellore-s-54db8d54",
+   "kind": "region",
+   "subtype": "place",
+   "title": "Sangam (Warangal district)",
+   "subtitle": "आंध्र प्रदेश · Sri Potti Sri Ramulu Nellore · Sangam",
+   "reason": "क्षेत्र-क्रॉलर (tehsil-अनुभाग-खनन): place उम्मीदवार — प्रकाशन पूर्व मानव-सत्यापन आवश्यक",
+   "source_file": "gondwana_regions.json",
+   "record_id": "tehsil:ap/sri-potti-sri-ramulu-nellore/sangam",
+   "payload": {
+    "unit_id": "tehsil:ap/sri-potti-sri-ramulu-nellore/sangam",
+    "entity": {
+     "kind": "place",
+     "name_hi": "Sangam (Warangal district)",
+     "desc_hi": ", a village in Andhra Pradesh * Sangam, Srikakulam district , a triveni sangam (triple confluence) in Andhra Pradesh * Sangam (Warangal district) , a mandal and village in Warangal district in Andhra Pradesh * Sangama, Srirangapatna , a confluence of rivers in Karnataka * Sangam-",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Sangam"
+     ],
+     "added": "crawl",
+     "verify": true
+    }
+   },
+   "status": "pending",
+   "added": "2026-12-24",
+   "added_by": "region-crawl",
+   "decision": null,
+   "decided_by": null,
+   "decided_at": null,
+   "note": ""
+  },
+  {
+   "id": "region:tehsil-ap-sri-potti-sri-ramulu-nellore-s-b4a157a2",
+   "kind": "region",
+   "subtype": "place",
+   "title": "Sangam, Srikakulam",
+   "subtitle": "आंध्र प्रदेश · Sri Potti Sri Ramulu Nellore · Sangam",
+   "reason": "क्षेत्र-क्रॉलर (tehsil-अनुभाग-खनन): place उम्मीदवार — प्रकाशन पूर्व मानव-सत्यापन आवश्यक",
+   "source_file": "gondwana_regions.json",
+   "record_id": "tehsil:ap/sri-potti-sri-ramulu-nellore/sangam",
+   "payload": {
+    "unit_id": "tehsil:ap/sri-potti-sri-ramulu-nellore/sangam",
+    "entity": {
+     "kind": "place",
+     "name_hi": "Sangam, Srikakulam",
+     "desc_hi": "shmir * Sangam, Anantnag , a village in Jammu and Kashmir * Sangam, Nellore district , a village in Andhra Pradesh * Sangam, Srikakulam district , a triveni sangam (triple confluence) in Andhra Pradesh * Sangam (Warangal district) , a mandal and village in Warangal district in An",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Sangam"
+     ],
+     "added": "crawl",
+     "verify": true
+    }
+   },
+   "status": "pending",
+   "added": "2026-12-24",
+   "added_by": "region-crawl",
+   "decision": null,
+   "decided_by": null,
+   "decided_at": null,
+   "note": ""
+  },
+  {
+   "id": "region:tehsil-ap-sri-potti-sri-ramulu-nellore-s-5fba2719",
+   "kind": "region",
+   "subtype": "place",
+   "title": "Sangam, Nellore",
+   "subtitle": "आंध्र प्रदेश · Sri Potti Sri Ramulu Nellore · Sangam",
+   "reason": "क्षेत्र-क्रॉलर (tehsil-अनुभाग-खनन): place उम्मीदवार — प्रकाशन पूर्व मानव-सत्यापन आवश्यक",
+   "source_file": "gondwana_regions.json",
+   "record_id": "tehsil:ap/sri-potti-sri-ramulu-nellore/sangam",
+   "payload": {
+    "unit_id": "tehsil:ap/sri-potti-sri-ramulu-nellore/sangam",
+    "entity": {
+     "kind": "place",
+     "name_hi": "Sangam, Nellore",
+     "desc_hi": "* Sangam, Akhnoor , a village in Jammu and Kashmir * Sangam, Anantnag , a village in Jammu and Kashmir * Sangam, Nellore district , a village in Andhra Pradesh * Sangam, Srikakulam district , a triveni sangam (triple confluence) in Andhra Pradesh * Sangam (Warangal district) , a ",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Sangam"
+     ],
+     "added": "crawl",
+     "verify": true
+    }
+   },
+   "status": "pending",
+   "added": "2026-12-24",
+   "added_by": "region-crawl",
+   "decision": null,
+   "decided_by": null,
+   "decided_at": null,
+   "note": ""
+  },
+  {
+   "id": "region:tehsil-ap-sri-potti-sri-ramulu-nellore-s-b9e15984",
+   "kind": "region",
+   "subtype": "place",
+   "title": "Sangam, Anantnag",
+   "subtitle": "आंध्र प्रदेश · Sri Potti Sri Ramulu Nellore · Sangam",
+   "reason": "क्षेत्र-क्रॉलर (tehsil-अनुभाग-खनन): place उम्मीदवार — प्रकाशन पूर्व मानव-सत्यापन आवश्यक",
+   "source_file": "gondwana_regions.json",
+   "record_id": "tehsil:ap/sri-potti-sri-ramulu-nellore/sangam",
+   "payload": {
+    "unit_id": "tehsil:ap/sri-potti-sri-ramulu-nellore/sangam",
+    "entity": {
+     "kind": "place",
+     "name_hi": "Sangam, Anantnag",
+     "desc_hi": "* Sangam, Akhnoor , a village in Jammu and Kashmir * Sangam, Anantnag , a village in Jammu and Kashmir * Sangam, Nellore district , a village in Andhra Pradesh * Sangam, Srikakulam district , a triveni sangam (triple confluence) in Andhra Pradesh * Sangam (Warangal district) , a ",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Sangam"
+     ],
+     "added": "crawl",
+     "verify": true
+    }
+   },
+   "status": "pending",
+   "added": "2026-12-24",
+   "added_by": "region-crawl",
+   "decision": null,
+   "decided_by": null,
+   "decided_at": null,
+   "note": ""
+  },
+  {
+   "id": "region:tehsil-ap-sri-potti-sri-ramulu-nellore-s-1c52b6c0",
+   "kind": "region",
+   "subtype": "place",
+   "title": "Sangam, Akhnoor",
+   "subtitle": "आंध्र प्रदेश · Sri Potti Sri Ramulu Nellore · Sangam",
+   "reason": "क्षेत्र-क्रॉलर (tehsil-अनुभाग-खनन): place उम्मीदवार — प्रकाशन पूर्व मानव-सत्यापन आवश्यक",
+   "source_file": "gondwana_regions.json",
+   "record_id": "tehsil:ap/sri-potti-sri-ramulu-nellore/sangam",
+   "payload": {
+    "unit_id": "tehsil:ap/sri-potti-sri-ramulu-nellore/sangam",
+    "entity": {
+     "kind": "place",
+     "name_hi": "Sangam, Akhnoor",
+     "desc_hi": "* Sangam, Akhnoor , a village in Jammu and Kashmir * Sangam, Anantnag , a village in Jammu and Kashmir * Sangam, Nellore district , a village in Andhra Pradesh * Sangam, Srikakulam district , a triveni sangam (triple confluence) in A",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Sangam"
+     ],
+     "added": "crawl",
+     "verify": true
+    }
+   },
+   "status": "pending",
+   "added": "2026-12-24",
+   "added_by": "region-crawl",
+   "decision": null,
+   "decided_by": null,
+   "decided_at": null,
+   "note": ""
+  },
   {
    "id": "region:tehsil-ap-sri-potti-sri-ramulu-nellore-b-17e59154",
    "kind": "region",
