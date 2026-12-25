@@ -1,9 +1,99 @@
 {
  "meta": {
   "title": "गोंडवाना समीक्षा-कतार",
-  "updated": "2026-12-24T01:43:32.567183+00:00"
+  "updated": "2026-12-25T01:35:37.650571+00:00"
  },
  "queue": [
+  {
+   "id": "region:tehsil-ap-sri-potti-sri-ramulu-nellore-v-62710984",
+   "kind": "region",
+   "subtype": "place",
+   "title": "Venkatachalam Palli",
+   "subtitle": "आंध्र प्रदेश · Sri Potti Sri Ramulu Nellore · Venkatachalam",
+   "reason": "क्षेत्र-क्रॉलर (tehsil-अनुभाग-खनन): place उम्मीदवार — प्रकाशन पूर्व मानव-सत्यापन आवश्यक",
+   "source_file": "gondwana_regions.json",
+   "record_id": "tehsil:ap/sri-potti-sri-ramulu-nellore/venkatachalam",
+   "payload": {
+    "unit_id": "tehsil:ap/sri-potti-sri-ramulu-nellore/venkatachalam",
+    "entity": {
+     "kind": "place",
+     "name_hi": "Venkatachalam Palli",
+     "desc_hi": "katachalam railway station , located in the Indian state of Andhra Pradesh, serving Venkatachalam in Nellore district * Venkatachalam Palli (also referred to as Venkatachalampalli), a village in the Darsi Mandal of the Prakasam district located in the southern state of Andhra Pra",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Venkatachalam"
+     ],
+     "added": "crawl",
+     "verify": true
+    }
+   },
+   "status": "pending",
+   "added": "2026-12-25",
+   "added_by": "region-crawl",
+   "decision": null,
+   "decided_by": null,
+   "decided_at": null,
+   "note": ""
+  },
+  {
+   "id": "region:tehsil-ap-sri-potti-sri-ramulu-nellore-v-a702a306",
+   "kind": "region",
+   "subtype": "place",
+   "title": "Venkatachalam mandal",
+   "subtitle": "आंध्र प्रदेश · Sri Potti Sri Ramulu Nellore · Venkatachalam",
+   "reason": "क्षेत्र-क्रॉलर (tehsil-अनुभाग-खनन): place उम्मीदवार — प्रकाशन पूर्व मानव-सत्यापन आवश्यक",
+   "source_file": "gondwana_regions.json",
+   "record_id": "tehsil:ap/sri-potti-sri-ramulu-nellore/venkatachalam",
+   "payload": {
+    "unit_id": "tehsil:ap/sri-potti-sri-ramulu-nellore/venkatachalam",
+    "entity": {
+     "kind": "place",
+     "name_hi": "Venkatachalam mandal",
+     "desc_hi": "* Venkata (hill) or Venkatachalam, one of the seven sacred peaks of Tirumala hills in Andhra Pradesh, India * Venkatachalam mandal or Venkatachellum, a village and a Mandal in Nellore district in the state of Andhra Pradesh in India ** Venkatachalam railway station , located in t",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Venkatachalam"
+     ],
+     "added": "crawl",
+     "verify": true
+    }
+   },
+   "status": "pending",
+   "added": "2026-12-25",
+   "added_by": "region-crawl",
+   "decision": null,
+   "decided_by": null,
+   "decided_at": null,
+   "note": ""
+  },
+  {
+   "id": "region:tehsil-ap-sri-potti-sri-ramulu-nellore-v-ef896940",
+   "kind": "region",
+   "subtype": "place",
+   "title": "Venkata (hill)",
+   "subtitle": "आंध्र प्रदेश · Sri Potti Sri Ramulu Nellore · Venkatachalam",
+   "reason": "क्षेत्र-क्रॉलर (tehsil-अनुभाग-खनन): place उम्मीदवार — प्रकाशन पूर्व मानव-सत्यापन आवश्यक",
+   "source_file": "gondwana_regions.json",
+   "record_id": "tehsil:ap/sri-potti-sri-ramulu-nellore/venkatachalam",
+   "payload": {
+    "unit_id": "tehsil:ap/sri-potti-sri-ramulu-nellore/venkatachalam",
+    "entity": {
+     "kind": "place",
+     "name_hi": "Venkata (hill)",
+     "desc_hi": "* Venkata (hill) or Venkatachalam, one of the seven sacred peaks of Tirumala hills in Andhra Pradesh, India * Venkatachalam mandal or Venkatachellum, a village and a Mandal in Nellore district in the state of Andhra Pradesh in India **",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Venkatachalam"
+     ],
+     "added": "crawl",
+     "verify": true
+    }
+   },
+   "status": "pending",
+   "added": "2026-12-25",
+   "added_by": "region-crawl",
+   "decision": null,
+   "decided_by": null,
+   "decided_at": null,
+   "note": ""
+  },
   {
    "id": "region:tehsil-ap-sri-potti-sri-ramulu-nellore-s-01f2e48b",
    "kind": "region",
