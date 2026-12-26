@@ -3,8 +3,8 @@
   "title": "क्षेत्र-क्रॉल चैकलिस्ट (BFS) — jobs कभी नहीं मिटते; कोई इकाई नहीं छूटेगी",
   "created": "2026-09-13T06:21:37+00:00",
   "order": "ST-जनसंख्या प्राथमिकता → क्रमवार BFS",
-  "updated": "2026-12-25T01:34:57+00:00",
-  "progress": "189/1216 done, 489 blocked"
+  "updated": "2026-12-26T01:29:34+00:00",
+  "progress": "189/1216 done, 495 blocked"
  },
  "jobs": [
   {
@@ -5035,32 +5035,44 @@
   {
    "unit": "tehsil:ap/sri-potti-sri-ramulu-nellore/vidavalur",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-26T01:29:31+00:00"
   },
   {
    "unit": "tehsil:ap/sri-potti-sri-ramulu-nellore/vinjamur",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-26T01:29:32+00:00"
   },
   {
    "unit": "tehsil:ap/sri-sathya-sai/agali",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "पृष्ठ नहीं मिला",
+   "blocked_at": "2026-12-26T01:29:32+00:00"
   },
   {
    "unit": "tehsil:ap/sri-sathya-sai/amadagur",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-26T01:29:33+00:00"
   },
   {
    "unit": "tehsil:ap/sri-sathya-sai/amarapuram",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-26T01:29:33+00:00"
   },
   {
    "unit": "tehsil:ap/sri-sathya-sai/bathalapalle",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-26T01:29:34+00:00"
   },
   {
    "unit": "tehsil:ap/sri-sathya-sai/bukkapatnam",
