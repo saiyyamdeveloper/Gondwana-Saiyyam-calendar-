@@ -3,8 +3,8 @@
   "title": "क्षेत्र-क्रॉल चैकलिस्ट (BFS) — jobs कभी नहीं मिटते; कोई इकाई नहीं छूटेगी",
   "created": "2026-09-13T06:21:37+00:00",
   "order": "ST-जनसंख्या प्राथमिकता → क्रमवार BFS",
-  "updated": "2026-12-26T01:29:34+00:00",
-  "progress": "189/1216 done, 495 blocked"
+  "updated": "2026-12-27T00:59:06+00:00",
+  "progress": "189/1216 done, 501 blocked"
  },
  "jobs": [
   {
@@ -5077,32 +5077,44 @@
   {
    "unit": "tehsil:ap/sri-sathya-sai/bukkapatnam",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-27T00:59:02+00:00"
   },
   {
    "unit": "tehsil:ap/sri-sathya-sai/chennekothapalle",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-27T00:59:03+00:00"
   },
   {
    "unit": "tehsil:ap/sri-sathya-sai/chilamathur",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-27T00:59:03+00:00"
   },
   {
    "unit": "tehsil:ap/sri-sathya-sai/dharmavaram",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "पृष्ठ नहीं मिला",
+   "blocked_at": "2026-12-27T00:59:04+00:00"
   },
   {
    "unit": "tehsil:ap/sri-sathya-sai/dharmavaram-revenue-division",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-27T00:59:05+00:00"
   },
   {
    "unit": "tehsil:ap/sri-sathya-sai/gandlapenta",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-27T00:59:05+00:00"
   },
   {
    "unit": "tehsil:ap/sri-sathya-sai/gorantla-sri-sathya-sai",
