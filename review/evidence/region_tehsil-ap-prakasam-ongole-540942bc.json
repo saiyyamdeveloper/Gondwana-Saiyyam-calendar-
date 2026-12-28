@@ -5,8 +5,8 @@
   "death": null,
   "source": "wikidata:Q37268976"
  },
- "checked_at": "2026-12-27T00:59:19.667772+00:00",
- "score": 35,
+ "checked_at": "2026-12-28T01:29:49.887627+00:00",
+ "score": 15,
  "verdict": "weak",
  "checks": [
   {
@@ -17,11 +17,18 @@
    "link": ""
   },
   {
+   "name": "wiki-en-mismatch",
+   "ok": false,
+   "pts": 0,
+   "detail": "top-hit \"1850 Naval Air Squadron\" नाम से मेल नहीं खाता — छोड़ा",
+   "link": ""
+  },
+  {
    "name": "wiki-en",
-   "ok": true,
-   "pts": 20,
-   "detail": "पृष्ठ मिला: Valluru, Achanta mandal; सारांश में नाम-टोकन ✓",
-   "link": "https://en.wikipedia.org/wiki/Valluru%2C%20Achanta%20mandal"
+   "ok": false,
+   "pts": 0,
+   "detail": "कोई पृष्ठ नहीं मिला",
+   "link": ""
   },
   {
    "name": "wikidata",
@@ -47,9 +54,8 @@
  ],
  "conflicts": [],
  "sources_domains": [
-  "en.wikipedia.org",
   "wikidata.org"
  ],
- "summary_hi": "Valluru: स्कोर 35/100 (🟠 कमज़ोर सबूत)। मिले सबूत: wiki-en, wikidata।",
+ "summary_hi": "Valluru: स्कोर 15/100 (🟠 कमज़ोर सबूत)। मिले सबूत: wikidata।",
  "llm": null
 }

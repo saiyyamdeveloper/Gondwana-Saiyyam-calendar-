@@ -1,9 +1,69 @@
 {
  "meta": {
   "title": "गोंडवाना समीक्षा-कतार",
-  "updated": "2026-12-27T00:59:43.976883+00:00"
+  "updated": "2026-12-28T01:30:07.176227+00:00"
  },
  "queue": [
+  {
+   "id": "region:tehsil-ap-sri-sathya-sai-kadiri-6ca5cf00",
+   "kind": "region",
+   "subtype": "place",
+   "title": "Lord Narasimha",
+   "subtitle": "आंध्र प्रदेश · Sri Sathya Sai · Kadiri",
+   "reason": "क्षेत्र-क्रॉलर (tehsil-अनुभाग-खनन): place उम्मीदवार — प्रकाशन पूर्व मानव-सत्यापन आवश्यक",
+   "source_file": "gondwana_regions.json",
+   "record_id": "tehsil:ap/sri-sathya-sai/kadiri",
+   "payload": {
+    "unit_id": "tehsil:ap/sri-sathya-sai/kadiri",
+    "entity": {
+     "kind": "place",
+     "name_hi": "Lord Narasimha",
+     "desc_hi": "According to Hindu mythology, Lord Narasimha emerged as Swayambhu from the roots of the Kadiri tree to assassinate Hiranyakashyap - the father of Prahlada. Because of this, a pilgrimage takes place in this location. The pilgrimage is a hub for Hindu devotees. The fe",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Kadiri"
+     ],
+     "added": "crawl",
+     "verify": true
+    }
+   },
+   "status": "pending",
+   "added": "2026-12-28",
+   "added_by": "region-crawl",
+   "decision": null,
+   "decided_by": null,
+   "decided_at": null,
+   "note": ""
+  },
+  {
+   "id": "region:tehsil-ap-sri-sathya-sai-gudibanda-226f5c37",
+   "kind": "region",
+   "subtype": "place",
+   "title": "Cholas",
+   "subtitle": "आंध्र प्रदेश · Sri Sathya Sai · Gudibanda",
+   "reason": "क्षेत्र-क्रॉलर (tehsil-अनुभाग-खनन): place उम्मीदवार — प्रकाशन पूर्व मानव-सत्यापन आवश्यक",
+   "source_file": "gondwana_regions.json",
+   "record_id": "tehsil:ap/sri-sathya-sai/gudibanda",
+   "payload": {
+    "unit_id": "tehsil:ap/sri-sathya-sai/gudibanda",
+    "entity": {
+     "kind": "place",
+     "name_hi": "Cholas",
+     "desc_hi": "The Lakshmivenkataramanaswamy temple is one of the popular temples in Gudibande which was constructed by Chola dynasty|Cholas . Narasimhaswamy Temple is sort of a cave temple hewn out a huge rock [the name Gudibande to the town came this: gudi = temple, Banda = rock] Surasadmagir",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Gudibanda"
+     ],
+     "added": "crawl",
+     "verify": true
+    }
+   },
+   "status": "pending",
+   "added": "2026-12-28",
+   "added_by": "region-crawl",
+   "decision": null,
+   "decided_by": null,
+   "decided_at": null,
+   "note": ""
+  },
   {
    "id": "region:tehsil-ap-sri-potti-sri-ramulu-nellore-v-62710984",
    "kind": "region",
