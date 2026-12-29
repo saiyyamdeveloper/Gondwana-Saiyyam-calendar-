@@ -1,9 +1,129 @@
 {
  "meta": {
   "title": "गोंडवाना समीक्षा-कतार",
-  "updated": "2026-12-28T01:30:07.176227+00:00"
+  "updated": "2026-12-29T03:55:11.973433+00:00"
  },
  "queue": [
+  {
+   "id": "region:tehsil-ap-sri-sathya-sai-madakasira-627f3f3b",
+   "kind": "region",
+   "subtype": "place",
+   "title": "Shirdi Sai Baba",
+   "subtitle": "आंध्र प्रदेश · Sri Sathya Sai · Madakasira",
+   "reason": "क्षेत्र-क्रॉलर (tehsil-अनुभाग-खनन): place उम्मीदवार — प्रकाशन पूर्व मानव-सत्यापन आवश्यक",
+   "source_file": "gondwana_regions.json",
+   "record_id": "tehsil:ap/sri-sathya-sai/madakasira",
+   "payload": {
+    "unit_id": "tehsil:ap/sri-sathya-sai/madakasira",
+    "entity": {
+     "kind": "place",
+     "name_hi": "Shirdi Sai Baba",
+     "desc_hi": "hich the fort is located has a temple built during the Vijayanagara rule. The town has recently constructed a large Shirdi Sai Baba Temple. {{cite book|last=Sewell|first=Robert|title=Lists of the antiquarian remains in the Presidency of Madras|url=https://archive.org/details/list",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Madakasira"
+     ],
+     "added": "crawl",
+     "verify": true
+    }
+   },
+   "status": "pending",
+   "added": "2026-12-29",
+   "added_by": "region-crawl",
+   "decision": null,
+   "decided_by": null,
+   "decided_at": null,
+   "note": ""
+  },
+  {
+   "id": "region:tehsil-ap-sri-sathya-sai-madakasira-89d7a71a",
+   "kind": "region",
+   "subtype": "place",
+   "title": "Vijayanagara",
+   "subtitle": "आंध्र प्रदेश · Sri Sathya Sai · Madakasira",
+   "reason": "क्षेत्र-क्रॉलर (tehsil-अनुभाग-खनन): place उम्मीदवार — प्रकाशन पूर्व मानव-सत्यापन आवश्यक",
+   "source_file": "gondwana_regions.json",
+   "record_id": "tehsil:ap/sri-sathya-sai/madakasira",
+   "payload": {
+    "unit_id": "tehsil:ap/sri-sathya-sai/madakasira",
+    "entity": {
+     "kind": "place",
+     "name_hi": "Vijayanagara",
+     "desc_hi": "sira, including Shiva temples and inscriptions. The hill on which the fort is located has a temple built during the Vijayanagara rule. The town has recently constructed a large Shirdi Sai Baba Temple. {{cite book|last=Sewell|first=Robert|title=Lists of the antiquarian remains in ",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Madakasira"
+     ],
+     "added": "crawl",
+     "verify": true
+    }
+   },
+   "status": "pending",
+   "added": "2026-12-29",
+   "added_by": "region-crawl",
+   "decision": null,
+   "decided_by": null,
+   "decided_at": null,
+   "note": ""
+  },
+  {
+   "id": "region:tehsil-ap-sri-sathya-sai-madakasira-3fbff0e6",
+   "kind": "region",
+   "subtype": "place",
+   "title": "Shiva",
+   "subtitle": "आंध्र प्रदेश · Sri Sathya Sai · Madakasira",
+   "reason": "क्षेत्र-क्रॉलर (tehsil-अनुभाग-खनन): place उम्मीदवार — प्रकाशन पूर्व मानव-सत्यापन आवश्यक",
+   "source_file": "gondwana_regions.json",
+   "record_id": "tehsil:ap/sri-sathya-sai/madakasira",
+   "payload": {
+    "unit_id": "tehsil:ap/sri-sathya-sai/madakasira",
+    "entity": {
+     "kind": "place",
+     "name_hi": "Shiva",
+     "desc_hi": "Besides the Madakasira Fort , there are many historical places in and around Madakasira, including Shiva temples and inscriptions. The hill on which the fort is located has a temple built during the Vijayanagara rule. The town has recently constructed a large Shirdi Sai Baba Temp",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Madakasira"
+     ],
+     "added": "crawl",
+     "verify": true
+    }
+   },
+   "status": "pending",
+   "added": "2026-12-29",
+   "added_by": "region-crawl",
+   "decision": null,
+   "decided_by": null,
+   "decided_at": null,
+   "note": ""
+  },
+  {
+   "id": "region:tehsil-ap-sri-sathya-sai-madakasira-58a2c4ff",
+   "kind": "region",
+   "subtype": "place",
+   "title": "Madakasira Fort",
+   "subtitle": "आंध्र प्रदेश · Sri Sathya Sai · Madakasira",
+   "reason": "क्षेत्र-क्रॉलर (tehsil-अनुभाग-खनन): place उम्मीदवार — प्रकाशन पूर्व मानव-सत्यापन आवश्यक",
+   "source_file": "gondwana_regions.json",
+   "record_id": "tehsil:ap/sri-sathya-sai/madakasira",
+   "payload": {
+    "unit_id": "tehsil:ap/sri-sathya-sai/madakasira",
+    "entity": {
+     "kind": "place",
+     "name_hi": "Madakasira Fort",
+     "desc_hi": "Besides the Madakasira Fort , there are many historical places in and around Madakasira, including Shiva temples and inscriptions. The hill on which the fort is located has a temple built during the Vijayanagara rule. The town has recently c",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Madakasira"
+     ],
+     "added": "crawl",
+     "verify": true
+    }
+   },
+   "status": "pending",
+   "added": "2026-12-29",
+   "added_by": "region-crawl",
+   "decision": null,
+   "decided_by": null,
+   "decided_at": null,
+   "note": ""
+  },
   {
    "id": "region:tehsil-ap-sri-sathya-sai-kadiri-6ca5cf00",
    "kind": "region",
