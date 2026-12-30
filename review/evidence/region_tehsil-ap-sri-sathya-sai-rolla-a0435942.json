@@ -1,0 +1,62 @@
+{
+ "id": "region:tehsil-ap-sri-sathya-sai-rolla-a0435942",
+ "dates": {
+  "birth": null,
+  "death": null,
+  "source": "wikidata:Q643726"
+ },
+ "checked_at": "2026-12-30T02:04:37.533755+00:00",
+ "score": 35,
+ "verdict": "weak",
+ "checks": [
+  {
+   "name": "wiki-hi-mismatch",
+   "ok": false,
+   "pts": 0,
+   "detail": "top-hit \"विमानक्षेत्रों की सूची IATA कोड अनुसार: R\" नाम से मेल नहीं खाता — छोड़ा",
+   "link": ""
+  },
+  {
+   "name": "wiki-hi",
+   "ok": false,
+   "pts": 0,
+   "detail": "कोई पृष्ठ नहीं मिला",
+   "link": ""
+  },
+  {
+   "name": "wiki-en",
+   "ok": true,
+   "pts": 20,
+   "detail": "पृष्ठ मिला: Rolla, North Dakota; सारांश में नाम-टोकन ✓",
+   "link": "https://en.wikipedia.org/wiki/Rolla%2C%20North%20Dakota"
+  },
+  {
+   "name": "wikidata",
+   "ok": true,
+   "pts": 15,
+   "detail": "आइटम Q643726",
+   "link": "https://www.wikidata.org/wiki/Q643726"
+  },
+  {
+   "name": "internal-sources",
+   "ok": false,
+   "pts": 5,
+   "detail": "sources[] खाली",
+   "link": ""
+  },
+  {
+   "name": "internal-category",
+   "ok": false,
+   "pts": 5,
+   "detail": "श्रेणी नहीं",
+   "link": ""
+  }
+ ],
+ "conflicts": [],
+ "sources_domains": [
+  "en.wikipedia.org",
+  "wikidata.org"
+ ],
+ "summary_hi": "Rolla, North Dakota: स्कोर 35/100 (🟠 कमज़ोर सबूत)। मिले सबूत: wiki-en, wikidata।",
+ "llm": null
+}

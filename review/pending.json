@@ -1,9 +1,219 @@
 {
  "meta": {
   "title": "गोंडवाना समीक्षा-कतार",
-  "updated": "2026-12-29T03:55:56.066599+00:00"
+  "updated": "2026-12-30T02:05:08.911216+00:00"
  },
  "queue": [
+  {
+   "id": "region:tehsil-ap-sri-sathya-sai-rolla-2609e271",
+   "kind": "region",
+   "subtype": "place",
+   "title": "Rolla, Anantapur",
+   "subtitle": "आंध्र प्रदेश · Sri Sathya Sai · Rolla",
+   "reason": "क्षेत्र-क्रॉलर (tehsil-अनुभाग-खनन): place उम्मीदवार — प्रकाशन पूर्व मानव-सत्यापन आवश्यक",
+   "source_file": "gondwana_regions.json",
+   "record_id": "tehsil:ap/sri-sathya-sai/rolla",
+   "payload": {
+    "unit_id": "tehsil:ap/sri-sathya-sai/rolla",
+    "entity": {
+     "kind": "place",
+     "name_hi": "Rolla, Anantapur",
+     "desc_hi": "oms county, in the municipality of Ibestad ;United Arab Emirates *Rolla, an area within Sharjah (emirate) ;India * Rolla, Anantapur , a village and mandal in Andhra Pradesh",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Rolla"
+     ],
+     "added": "crawl",
+     "verify": true
+    }
+   },
+   "status": "pending",
+   "added": "2026-12-30",
+   "added_by": "region-crawl",
+   "decision": null,
+   "decided_by": null,
+   "decided_at": null,
+   "note": ""
+  },
+  {
+   "id": "region:tehsil-ap-sri-sathya-sai-rolla-dad794fb",
+   "kind": "region",
+   "subtype": "place",
+   "title": "Sharjah (emirate)",
+   "subtitle": "आंध्र प्रदेश · Sri Sathya Sai · Rolla",
+   "reason": "क्षेत्र-क्रॉलर (tehsil-अनुभाग-खनन): place उम्मीदवार — प्रकाशन पूर्व मानव-सत्यापन आवश्यक",
+   "source_file": "gondwana_regions.json",
+   "record_id": "tehsil:ap/sri-sathya-sai/rolla",
+   "payload": {
+    "unit_id": "tehsil:ap/sri-sathya-sai/rolla",
+    "entity": {
+     "kind": "place",
+     "name_hi": "Sharjah (emirate)",
+     "desc_hi": "olla (Troms) , an island in Troms county, in the municipality of Ibestad ;United Arab Emirates *Rolla, an area within Sharjah (emirate) ;India * Rolla, Anantapur , a village and mandal in Andhra Pradesh",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Rolla"
+     ],
+     "added": "crawl",
+     "verify": true
+    }
+   },
+   "status": "pending",
+   "added": "2026-12-30",
+   "added_by": "region-crawl",
+   "decision": null,
+   "decided_by": null,
+   "decided_at": null,
+   "note": ""
+  },
+  {
+   "id": "region:tehsil-ap-sri-sathya-sai-rolla-b635a3f5",
+   "kind": "region",
+   "subtype": "place",
+   "title": "Rolla (Troms)",
+   "subtitle": "आंध्र प्रदेश · Sri Sathya Sai · Rolla",
+   "reason": "क्षेत्र-क्रॉलर (tehsil-अनुभाग-खनन): place उम्मीदवार — प्रकाशन पूर्व मानव-सत्यापन आवश्यक",
+   "source_file": "gondwana_regions.json",
+   "record_id": "tehsil:ap/sri-sathya-sai/rolla",
+   "payload": {
+    "unit_id": "tehsil:ap/sri-sathya-sai/rolla",
+    "entity": {
+     "kind": "place",
+     "name_hi": "Rolla (Troms)",
+     "desc_hi": "y , formerly the University of Missouri–Rolla * Rolla, North Dakota ;Canada * Rolla, British Columbia ;Norway * Rolla (Troms) , an island in Troms county, in the municipality of Ibestad ;United Arab Emirates *Rolla, an area within Sharjah (emirate) ;India * Rolla, Anantapur , a v",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Rolla"
+     ],
+     "added": "crawl",
+     "verify": true
+    }
+   },
+   "status": "pending",
+   "added": "2026-12-30",
+   "added_by": "region-crawl",
+   "decision": null,
+   "decided_by": null,
+   "decided_at": null,
+   "note": ""
+  },
+  {
+   "id": "region:tehsil-ap-sri-sathya-sai-rolla-164cef79",
+   "kind": "region",
+   "subtype": "place",
+   "title": "Rolla, British Columbia",
+   "subtitle": "आंध्र प्रदेश · Sri Sathya Sai · Rolla",
+   "reason": "क्षेत्र-क्रॉलर (tehsil-अनुभाग-खनन): place उम्मीदवार — प्रकाशन पूर्व मानव-सत्यापन आवश्यक",
+   "source_file": "gondwana_regions.json",
+   "record_id": "tehsil:ap/sri-sathya-sai/rolla",
+   "payload": {
+    "unit_id": "tehsil:ap/sri-sathya-sai/rolla",
+    "entity": {
+     "kind": "place",
+     "name_hi": "Rolla, British Columbia",
+     "desc_hi": "ri University of Science and Technology , formerly the University of Missouri–Rolla * Rolla, North Dakota ;Canada * Rolla, British Columbia ;Norway * Rolla (Troms) , an island in Troms county, in the municipality of Ibestad ;United Arab Emirates *Rolla, an area within Sharjah (em",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Rolla"
+     ],
+     "added": "crawl",
+     "verify": true
+    }
+   },
+   "status": "pending",
+   "added": "2026-12-30",
+   "added_by": "region-crawl",
+   "decision": null,
+   "decided_by": null,
+   "decided_at": null,
+   "note": ""
+  },
+  {
+   "id": "region:tehsil-ap-sri-sathya-sai-rolla-a0435942",
+   "kind": "region",
+   "subtype": "place",
+   "title": "Rolla, North Dakota",
+   "subtitle": "आंध्र प्रदेश · Sri Sathya Sai · Rolla",
+   "reason": "क्षेत्र-क्रॉलर (tehsil-अनुभाग-खनन): place उम्मीदवार — प्रकाशन पूर्व मानव-सत्यापन आवश्यक",
+   "source_file": "gondwana_regions.json",
+   "record_id": "tehsil:ap/sri-sathya-sai/rolla",
+   "payload": {
+    "unit_id": "tehsil:ap/sri-sathya-sai/rolla",
+    "entity": {
+     "kind": "place",
+     "name_hi": "Rolla, North Dakota",
+     "desc_hi": "* Rolla, Missouri ** Missouri University of Science and Technology , formerly the University of Missouri–Rolla * Rolla, North Dakota ;Canada * Rolla, British Columbia ;Norway * Rolla (Troms) , an island in Troms county, in the municipality of Ibestad ;United Arab Emirates *Rolla,",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Rolla"
+     ],
+     "added": "crawl",
+     "verify": true
+    }
+   },
+   "status": "pending",
+   "added": "2026-12-30",
+   "added_by": "region-crawl",
+   "decision": null,
+   "decided_by": null,
+   "decided_at": null,
+   "note": ""
+  },
+  {
+   "id": "region:tehsil-ap-sri-sathya-sai-rolla-054b3452",
+   "kind": "region",
+   "subtype": "place",
+   "title": "Rolla, Missouri",
+   "subtitle": "आंध्र प्रदेश · Sri Sathya Sai · Rolla",
+   "reason": "क्षेत्र-क्रॉलर (tehsil-अनुभाग-खनन): place उम्मीदवार — प्रकाशन पूर्व मानव-सत्यापन आवश्यक",
+   "source_file": "gondwana_regions.json",
+   "record_id": "tehsil:ap/sri-sathya-sai/rolla",
+   "payload": {
+    "unit_id": "tehsil:ap/sri-sathya-sai/rolla",
+    "entity": {
+     "kind": "place",
+     "name_hi": "Rolla, Missouri",
+     "desc_hi": ";United States * Rolla, Kansas * Rolla, Missouri ** Missouri University of Science and Technology , formerly the University of Missouri–Rolla * Rolla, North Dakota ;Canada * Rolla, British Columbia ;Norway * Rolla (Troms) , an island in Troms county, in the",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Rolla"
+     ],
+     "added": "crawl",
+     "verify": true
+    }
+   },
+   "status": "pending",
+   "added": "2026-12-30",
+   "added_by": "region-crawl",
+   "decision": null,
+   "decided_by": null,
+   "decided_at": null,
+   "note": ""
+  },
+  {
+   "id": "region:tehsil-ap-sri-sathya-sai-rolla-0fd4b1a5",
+   "kind": "region",
+   "subtype": "place",
+   "title": "Rolla, Kansas",
+   "subtitle": "आंध्र प्रदेश · Sri Sathya Sai · Rolla",
+   "reason": "क्षेत्र-क्रॉलर (tehsil-अनुभाग-खनन): place उम्मीदवार — प्रकाशन पूर्व मानव-सत्यापन आवश्यक",
+   "source_file": "gondwana_regions.json",
+   "record_id": "tehsil:ap/sri-sathya-sai/rolla",
+   "payload": {
+    "unit_id": "tehsil:ap/sri-sathya-sai/rolla",
+    "entity": {
+     "kind": "place",
+     "name_hi": "Rolla, Kansas",
+     "desc_hi": ";United States * Rolla, Kansas * Rolla, Missouri ** Missouri University of Science and Technology , formerly the University of Missouri–Rolla * Rolla, North Dakota ;Canada * Rolla, British Columbia ;Norway * Rolla (Troms) , an island in T",
+     "sources": [
+      "https://en.wikipedia.org/wiki/Rolla"
+     ],
+     "added": "crawl",
+     "verify": true
+    }
+   },
+   "status": "pending",
+   "added": "2026-12-30",
+   "added_by": "region-crawl",
+   "decision": null,
+   "decided_by": null,
+   "decided_at": null,
+   "note": ""
+  },
   {
    "id": "region:tehsil-ap-sri-sathya-sai-madakasira-627f3f3b",
    "kind": "region",
