@@ -3,8 +3,8 @@
   "title": "क्षेत्र-क्रॉल चैकलिस्ट (BFS) — jobs कभी नहीं मिटते; कोई इकाई नहीं छूटेगी",
   "created": "2026-09-13T06:21:37+00:00",
   "order": "ST-जनसंख्या प्राथमिकता → क्रमवार BFS",
-  "updated": "2026-12-30T02:04:30+00:00",
-  "progress": "193/1216 done, 521 blocked"
+  "updated": "2026-12-31T01:51:21+00:00",
+  "progress": "193/1216 done, 527 blocked"
  },
  "jobs": [
   {
@@ -5291,32 +5291,44 @@
   {
    "unit": "tehsil:ap/sri-sathya-sai/tadimarri",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-31T01:51:17+00:00"
   },
   {
    "unit": "tehsil:ap/sri-sathya-sai/talupula",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-31T01:51:17+00:00"
   },
   {
    "unit": "tehsil:ap/sri-sathya-sai/tanakal",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-31T01:51:18+00:00"
   },
   {
    "unit": "tehsil:ap/west-godavari/achanta",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-31T01:51:19+00:00"
   },
   {
    "unit": "tehsil:ap/west-godavari/akiveedu",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-31T01:51:20+00:00"
   },
   {
    "unit": "tehsil:ap/west-godavari/attili",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2026-12-31T01:51:21+00:00"
   },
   {
    "unit": "tehsil:ap/west-godavari/bhimavaram",
