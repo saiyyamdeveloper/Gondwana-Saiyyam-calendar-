@@ -3,10 +3,10 @@
  "dates": {
   "birth": null,
   "death": null,
-  "source": "wikidata:Q16885273"
+  "source": null
  },
- "checked_at": "2026-12-31T01:51:40.167392+00:00",
- "score": 35,
+ "checked_at": "2027-01-01T02:00:05.236780+00:00",
+ "score": 20,
  "verdict": "weak",
  "checks": [
   {
@@ -32,10 +32,10 @@
   },
   {
    "name": "wikidata",
-   "ok": true,
-   "pts": 15,
-   "detail": "आइटम Q16885273",
-   "link": "https://www.wikidata.org/wiki/Q16885273"
+   "ok": false,
+   "pts": 0,
+   "detail": "विकिडेटा आइटम नहीं मिला",
+   "link": ""
   },
   {
    "name": "internal-sources",
@@ -54,9 +54,8 @@
  ],
  "conflicts": [],
  "sources_domains": [
-  "en.wikipedia.org",
-  "wikidata.org"
+  "en.wikipedia.org"
  ],
- "summary_hi": "Sangam, Anantnag: स्कोर 35/100 (🟠 कमज़ोर सबूत)। मिले सबूत: wiki-en, wikidata।",
+ "summary_hi": "Sangam, Anantnag: स्कोर 20/100 (🟠 कमज़ोर सबूत)। मिले सबूत: wiki-en।",
  "llm": null
 }

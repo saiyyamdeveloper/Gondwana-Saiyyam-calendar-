@@ -3,8 +3,8 @@
   "title": "क्षेत्र-क्रॉल चैकलिस्ट (BFS) — jobs कभी नहीं मिटते; कोई इकाई नहीं छूटेगी",
   "created": "2026-09-13T06:21:37+00:00",
   "order": "ST-जनसंख्या प्राथमिकता → क्रमवार BFS",
-  "updated": "2026-12-31T01:51:21+00:00",
-  "progress": "193/1216 done, 527 blocked"
+  "updated": "2027-01-01T01:59:45+00:00",
+  "progress": "193/1216 done, 533 blocked"
  },
  "jobs": [
   {
@@ -5333,32 +5333,44 @@
   {
    "unit": "tehsil:ap/west-godavari/bhimavaram",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2027-01-01T01:59:40+00:00"
   },
   {
    "unit": "tehsil:ap/west-godavari/bhimavaram-revenue-division",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2027-01-01T01:59:41+00:00"
   },
   {
    "unit": "tehsil:ap/west-godavari/ganapavaram",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "पृष्ठ नहीं मिला",
+   "blocked_at": "2027-01-01T01:59:42+00:00"
   },
   {
    "unit": "tehsil:ap/west-godavari/iragavaram",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2027-01-01T01:59:43+00:00"
   },
   {
    "unit": "tehsil:ap/west-godavari/kalla",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2027-01-01T01:59:44+00:00"
   },
   {
    "unit": "tehsil:ap/west-godavari/mandals",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2027-01-01T01:59:45+00:00"
   },
   {
    "unit": "tehsil:ap/west-godavari/mogalthur",
