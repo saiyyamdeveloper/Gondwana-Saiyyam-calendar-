@@ -3,8 +3,8 @@
   "title": "क्षेत्र-क्रॉल चैकलिस्ट (BFS) — jobs कभी नहीं मिटते; कोई इकाई नहीं छूटेगी",
   "created": "2026-09-13T06:21:37+00:00",
   "order": "ST-जनसंख्या प्राथमिकता → क्रमवार BFS",
-  "updated": "2027-01-01T01:59:45+00:00",
-  "progress": "193/1216 done, 533 blocked"
+  "updated": "2027-01-02T02:07:56+00:00",
+  "progress": "193/1216 done, 539 blocked"
  },
  "jobs": [
   {
@@ -5375,32 +5375,44 @@
   {
    "unit": "tehsil:ap/west-godavari/mogalthur",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2027-01-02T02:07:53+00:00"
   },
   {
    "unit": "tehsil:ap/west-godavari/narasapuram",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2027-01-02T02:07:53+00:00"
   },
   {
    "unit": "tehsil:ap/west-godavari/narasapuram-revenue-division",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2027-01-02T02:07:54+00:00"
   },
   {
    "unit": "tehsil:ap/west-godavari/palakoderu",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2027-01-02T02:07:54+00:00"
   },
   {
    "unit": "tehsil:ap/west-godavari/palakollu",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2027-01-02T02:07:55+00:00"
   },
   {
    "unit": "tehsil:ap/west-godavari/pentapadu",
    "task": "mine",
-   "status": "pending"
+   "status": "blocked",
+   "note": "अनुभाग/उम्मीदवार नहीं मिले — आधिकारिक-डेटा चरण या मैन्युअल शोध",
+   "blocked_at": "2027-01-02T02:07:55+00:00"
   },
   {
    "unit": "tehsil:ap/west-godavari/penugonda",

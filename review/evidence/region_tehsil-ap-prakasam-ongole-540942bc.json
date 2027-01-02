@@ -5,7 +5,7 @@
   "death": null,
   "source": "wikidata:Q37268976"
  },
- "checked_at": "2027-01-01T02:00:06.533831+00:00",
+ "checked_at": "2027-01-02T02:08:16.436999+00:00",
  "score": 15,
  "verdict": "weak",
  "checks": [
@@ -14,6 +14,13 @@
    "ok": false,
    "pts": 0,
    "detail": "कोई पृष्ठ नहीं मिला",
+   "link": ""
+  },
+  {
+   "name": "wiki-en-mismatch",
+   "ok": false,
+   "pts": 0,
+   "detail": "top-hit \"1850 Naval Air Squadron\" नाम से मेल नहीं खाता — छोड़ा",
    "link": ""
   },
   {

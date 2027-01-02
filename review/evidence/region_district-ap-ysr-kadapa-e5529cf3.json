@@ -5,8 +5,8 @@
   "death": null,
   "source": "wikidata:Q17351044"
  },
- "checked_at": "2027-01-01T02:00:11.364245+00:00",
- "score": 15,
+ "checked_at": "2027-01-02T02:08:22.118017+00:00",
+ "score": 35,
  "verdict": "weak",
  "checks": [
   {
@@ -18,10 +18,10 @@
   },
   {
    "name": "wiki-en",
-   "ok": false,
-   "pts": 0,
-   "detail": "कोई पृष्ठ नहीं मिला",
-   "link": ""
+   "ok": true,
+   "pts": 20,
+   "detail": "पृष्ठ मिला: Madhavaraya Temple, Gandikota; सारांश में नाम-टोकन ✓",
+   "link": "https://en.wikipedia.org/wiki/Madhavaraya%20Temple%2C%20Gandikota"
   },
   {
    "name": "wikidata",
@@ -47,8 +47,9 @@
  ],
  "conflicts": [],
  "sources_domains": [
+  "en.wikipedia.org",
   "wikidata.org"
  ],
- "summary_hi": "Madhavaraya Swamy Temple: स्कोर 15/100 (🟠 कमज़ोर सबूत)। मिले सबूत: wikidata।",
+ "summary_hi": "Madhavaraya Swamy Temple: स्कोर 35/100 (🟠 कमज़ोर सबूत)। मिले सबूत: wiki-en, wikidata।",
  "llm": null
 }
